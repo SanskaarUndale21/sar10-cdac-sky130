@@ -1,0 +1,5 @@
+* ngspice initialization for sky130
+* BSIM compatibility mode with "nf" vs. "W" (required by the sky130 models)
+set ngbehavior=hsa
+* "nomodcheck" speeds up loading time
+set ng_nomodcheck

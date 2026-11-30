@@ -1,0 +1,19 @@
+Unit cap 3.0x3.0 um MIM, sigma_u = 0.93 %
+LSB = 1.758 mV
+
+[ideal  binary] w_all=1.00000  MSB w=0.50000  LSB w=1.0000 LSB  max|DNL|=0.000  max|INL|=0.000
+[ideal  split ] w_all=1.00000  MSB w=0.50000  LSB w=1.0000 LSB  max|DNL|=0.000  max|INL|=0.000
+[MC  500 binary] total C =  1024.0 Cu | max|DNL| mean 0.318  99%: 0.750 | max|INL| mean 0.244  99%: 0.500 | P(DNL<0.5 & INL<0.5) = 82.6 % | ENOB mean 9.92
+[MC  500 split ] total C =    65.0 Cu | max|DNL| mean 1.409  99%: 3.876 | max|INL| mean 1.251  99%: 2.438 | P(DNL<0.5 & INL<0.5) = 0.8 % | ENOB mean 9.09
+
+Split-array parasitic sensitivity (no mismatch):
+   Cpy = 0.0 Cu  ->  max|DNL| = 0.000 LSB
+   Cpy = 0.5 Cu  ->  max|DNL| = 0.469 LSB
+   Cpy = 1.0 Cu  ->  max|DNL| = 0.922 LSB
+   Cpy = 1.5 Cu  ->  max|DNL| = 1.359 LSB
+   Cpy = 2.0 Cu  ->  max|DNL| = 1.781 LSB
+   Cpx = 10 Cu (comparator node) -> max|DNL| = 0.000 LSB (gain error only)
+
+Binary, mismatch + kT/C (14 uV) + 0.3 mV comparator noise: SNDR = 60.31 dB, ENOB = 9.73, SFDR = 76.3 dBc
+
+Plots written to /home/ttuser/Desktop/sar10_cdac/results/model

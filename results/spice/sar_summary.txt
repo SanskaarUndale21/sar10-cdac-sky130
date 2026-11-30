@@ -1,0 +1,21 @@
+Running 16 conversions (/home/ttuser/Desktop/sar10_cdac/spice/sar_tb.spice) ...
+   Vin [V]  ideal  spice  err  Vos[mV]
+   1.20147    683    684    1   -1.426
+   0.00088      0      1    1   -1.424
+   0.00264      1      2    1   -1.424
+   0.44912    255    256    1   -1.425
+   0.89912    511    512    1   -1.427
+   0.90088    512    513    1   -1.427
+   0.90264    513    514    1   -1.427
+   1.34912    767    768    1   -1.426
+   1.79736   1022   1023    1   -1.425
+   1.79912   1023   1023    0   -1.425
+   1.45986    830    831    1   -1.426
+   0.15381     87     88    1   -1.425
+   0.32256    183    184    1   -1.425
+   0.42627    242    243    1   -1.425
+   0.32607    185    186    1   -1.425
+   1.44229    820    821    1   -1.426
+Top-plate switch charge-injection offset: -1.426 mV = -0.81 LSB
+Code error vs ideal: max |err| = 1 LSB (offset only)
+Code error vs ideal + measured offset: max |err| = 0 LSB -> PASS
