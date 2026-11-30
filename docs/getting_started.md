@@ -69,9 +69,12 @@ Parameters are at the top of each script:
 ## Viewing the layout
 
 ```bash
-klayout layout/top/sar_adc.gds                       # GDS (all blocks flattened in)
-cd layout/top && magic -rcfile $PDK_ROOT/sky130A/libs.tech/magic/sky130A.magicrc sar_adc.mag
+layout/view_chip.sh              # full chip (sar_adc) in the Magic GUI
+layout/view_chip.sh cdac         # just the CDAC
+layout/view_chip.sh comparator   # just the comparator
+klayout layout/top/sar_adc.gds   # or the GDS in KLayout
 ```
-In Magic, the generated device cells live in `layout/devlib`, so first add the paths
-with `addpath ../cdac; addpath ../comparator; addpath ../devlib;
-addpath ../../openlane/sar_logic/final/mag`.
+
+Magic keys: `v` fits the view, `z` / `Z` zoom in / out on the box, `x` / `Shift-x`
+expand / unexpand the selected cell, `s` selects the cell under the cursor, and
+`:drc check` reruns DRC.
