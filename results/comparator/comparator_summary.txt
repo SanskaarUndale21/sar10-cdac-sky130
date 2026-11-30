@@ -1,13 +1,13 @@
-Polarity check (+1 mV/-1 mV x3): decisions ['1', '0', '1', '0', '1', '0'] -> PASS
-Decision delay at 1 mV input (clk -> SR-latch output): 20450 ps
+Polarity check (+5 mV/-5 mV x3): decisions ['1', '0', '1', '0', '1', '0'] -> PASS
+Decision delay at 5 mV input (clk -> SR-latch output): 461 ps
 Nominal (tt) threshold: rising +0.025 mV, falling -0.025 mV -> hysteresis 0.050 mV (resolution 0.05 mV)
-  MC seed  11: offset +11.63 mV
-  MC seed  12: offset +7.38 mV
-  MC seed  13: offset +13.88 mV
-  MC seed  14: offset -8.12 mV
-  MC seed  15: offset +3.38 mV
-  MC seed  16: offset -4.62 mV
-  MC seed  17: offset +2.88 mV
-  MC seed  18: offset +2.88 mV
-MC offset: mean +3.66 mV, sigma 6.99 mV (3.97 LSB)  [n=8]
+  MC seed  11: offset -7.37 mV
+  MC seed  12: offset -3.37 mV
+  MC seed  13: offset -11.62 mV
+  MC seed  14: offset +6.13 mV
+  MC seed  15: offset +4.63 mV
+  MC seed  16: offset -5.37 mV
+  MC seed  17: offset -7.37 mV
+  MC seed  18: offset +4.38 mV
+MC offset: mean -2.50 mV, sigma 6.25 mV (3.55 LSB)  [n=8]
 Note: comparator offset is a constant input-referred offset of the ADC (no DNL/INL impact); it is calibrated together with the top-plate offset.

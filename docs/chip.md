@@ -143,6 +143,6 @@ common-centroid array.
 ## 7. Known limitations / next steps
 * There is no pad ring and no ESD: the chip is a hard macro with pins at its boundary.
 * The Vin switch is a plain transmission gate (not bootstrapped).
-* The MIM unit is matching-limited: comparator offset (σ ≈ 7 mV) and MIM mismatch would be calibrated in a product.
+* The MIM unit is matching-limited: comparator offset (σ = 6.3 mV) and MIM mismatch would be calibrated in a product.
 * Parasitic resistance is not extracted (capacitance only). The CDAC settles in < 1 ns against a 17 ns budget, so it has large margin.
 * Signoff DRC is Magic's full sky130 deck. KLayout DRC and a density/fill pass would be the next tapeout steps.

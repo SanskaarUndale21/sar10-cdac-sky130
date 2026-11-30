@@ -5,7 +5,7 @@
 | 1 | Behavioural | `model/cdac_model.py`: ideal sanity check | binary & split exact (DNL = INL = 0) |
 | 2 | Behavioural | 500-run mismatch Monte Carlo | binary 0.32 LSB DNL, 82.6 % yield; split fails |
 | 3 | Behavioural | sine FFT with mismatch + kT/C + comparator noise | SNDR 60.3 dB, ENOB 9.73, SFDR 76 dBc |
-| 4 | Transistor | `comp_char.py`: StrongARM comparator | polarity PASS, offset ≈ 0, hysteresis < 0.05 mV, σ(offset) ≈ 7 mV |
+| 4 | Transistor | `comp_char.py`: StrongARM comparator | polarity PASS, offset ≈ 0, hysteresis < 0.05 mV, delay 0.46 ns, σ(offset) = 6.3 mV |
 | 5 | Transistor | `gen_cdac.py sar`: 16 closed-loop conversions, **real comparator** | **16/16 bit-exact** (after offset) |
 | 6 | Transistor | `gen_cdac.py weights`: `tt_mm` Monte Carlo | DNL 0.20–0.36, INL 0.24–0.31 LSB |
 | 7 | RTL | `tb_sar_logic.v`: all 1024 codes + analog-interface rules | **PASS, 0 errors** |
@@ -64,7 +64,7 @@ Running 16 conversions ...
    0.42616      242    242    0
    0.32597      185    185    0
    1.44218      820    820    0
-Code error (offset-corrected): max |err| = 0 LSB -> PASS
+Constant code shift (comparator offset) = +0 LSB; residual code error after removing it: max |err| = 0 LSB -> PASS
 ```
 
 ### Simulation-setup issue: floating nodes at t = 0
@@ -150,19 +150,19 @@ swept up and then down. That gives the switching threshold (offset) and any
 memory effect (hysteresis) directly, followed by an 8-seed mismatch Monte Carlo.
 
 ```
-Polarity check (+1 mV/-1 mV x3): decisions ['1', '0', '1', '0', '1', '0'] -> PASS
+Polarity check (+5 mV/-5 mV x3): decisions ['1', '0', '1', '0', '1', '0'] -> PASS
+Decision delay at 5 mV input (clk -> SR-latch output): 461 ps
 Nominal (tt) threshold: rising +0.025 mV, falling -0.025 mV -> hysteresis 0.050 mV (resolution 0.05 mV)
-  MC seed  11: offset +11.63 mV
-  MC seed  12: offset +7.38 mV
-  MC seed  13: offset +13.88 mV
-  MC seed  14: offset -8.12 mV
-  MC seed  15: offset +3.38 mV
-  MC seed  16: offset -4.62 mV
-  MC seed  17: offset +2.88 mV
-  MC seed  18: offset +2.88 mV
-MC offset: mean +3.66 mV, sigma 6.99 mV (3.97 LSB)  [n=8]
+  MC seed  11: offset -7.37 mV
+  MC seed  12: offset -3.37 mV
+  MC seed  13: offset -11.62 mV
+  MC seed  14: offset +6.13 mV
+  MC seed  15: offset +4.63 mV
+  MC seed  16: offset -5.37 mV
+  MC seed  17: offset -7.37 mV
+  MC seed  18: offset +4.38 mV
+MC offset: mean -2.50 mV, sigma 6.25 mV (3.55 LSB)  [n=8]
 Note: comparator offset is a constant input-referred offset of the ADC (no DNL/INL impact); it is calibrated together with the top-plate offset.
-(decision delay: 1.17 ns, measured on the extracted layout, see section 8)
 ```
 
 ### Bug 4: wrong decisions at ±1 mV

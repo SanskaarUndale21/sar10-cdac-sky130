@@ -30,8 +30,9 @@ introduces **no gain or linearity error** (the extracted factor here is 0.9916).
 ### Why bottom-plate sampling
 The top-plate switch opens first, while the bottom plates still sit at Vin. Its
 channel charge goes onto a node whose potential is always VCM, so the injected
-charge is **independent of Vin**: a pure offset. In simulation it is −1.43 mV
-(−0.81 LSB), constant within ±2 µV over the whole input range.
+charge is **independent of Vin**: a pure offset, constant within ±2 µV over the
+whole input range. In simulation it was −1.43 mV (−0.81 LSB) with the first,
+oversized top switch, and is −0.1 mV (−0.06 LSB) with the final 16 µm / 32 µm switch.
 
 ### Why go straight from sample to the MSB trial
 If all bottom plates first went to GND (a "hold" state), x would drop to
@@ -148,8 +149,8 @@ NOR SR latch:
 |---|---|---|
 | Systematic offset | ≈ 0 (±0.025 mV) | +1.3 mV |
 | Hysteresis / memory | < 0.05 mV | < 0.05 mV |
-| Decision delay (clk → q, 5 mV input) | – | 1.17 ns |
-| Random offset (8-run MC, `tt_mm`) | σ ≈ 7 mV | – |
+| Decision delay (clk → q, 5 mV input) | 0.46 ns | 1.17 ns |
+| Random offset (8-run MC, `tt_mm`) | σ = 6.3 mV | – |
 
 Every offset is a constant input-referred ADC offset: it shifts all codes
 equally and has no effect on DNL/INL. It is removed by the usual offset

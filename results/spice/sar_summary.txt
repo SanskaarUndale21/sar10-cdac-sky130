@@ -18,4 +18,4 @@ Running 16 conversions ...
    0.42616      242    242    0
    0.32597      185    185    0
    1.44218      820    820    0
-Code error (offset-corrected): max |err| = 0 LSB -> PASS
+Constant code shift (comparator offset) = +0 LSB; residual code error after removing it: max |err| = 0 LSB -> PASS
