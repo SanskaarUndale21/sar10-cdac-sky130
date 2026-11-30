@@ -7,13 +7,15 @@ module tb_sar_logic;
     reg clk = 0, rst_n = 0, start = 0;
     always #10 clk = ~clk;      // 50 MHz
 
-    wire sample, sample_top, eoc;
-    wire [N-1:0] ref_en, gnd_en, dout;
+    wire sn, sp, tn, tp, gn_dum, comp_clk, eoc;
+    wire [N-1:0] rp_n, gn, dout;
+    wire [N-1:0] ref_en = ~rp_n;      // bottom plate -> VREF
+    wire sample = sn;
     reg  cmp_keep;
 
-    sar_logic #(.N(N)) dut (.clk(clk), .rst_n(rst_n), .start(start),
-        .cmp_keep(cmp_keep), .sample(sample), .sample_top(sample_top),
-        .ref_en(ref_en), .gnd_en(gnd_en), .dout(dout), .eoc(eoc));
+    sar_logic #(.N(N)) dut (.clk(clk), .rst_n(rst_n), .start(start), .cmp_keep(cmp_keep),
+        .sn(sn), .sp(sp), .tn(tn), .tp(tp), .rp_n(rp_n), .gn(gn), .gn_dum(gn_dum),
+        .comp_clk(comp_clk), .dout(dout), .eoc(eoc));
 
     // ---- behavioural CDAC: binary weights, top-plate voltage ----------------
     real vin, vin_held = 0.0, cap [0:N-1], ctot;
@@ -54,8 +56,22 @@ module tb_sar_logic;
         $finish;
     end
 
-    always @(posedge clk) if (|(ref_en & gnd_en)) begin
-        $display("ERROR: ref_en and gnd_en overlap at %t", $time); errors = errors + 1;
+    // ---- analog-interface rules ------------------------------------------
+    always @(posedge clk or negedge clk) begin
+        #1;   // let combinational outputs settle
+        if (|(~rp_n & gn)) begin
+            $display("ERROR: VREF and GND switch on together at %t", $time); errors = errors + 1;
+        end
+        if (sn && (|(~rp_n) || |gn)) begin
+            $display("ERROR: VREF/GND switch on while sampling at %t", $time); errors = errors + 1;
+        end
+        if ((sp !== ~sn) || (tp !== ~tn)) begin
+            $display("ERROR: TG gates not complementary at %t", $time); errors = errors + 1;
+        end
+    end
+    // bottom-plate sampling: top plate must open before the bottom plates
+    always @(negedge sn) if (tn) begin
+        $display("ERROR: bottom plates released before top plate at %t", $time); errors = errors + 1;
     end
 
     initial begin

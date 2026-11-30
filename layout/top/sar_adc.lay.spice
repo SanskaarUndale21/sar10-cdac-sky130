@@ -1,0 +1,2407 @@
+* NGSPICE file created from sar_adc.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_4HESKE a_15_n200# a_n73_n200# a_n33_n288# VSUBS
+X0 a_15_n200# a_n33_n288# a_n73_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_X4T9AL a_15_n200# w_n109_n300# a_n33_n297# a_n73_n200#
+X0 a_15_n200# a_n33_n297# a_n73_n200# w_n109_n300# sky130_fd_pr__pfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_4WH2K8 a_30_n200# a_n88_n200# a_n33_n288# VSUBS
+X0 a_30_n200# a_n33_n288# a_n88_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.3
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_NWG6ZR a_n29_n400# a_n92_n488# a_89_n400# a_26_n488#
++ a_n147_n400# VSUBS
+X0 a_n29_n400# a_n92_n488# a_n147_n400# VSUBS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.29 as=1.16 ps=8.58 w=4 l=0.3
+X1 a_89_n400# a_26_n488# a_n29_n400# VSUBS sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=0.58 ps=4.29 w=4 l=0.3
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_XQP9AL a_n73_n400# a_15_n400# w_n109_n500# a_n33_n497#
+X0 a_15_n400# a_n33_n497# a_n73_n400# w_n109_n500# sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.15
+.ends
+
+.subckt comparator inp inn clk q qb vdd vss
+XIS_n m1_8872_678# vss m1_1312_678# vss sky130_fd_pr__nfet_01v8_4HESKE
+XIS_p m1_8872_678# vdd m1_1312_678# vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM10 m1_5888_588# vdd clk vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM0 m1_2690_948# vss clk vss sky130_fd_pr__nfet_01v8_4WH2K8
+XM1 m1_1224_858# inp m1_2690_948# inp m1_2690_948# vss sky130_fd_pr__nfet_01v8_NWG6ZR
+XM2 m1_5888_588# inn m1_2690_948# inn m1_2690_948# vss sky130_fd_pr__nfet_01v8_NWG6ZR
+XM4 m1_840_530# m1_5888_588# m1_1312_678# vss sky130_fd_pr__nfet_01v8_4HESKE
+XM3 m1_1312_678# m1_1224_858# m1_840_530# vss sky130_fd_pr__nfet_01v8_4HESKE
+XM5 m1_1312_678# vdd m1_840_530# vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM6 m1_840_530# vdd m1_1312_678# vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM7 m1_1312_678# vdd clk vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM8 m1_840_530# vdd clk vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM9 m1_1224_858# vdd clk vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XIR_n m1_10272_678# vss m1_840_530# vss sky130_fd_pr__nfet_01v8_4HESKE
+XIR_p m1_10272_678# vdd m1_840_530# vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XP2a m1_15032_5336# q vdd qb sky130_fd_pr__pfet_01v8_XQP9AL
+XP2b m1_18392_5336# qb vdd q sky130_fd_pr__pfet_01v8_XQP9AL
+XP1a vdd m1_15032_5336# vdd m1_10272_678# sky130_fd_pr__pfet_01v8_XQP9AL
+XP1b vdd m1_18392_5336# vdd m1_8872_678# sky130_fd_pr__pfet_01v8_XQP9AL
+XN2a q vss qb vss sky130_fd_pr__nfet_01v8_4HESKE
+XN2b qb vss q vss sky130_fd_pr__nfet_01v8_4HESKE
+XN1a q vss m1_10272_678# vss sky130_fd_pr__nfet_01v8_4HESKE
+XN1b qb vss m1_8872_678# vss sky130_fd_pr__nfet_01v8_4HESKE
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_PNPMGE a_n513_n200# a_n129_n200# a_399_n288# a_63_n200#
++ a_n225_n200# a_n657_222# a_n797_n200# a_495_222# a_111_222# a_n321_n200# a_591_n288#
++ a_639_n200# a_207_n288# a_n753_n288# a_735_n200# a_n33_n200# a_n369_n288# a_687_222#
++ a_303_222# a_447_n200# a_15_n288# a_n81_222# a_n177_n288# a_n561_n288# a_543_n200#
++ a_159_n200# a_n609_n200# a_n273_222# a_255_n200# a_n705_n200# a_351_n200# a_n417_n200#
++ a_n465_222# VSUBS
+X0 a_n705_n200# a_n753_n288# a_n797_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.62 ps=4.62 w=2 l=0.15
+X1 a_n33_n200# a_n81_222# a_n129_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X2 a_351_n200# a_303_222# a_255_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X3 a_n609_n200# a_n657_222# a_n705_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X4 a_255_n200# a_207_n288# a_159_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X5 a_n321_n200# a_n369_n288# a_n417_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X6 a_543_n200# a_495_222# a_447_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X7 a_159_n200# a_111_222# a_63_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X8 a_n225_n200# a_n273_222# a_n321_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X9 a_447_n200# a_399_n288# a_351_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X10 a_n513_n200# a_n561_n288# a_n609_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X11 a_63_n200# a_15_n288# a_n33_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X12 a_735_n200# a_687_222# a_639_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.62 pd=4.62 as=0.33 ps=2.33 w=2 l=0.15
+X13 a_n129_n200# a_n177_n288# a_n225_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X14 a_n417_n200# a_n465_222# a_n513_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X15 a_639_n200# a_591_n288# a_543_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_YXDSKL a_n81_n288# a_63_n200# a_n33_n200# a_15_222#
++ a_n125_n200# VSUBS
+X0 a_n33_n200# a_n81_n288# a_n125_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.62 ps=4.62 w=2 l=0.15
+X1 a_63_n200# a_15_222# a_n33_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.62 pd=4.62 as=0.33 ps=2.33 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_UUS8K8 a_n221_n200# a_n129_n200# a_63_n200# a_111_222#
++ a_n33_n200# a_15_n288# a_n81_222# a_n177_n288# a_159_n200# VSUBS
+X0 a_n33_n200# a_n81_222# a_n129_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X1 a_159_n200# a_111_222# a_63_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.62 pd=4.62 as=0.33 ps=2.33 w=2 l=0.15
+X2 a_63_n200# a_15_n288# a_n33_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X3 a_n129_n200# a_n177_n288# a_n221_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.62 ps=4.62 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_XRLSKY a_n129_n200# a_63_n200# a_n225_n200# a_111_222#
++ a_n321_n200# a_207_n288# a_n33_n200# a_n369_n288# a_303_222# a_15_n288# a_n81_222#
++ a_n177_n288# a_159_n200# a_n273_222# a_n413_n200# a_255_n200# a_351_n200# VSUBS
+X0 a_n33_n200# a_n81_222# a_n129_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X1 a_351_n200# a_303_222# a_255_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.62 pd=4.62 as=0.33 ps=2.33 w=2 l=0.15
+X2 a_255_n200# a_207_n288# a_159_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X3 a_n321_n200# a_n369_n288# a_n413_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.62 ps=4.62 w=2 l=0.15
+X4 a_159_n200# a_111_222# a_63_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X5 a_n225_n200# a_n273_222# a_n321_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X6 a_63_n200# a_15_n288# a_n33_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+X7 a_n129_n200# a_n177_n288# a_n225_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_UQK6GH a_n413_n400# a_111_431# a_255_n400# a_207_n497#
++ a_351_n400# a_n369_n497# a_303_431# a_n129_n400# a_63_n400# w_n449_n500# a_n225_n400#
++ a_15_n497# a_n81_431# a_n177_n497# a_n273_431# a_n321_n400# a_n33_n400# a_159_n400#
+X0 a_n129_n400# a_n177_n497# a_n225_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X1 a_n33_n400# a_n81_431# a_n129_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X2 a_351_n400# a_303_431# a_255_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=1.24 pd=8.62 as=0.66 ps=4.33 w=4 l=0.15
+X3 a_255_n400# a_207_n497# a_159_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X4 a_n321_n400# a_n369_n497# a_n413_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=1.24 ps=8.62 w=4 l=0.15
+X5 a_159_n400# a_111_431# a_63_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X6 a_n225_n400# a_n273_431# a_n321_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X7 a_63_n400# a_15_n497# a_n33_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_UQTYGH w_n161_n500# a_n125_n400# a_63_n400# a_15_431#
++ a_n33_n400# a_n81_n497#
+X0 a_n33_n400# a_n81_n497# a_n125_n400# w_n161_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=1.24 ps=8.62 w=4 l=0.15
+X1 a_63_n400# a_15_431# a_n33_n400# w_n161_n500# sky130_fd_pr__pfet_01v8 ad=1.24 pd=8.62 as=0.66 ps=4.33 w=4 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_XQ3SAL a_111_431# a_n221_n400# a_n129_n400# a_63_n400#
++ a_15_n497# a_n81_431# a_n177_n497# w_n257_n500# a_n33_n400# a_159_n400#
+X0 a_n129_n400# a_n177_n497# a_n221_n400# w_n257_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=1.24 ps=8.62 w=4 l=0.15
+X1 a_n33_n400# a_n81_431# a_n129_n400# w_n257_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X2 a_159_n400# a_111_431# a_63_n400# w_n257_n500# sky130_fd_pr__pfet_01v8 ad=1.24 pd=8.62 as=0.66 ps=4.33 w=4 l=0.15
+X3 a_63_n400# a_15_n497# a_n33_n400# w_n257_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_VC9T4W a_495_431# a_111_431# a_255_n400# a_n705_n400#
++ a_591_n497# a_207_n497# a_351_n400# a_n417_n400# a_n369_n497# a_n753_n497# a_687_431#
++ a_303_431# a_n513_n400# a_n129_n400# a_63_n400# w_n833_n500# a_n225_n400# a_15_n497#
++ a_n81_431# a_n177_n497# a_n561_n497# a_n273_431# a_n321_n400# a_n797_n400# a_639_n400#
++ a_735_n400# a_n33_n400# a_n465_431# a_447_n400# a_399_n497# a_543_n400# a_159_n400#
++ a_n609_n400# a_n657_431#
+X0 a_n129_n400# a_n177_n497# a_n225_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X1 a_n417_n400# a_n465_431# a_n513_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X2 a_639_n400# a_591_n497# a_543_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X3 a_n705_n400# a_n753_n497# a_n797_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=1.24 ps=8.62 w=4 l=0.15
+X4 a_n33_n400# a_n81_431# a_n129_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X5 a_351_n400# a_303_431# a_255_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X6 a_n609_n400# a_n657_431# a_n705_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X7 a_255_n400# a_207_n497# a_159_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X8 a_n321_n400# a_n369_n497# a_n417_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X9 a_543_n400# a_495_431# a_447_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X10 a_159_n400# a_111_431# a_63_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X11 a_n225_n400# a_n273_431# a_n321_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X12 a_447_n400# a_399_n497# a_351_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X13 a_n513_n400# a_n561_n497# a_n609_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X14 a_63_n400# a_15_n497# a_n33_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
+X15 a_735_n400# a_687_431# a_639_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=1.24 pd=8.62 as=0.66 ps=4.33 w=4 l=0.15
+.ends
+
+.subckt cdac gn_b9 rp_b9 gn_b8 rp_b8 gn_b7 rp_b7 gn_b6 rp_b6 gn_b5 rp_b5 gn_b4 rp_b4
++ gn_b3 rp_b3 gn_b2 rp_b2 gn_b1 rp_b1 gn_b0 rp_b0 gn_dum vin vref sn sp vss x vcm
++ tn tp vdd
+XMnleft_b3 m1_0_6480# vss gn_b3 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b9 m1_0_8160# m1_0_8160# sn m1_0_8160# vin sn vin sn sn m1_0_8160# sn m1_0_8160#
++ sn sn vin vin sn sn sn m1_0_8160# sn sn sn sn vin vin vin sn m1_0_8160# m1_0_8160#
++ vin vin sn vss sky130_fd_pr__nfet_01v8_PNPMGE
+XMnleft_dum m1_0_5360# vss gn_dum vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnleft_b4 m1_0_6760# vss gn_b4 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnleft_b5 m1_0_7040# vss gn_b5 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnleft_b6 gn_b6 vss m1_0_7320# gn_b6 vss vss sky130_fd_pr__nfet_01v8_YXDSKL
+XMnleft_b7 vss m1_0_7600# m1_0_7600# gn_b7 vss gn_b7 gn_b7 gn_b7 vss vss sky130_fd_pr__nfet_01v8_UUS8K8
+XMnleft_b8 m1_0_7880# m1_0_7880# vss gn_b8 m1_0_7880# gn_b8 vss gn_b8 gn_b8 gn_b8
++ gn_b8 gn_b8 vss gn_b8 vss m1_0_7880# vss vss sky130_fd_pr__nfet_01v8_XRLSKY
+XMnleft_b9 m1_0_8160# m1_0_8160# gn_b9 m1_0_8160# vss gn_b9 vss gn_b9 gn_b9 m1_0_8160#
++ gn_b9 m1_0_8160# gn_b9 gn_b9 vss vss gn_b9 gn_b9 gn_b9 m1_0_8160# gn_b9 gn_b9 gn_b9
++ gn_b9 vss vss vss gn_b9 m1_0_8160# m1_0_8160# vss vss gn_b9 vss sky130_fd_pr__nfet_01v8_PNPMGE
+XMpshared_b0 vin m1_0_5640# vdd sp sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_b1 vin m1_0_5920# vdd sp sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_b2 vin m1_0_6200# vdd sp sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_b3 vin m1_0_6480# vdd sp sky130_fd_pr__pfet_01v8_XQP9AL
+XMnshared_dum m1_0_5360# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMpshared_b4 vin m1_0_6760# vdd sp sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_b5 vin m1_0_7040# vdd sp sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_top vcm tp x tp vcm tp tp x x vdd vcm tp tp tp tp x vcm vcm sky130_fd_pr__pfet_01v8_UQK6GH
+XMpshared_b6 vdd vin vin sp m1_0_7320# sp sky130_fd_pr__pfet_01v8_UQTYGH
+XMpshared_b7 sp vin m1_0_7600# m1_0_7600# sp sp sp vdd vin vin sky130_fd_pr__pfet_01v8_XQ3SAL
+XMpshared_b8 vin sp m1_0_7880# sp vin sp sp m1_0_7880# m1_0_7880# vdd vin sp sp sp
++ sp m1_0_7880# vin vin sky130_fd_pr__pfet_01v8_UQK6GH
+XMpshared_b9 sp sp m1_0_8160# m1_0_8160# sp sp vin vin sp sp sp sp m1_0_8160# m1_0_8160#
++ m1_0_8160# vdd vin sp sp sp sp sp m1_0_8160# vin m1_0_8160# vin vin sp m1_0_8160#
++ sp vin vin vin sp sky130_fd_pr__pfet_01v8_VC9T4W
+XMpright_b0 vref m1_0_5640# vdd rp_b0 sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b1 vref m1_0_5920# vdd rp_b1 sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b2 vref m1_0_6200# vdd rp_b2 sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b3 vref m1_0_6480# vdd rp_b3 sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b4 vref m1_0_6760# vdd rp_b4 sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b6 vdd vref vref rp_b6 m1_0_7320# rp_b6 sky130_fd_pr__pfet_01v8_UQTYGH
+XMpright_b5 vref m1_0_7040# vdd rp_b5 sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b7 rp_b7 vref m1_0_7600# m1_0_7600# rp_b7 rp_b7 rp_b7 vdd vref vref sky130_fd_pr__pfet_01v8_XQ3SAL
+XMpright_b8 vref rp_b8 m1_0_7880# rp_b8 vref rp_b8 rp_b8 m1_0_7880# m1_0_7880# vdd
++ vref rp_b8 rp_b8 rp_b8 rp_b8 m1_0_7880# vref vref sky130_fd_pr__pfet_01v8_UQK6GH
+XMpright_b9 rp_b9 rp_b9 m1_0_8160# m1_0_8160# rp_b9 rp_b9 vref vref rp_b9 rp_b9 rp_b9
++ rp_b9 m1_0_8160# m1_0_8160# m1_0_8160# vdd vref rp_b9 rp_b9 rp_b9 rp_b9 rp_b9 m1_0_8160#
++ vref m1_0_8160# vref vref rp_b9 m1_0_8160# rp_b9 vref vref vref rp_b9 sky130_fd_pr__pfet_01v8_VC9T4W
+XMnshared_b0 m1_0_5640# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_top x x vcm tn x tn vcm tn tn tn tn tn vcm tn vcm x vcm vss sky130_fd_pr__nfet_01v8_XRLSKY
+XMpshared_dum vin m1_0_5360# vdd sp sky130_fd_pr__pfet_01v8_XQP9AL
+XMnshared_b1 m1_0_5920# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b2 m1_0_6200# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b3 m1_0_6480# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b4 m1_0_6760# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b5 m1_0_7040# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnleft_b0 m1_0_5640# vss gn_b0 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b6 sn vin m1_0_7320# sn vin vss sky130_fd_pr__nfet_01v8_YXDSKL
+XMnleft_b1 m1_0_5920# vss gn_b1 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b7 vin m1_0_7600# m1_0_7600# sn vin sn sn sn vin vss sky130_fd_pr__nfet_01v8_UUS8K8
+XMnleft_b2 m1_0_6200# vss gn_b2 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b8 m1_0_7880# m1_0_7880# vin sn m1_0_7880# sn vin sn sn sn sn sn vin sn
++ vin m1_0_7880# vin vss sky130_fd_pr__nfet_01v8_XRLSKY
+X0 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X2 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X3 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X4 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X5 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X6 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X7 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X8 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X9 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X10 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X11 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X12 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X13 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X14 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X15 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X16 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X17 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X18 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X19 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X20 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X21 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X22 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X23 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X24 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X25 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X26 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X27 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X28 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X29 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X30 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X31 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X32 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X33 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X34 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X35 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X36 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X37 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X38 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X39 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X40 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X41 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X42 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X43 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X44 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X45 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X46 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X47 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X48 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X49 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X50 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X51 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X52 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X53 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X54 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X55 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X56 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X57 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X58 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X59 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X60 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X61 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X62 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X63 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X64 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X65 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X66 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X67 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X68 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X69 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X70 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X71 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X72 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X73 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X74 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X75 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X76 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X77 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X78 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X79 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X80 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X81 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X82 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X83 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X84 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X85 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X86 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X87 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X88 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X89 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X90 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X91 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X92 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X93 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X94 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X95 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X96 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X97 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X98 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X99 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X100 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X101 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X102 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X103 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X104 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X105 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X106 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X107 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X108 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X109 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X110 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X111 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X112 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X113 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X114 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X115 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X116 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X117 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X118 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X119 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X120 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X121 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X122 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X123 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X124 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X125 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X126 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X127 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X128 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X129 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X130 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X131 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X132 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X133 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X134 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X135 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X136 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X137 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X138 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X139 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X140 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X141 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X142 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X143 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X144 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X145 x m1_0_6200# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X146 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X147 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X148 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X149 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X150 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X151 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X152 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X153 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X154 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X155 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X156 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X157 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X158 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X159 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X160 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X161 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X162 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X163 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X164 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X165 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X166 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X167 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X168 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X169 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X170 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X171 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X172 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X173 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X174 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X175 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X176 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X177 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X178 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X179 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X180 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X181 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X182 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X183 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X184 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X185 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X186 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X187 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X188 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X189 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X190 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X191 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X192 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X193 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X194 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X195 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X196 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X197 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X198 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X199 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X200 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X201 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X202 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X203 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X204 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X205 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X206 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X207 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X208 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X209 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X210 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X211 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X212 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X213 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X214 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X215 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X216 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X217 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X218 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X219 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X220 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X221 x m1_0_6200# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X222 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X223 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X224 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X225 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X226 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X227 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X228 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X229 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X230 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X231 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X232 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X233 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X234 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X235 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X236 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X237 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X238 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X239 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X240 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X241 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X242 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X243 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X244 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X245 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X246 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X247 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X248 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X249 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X250 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X251 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X252 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X253 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X254 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X255 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X256 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X257 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X258 x m1_0_5640# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X259 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X260 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X261 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X262 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X263 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X264 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X265 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X266 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X267 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X268 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X269 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X270 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X271 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X272 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X273 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X274 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X275 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X276 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X277 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X278 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X279 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X280 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X281 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X282 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X283 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X284 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X285 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X286 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X287 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X288 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X289 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X290 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X291 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X292 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X293 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X294 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X295 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X296 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X297 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X298 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X299 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X300 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X301 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X302 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X303 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X304 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X305 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X306 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X307 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X308 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X309 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X310 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X311 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X312 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X313 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X314 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X315 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X316 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X317 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X318 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X319 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X320 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X321 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X322 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X323 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X324 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X325 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X326 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X327 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X328 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X329 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X330 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X331 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X332 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X333 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X334 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X335 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X336 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X337 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X338 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X339 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X340 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X341 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X342 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X343 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X344 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X345 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X346 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X347 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X348 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X349 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X350 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X351 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X352 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X353 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X354 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X355 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X356 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X357 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X358 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X359 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X360 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X361 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X362 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X363 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X364 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X365 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X366 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X367 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X368 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X369 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X370 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X371 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X372 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X373 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X374 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X375 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X376 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X377 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X378 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X379 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X380 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X381 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X382 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X383 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X384 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X385 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X386 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X387 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X388 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X389 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X390 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X391 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X392 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X393 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X394 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X395 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X396 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X397 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X398 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X399 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X400 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X401 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X402 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X403 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X404 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X405 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X406 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X407 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X408 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X409 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X410 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X411 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X412 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X413 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X414 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X415 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X416 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X417 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X418 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X419 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X420 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X421 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X422 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X423 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X424 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X425 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X426 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X427 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X428 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X429 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X430 x m1_0_6200# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X431 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X432 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X433 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X434 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X435 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X436 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X437 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X438 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X439 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X440 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X441 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X442 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X443 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X444 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X445 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X446 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X447 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X448 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X449 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X450 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X451 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X452 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X453 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X454 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X455 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X456 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X457 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X458 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X459 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X460 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X461 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X462 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X463 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X464 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X465 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X466 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X467 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X468 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X469 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X470 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X471 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X472 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X473 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X474 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X475 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X476 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X477 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X478 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X479 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X480 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X481 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X482 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X483 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X484 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X485 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X486 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X487 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X488 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X489 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X490 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X491 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X492 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X493 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X494 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X495 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X496 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X497 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X498 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X499 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X500 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X501 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X502 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X503 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X504 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X505 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X506 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X507 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X508 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X509 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X510 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X511 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X512 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X513 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X514 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X515 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X516 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X517 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X518 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X519 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X520 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X521 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X522 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X523 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X524 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X525 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X526 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X527 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X528 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X529 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X530 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X531 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X532 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X533 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X534 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X535 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X536 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X537 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X538 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X539 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X540 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X541 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X542 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X543 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X544 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X545 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X546 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X547 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X548 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X549 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X550 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X551 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X552 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X553 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X554 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X555 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X556 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X557 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X558 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X559 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X560 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X561 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X562 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X563 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X564 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X565 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X566 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X567 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X568 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X569 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X570 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X571 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X572 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X573 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X574 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X575 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X576 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X577 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X578 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X579 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X580 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X581 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X582 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X583 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X584 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X585 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X586 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X587 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X588 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X589 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X590 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X591 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X592 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X593 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X594 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X595 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X596 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X597 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X598 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X599 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X600 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X601 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X602 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X603 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X604 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X605 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X606 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X607 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X608 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X609 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X610 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X611 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X612 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X613 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X614 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X615 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X616 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X617 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X618 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X619 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X620 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X621 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X622 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X623 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X624 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X625 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X626 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X627 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X628 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X629 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X630 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X631 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X632 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X633 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X634 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X635 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X636 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X637 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X638 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X639 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X640 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X641 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X642 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X643 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X644 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X645 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X646 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X647 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X648 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X649 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X650 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X651 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X652 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X653 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X654 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X655 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X656 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X657 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X658 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X659 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X660 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X661 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X662 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X663 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X664 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X665 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X666 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X667 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X668 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X669 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X670 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X671 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X672 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X673 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X674 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X675 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X676 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X677 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X678 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X679 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X680 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X681 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X682 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X683 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X684 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X685 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X686 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X687 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X688 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X689 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X690 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X691 x m1_0_5920# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X692 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X693 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X694 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X695 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X696 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X697 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X698 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X699 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X700 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X701 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X702 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X703 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X704 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X705 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X706 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X707 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X708 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X709 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X710 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X711 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X712 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X713 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X714 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X715 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X716 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X717 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X718 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X719 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X720 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X721 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X722 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X723 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X724 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X725 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X726 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X727 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X728 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X729 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X730 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X731 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X732 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X733 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X734 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X735 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X736 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X737 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X738 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X739 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X740 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X741 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X742 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X743 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X744 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X745 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X746 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X747 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X748 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X749 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X750 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X751 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X752 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X753 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X754 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X755 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X756 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X757 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X758 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X759 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X760 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X761 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X762 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X763 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X764 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X765 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X766 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X767 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X768 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X769 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X770 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X771 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X772 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X773 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X774 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X775 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X776 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X777 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X778 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X779 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X780 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X781 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X782 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X783 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X784 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X785 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X786 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X787 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X788 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X789 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X790 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X791 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X792 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X793 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X794 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X795 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X796 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X797 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X798 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X799 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X800 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X801 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X802 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X803 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X804 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X805 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X806 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X807 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X808 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X809 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X810 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X811 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X812 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X813 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X814 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X815 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X816 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X817 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X818 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X819 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X820 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X821 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X822 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X823 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X824 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X825 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X826 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X827 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X828 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X829 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X830 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X831 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X832 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X833 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X834 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X835 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X836 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X837 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X838 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X839 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X840 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X841 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X842 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X843 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X844 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X845 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X846 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X847 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X848 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X849 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X850 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X851 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X852 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X853 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X854 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X855 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X856 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X857 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X858 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X859 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X860 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X861 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X862 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X863 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X864 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X865 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X866 x m1_0_6200# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X867 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X868 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X869 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X870 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X871 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X872 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X873 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X874 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X875 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X876 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X877 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X878 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X879 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X880 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X881 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X882 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X883 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X884 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X885 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X886 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X887 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X888 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X889 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X890 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X891 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X892 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X893 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X894 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X895 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X896 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X897 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X898 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X899 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X900 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X901 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X902 x m1_0_5360# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X903 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X904 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X905 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X906 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X907 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X908 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X909 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X910 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X911 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X912 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X913 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X914 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X915 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X916 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X917 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X918 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X919 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X920 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X921 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X922 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X923 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X924 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X925 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X926 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X927 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X928 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X929 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X930 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X931 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X932 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X933 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X934 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X935 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X936 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X937 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X938 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X939 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X940 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X941 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X942 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X943 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X944 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X945 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X946 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X947 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X948 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X949 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X950 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X951 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X952 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X953 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X954 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X955 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X956 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X957 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X958 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X959 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X960 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X961 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X962 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X963 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X964 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X965 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X966 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X967 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X968 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X969 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X970 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X971 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X972 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X973 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X974 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X975 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X976 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X977 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X978 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X979 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X980 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X981 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X982 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X983 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X984 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X985 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X986 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X987 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X988 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X989 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X990 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X991 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X992 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X993 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X994 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X995 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X996 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X997 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X998 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X999 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1000 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1001 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1002 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1003 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1004 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1005 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1006 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1007 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1008 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1009 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1010 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1011 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1012 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1013 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1014 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1015 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1016 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1017 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1018 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1019 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1020 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1021 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1022 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1023 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1024 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1025 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1026 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1027 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1028 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1029 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1030 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1031 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1032 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1033 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1034 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1035 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1036 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1037 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1038 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1039 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1040 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1041 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1042 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1043 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1044 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1045 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1046 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1047 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1048 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1049 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1050 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1051 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1052 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1053 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1054 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1055 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1056 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1057 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1058 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1059 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1060 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1061 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1062 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1063 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1064 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1065 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1066 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1067 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1068 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1069 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1070 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1071 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1072 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1073 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1074 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1075 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1076 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1077 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1078 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1079 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1080 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1081 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1082 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1083 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1084 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1085 x m1_0_5920# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1086 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1087 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+.ends
+
+.subckt sky130_ef_sc_hd__decap_12 VGND VPWR VPB VNB
+X0 VPWR VGND VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2262 pd=2.26 as=0.4524 ps=4.52 w=0.87 l=4.73
+X1 VGND VPWR VGND VNB sky130_fd_pr__nfet_01v8 ad=0.143 pd=1.62 as=0.286 ps=3.24 w=0.55 l=4.73
+.ends
+
+.subckt sky130_fd_sc_hd__dfrtp_1 CLK D RESET_B VGND VNB VPB VPWR Q
+X0 a_1217_47# a_27_47# a_1108_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X1 a_805_47# a_761_289# a_639_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X2 a_1108_47# a_193_47# a_761_289# VNB sky130_fd_pr__nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X3 a_1283_21# a_1108_47# a_1462_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X4 a_651_413# a_27_47# a_543_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X5 VGND RESET_B a_805_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X6 Q a_1283_21# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.3012 ps=2.66 w=1 l=0.15
+X7 VPWR CLK a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X8 a_448_47# D VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X9 a_761_289# a_543_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X10 a_193_47# a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X11 a_1108_47# a_27_47# a_761_289# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X12 a_543_47# a_27_47# a_448_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X13 a_1462_47# RESET_B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X14 a_543_47# a_193_47# a_448_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X15 a_448_47# D VGND VNB sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X16 VPWR a_1283_21# a_1270_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X17 VPWR a_1108_47# a_1283_21# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X18 a_1270_413# a_193_47# a_1108_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X19 a_193_47# a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X20 a_1283_21# RESET_B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X21 VPWR a_761_289# a_651_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X22 Q a_1283_21# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.2087 ps=2.02 w=0.65 l=0.15
+X23 a_639_47# a_193_47# a_543_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X24 VGND a_1283_21# a_1217_47# VNB sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X25 a_651_413# RESET_B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X26 VGND CLK a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X27 a_761_289# a_543_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__decap_4 VGND VNB VPB VPWR
+X0 VPWR VGND VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2262 pd=2.26 as=0.4524 ps=4.52 w=0.87 l=1.05
+X1 VGND VPWR VGND VNB sky130_fd_pr__nfet_01v8 ad=0.143 pd=1.62 as=0.286 ps=3.24 w=0.55 l=1.05
+.ends
+
+.subckt sky130_fd_sc_hd__nand2_1 A B VGND VNB VPB VPWR Y
+X0 VPWR A Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X1 Y A a_113_47# VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X2 a_113_47# B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+X3 Y B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__clkbuf_1 A VGND VNB VPB VPWR X
+X0 VPWR a_75_212# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.11455 pd=1.08 as=0.2054 ps=2.1 w=0.79 l=0.15
+X1 a_75_212# A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1352 pd=1.56 as=0.0754 ps=0.81 w=0.52 l=0.15
+X2 a_75_212# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2054 pd=2.1 as=0.11455 ps=1.08 w=0.79 l=0.15
+X3 VGND a_75_212# X VNB sky130_fd_pr__nfet_01v8 ad=0.0754 pd=0.81 as=0.1352 ps=1.56 w=0.52 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__decap_8 VGND VNB VPB VPWR
+X0 VPWR VGND VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2262 pd=2.26 as=0.4524 ps=4.52 w=0.87 l=2.89
+X1 VGND VPWR VGND VNB sky130_fd_pr__nfet_01v8 ad=0.143 pd=1.62 as=0.286 ps=3.24 w=0.55 l=2.89
+.ends
+
+.subckt sky130_fd_sc_hd__decap_3 VGND VNB VPB VPWR
+X0 VPWR VGND VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2262 pd=2.26 as=0.4524 ps=4.52 w=0.87 l=0.59
+X1 VGND VPWR VGND VNB sky130_fd_pr__nfet_01v8 ad=0.143 pd=1.62 as=0.286 ps=3.24 w=0.55 l=0.59
+.ends
+
+.subckt sky130_fd_sc_hd__decap_6 VGND VNB VPB VPWR
+X0 VPWR VGND VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2262 pd=2.26 as=0.4524 ps=4.52 w=0.87 l=1.97
+X1 VGND VPWR VGND VNB sky130_fd_pr__nfet_01v8 ad=0.143 pd=1.62 as=0.286 ps=3.24 w=0.55 l=1.97
+.ends
+
+.subckt sky130_fd_sc_hd__buf_4 A VGND VNB VPB VPWR X
+X0 VPWR a_27_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X1 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X2 VPWR a_27_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X3 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X4 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X5 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X6 VGND a_27_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X7 VGND a_27_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X8 VPWR A a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X9 VGND A a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__or2b_1 A B_N VGND VNB VPB VPWR X
+X0 a_219_297# a_27_53# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1575 ps=1.17 w=0.42 l=0.15
+X1 VGND B_N a_27_53# VNB sky130_fd_pr__nfet_01v8 ad=0.1575 pd=1.17 as=0.1092 ps=1.36 w=0.42 l=0.15
+X2 VPWR A a_301_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14825 pd=1.34 as=0.0441 ps=0.63 w=0.42 l=0.15
+X3 X a_219_297# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1755 pd=1.84 as=0.101875 ps=0.99 w=0.65 l=0.15
+X4 a_301_297# a_27_53# a_219_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0441 pd=0.63 as=0.1092 ps=1.36 w=0.42 l=0.15
+X5 X a_219_297# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.27 pd=2.54 as=0.14825 ps=1.34 w=1 l=0.15
+X6 a_27_53# B_N VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1176 pd=1.4 as=0.1092 ps=1.36 w=0.42 l=0.15
+X7 VGND A a_219_297# VNB sky130_fd_pr__nfet_01v8 ad=0.101875 pd=0.99 as=0.0567 ps=0.69 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__a22o_1 A1 A2 B1 B2 VGND VNB VPB VPWR X
+X0 VPWR A2 a_109_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.155 pd=1.31 as=0.16 ps=1.32 w=1 l=0.15
+X1 a_27_297# B1 a_109_47# VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.07475 ps=0.88 w=0.65 l=0.15
+X2 VGND A2 a_373_47# VNB sky130_fd_pr__nfet_01v8 ad=0.10075 pd=0.96 as=0.11375 ps=1 w=0.65 l=0.15
+X3 X a_27_297# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.155 ps=1.31 w=1 l=0.15
+X4 a_27_297# B1 a_109_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.25285 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X5 a_109_297# A1 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.16 pd=1.32 as=0.2529 ps=2.52 w=1 l=0.15
+X6 a_373_47# A1 a_27_297# VNB sky130_fd_pr__nfet_01v8 ad=0.11375 pd=1 as=0.169 ps=1.82 w=0.65 l=0.15
+X7 X a_27_297# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.10075 ps=0.96 w=0.65 l=0.15
+X8 a_109_297# B2 a_27_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X9 a_109_47# B2 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.07475 pd=0.88 as=0.169 ps=1.82 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__dfrtp_2 CLK D RESET_B VGND VNB VPB VPWR Q
+X0 a_1217_47# a_27_47# a_1108_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X1 a_805_47# a_761_289# a_639_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X2 VGND a_1283_21# Q VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X3 a_1108_47# a_193_47# a_761_289# VNB sky130_fd_pr__nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X4 a_1283_21# a_1108_47# a_1462_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X5 a_651_413# a_27_47# a_543_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X6 VPWR a_1283_21# Q VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X7 VGND RESET_B a_805_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X8 Q a_1283_21# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.3012 ps=2.66 w=1 l=0.15
+X9 VPWR CLK a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X10 a_448_47# D VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X11 a_761_289# a_543_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X12 a_193_47# a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X13 a_1108_47# a_27_47# a_761_289# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X14 a_543_47# a_27_47# a_448_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X15 a_1462_47# RESET_B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X16 a_543_47# a_193_47# a_448_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X17 a_448_47# D VGND VNB sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X18 VPWR a_1283_21# a_1270_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X19 VPWR a_1108_47# a_1283_21# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X20 a_1270_413# a_193_47# a_1108_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X21 a_193_47# a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X22 a_1283_21# RESET_B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X23 VPWR a_761_289# a_651_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X24 Q a_1283_21# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.2087 ps=2.02 w=0.65 l=0.15
+X25 a_639_47# a_193_47# a_543_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X26 VGND a_1283_21# a_1217_47# VNB sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X27 a_651_413# RESET_B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X28 VGND CLK a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X29 a_761_289# a_543_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__a21o_1 A1 A2 B1 VGND VNB VPB VPWR X
+X0 a_81_21# B1 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.089375 pd=0.925 as=0.25675 ps=1.44 w=0.65 l=0.15
+X1 a_299_297# B1 a_81_21# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1375 pd=1.275 as=0.26 ps=2.52 w=1 l=0.15
+X2 VPWR a_81_21# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.26 ps=2.52 w=1 l=0.15
+X3 VPWR A1 a_299_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.1375 ps=1.275 w=1 l=0.15
+X4 VGND a_81_21# X VNB sky130_fd_pr__nfet_01v8 ad=0.25675 pd=1.44 as=0.169 ps=1.82 w=0.65 l=0.15
+X5 VGND A2 a_384_47# VNB sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.091 ps=0.93 w=0.65 l=0.15
+X6 a_299_297# A2 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.14 ps=1.28 w=1 l=0.15
+X7 a_384_47# A1 a_81_21# VNB sky130_fd_pr__nfet_01v8 ad=0.091 pd=0.93 as=0.089375 ps=0.925 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__a31o_1 A1 A2 A3 B1 VGND VNB VPB VPWR X
+X0 VPWR a_80_21# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1725 pd=1.345 as=0.265 ps=2.53 w=1 l=0.15
+X1 a_209_297# A3 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.16 pd=1.32 as=0.1725 ps=1.345 w=1 l=0.15
+X2 a_303_47# A2 a_209_47# VNB sky130_fd_pr__nfet_01v8 ad=0.10725 pd=0.98 as=0.104 ps=0.97 w=0.65 l=0.15
+X3 a_209_47# A3 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.104 pd=0.97 as=0.112125 ps=0.995 w=0.65 l=0.15
+X4 VGND a_80_21# X VNB sky130_fd_pr__nfet_01v8 ad=0.112125 pd=0.995 as=0.17225 ps=1.83 w=0.65 l=0.15
+X5 VGND B1 a_80_21# VNB sky130_fd_pr__nfet_01v8 ad=0.208 pd=1.94 as=0.10725 ps=0.98 w=0.65 l=0.15
+X6 a_80_21# A1 a_303_47# VNB sky130_fd_pr__nfet_01v8 ad=0.10725 pd=0.98 as=0.10725 ps=0.98 w=0.65 l=0.15
+X7 VPWR A2 a_209_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.165 pd=1.33 as=0.16 ps=1.32 w=1 l=0.15
+X8 a_80_21# B1 a_209_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.32 pd=2.64 as=0.165 ps=1.33 w=1 l=0.15
+X9 a_209_297# A1 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.165 pd=1.33 as=0.165 ps=1.33 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__or3b_2 A B C_N VGND VNB VPB VPWR X
+X0 a_388_297# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.14825 ps=1.34 w=0.42 l=0.15
+X1 VPWR C_N a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14575 pd=1.335 as=0.1092 ps=1.36 w=0.42 l=0.15
+X2 VGND a_176_21# X VNB sky130_fd_pr__nfet_01v8 ad=0.101875 pd=0.99 as=0.08775 ps=0.92 w=0.65 l=0.15
+X3 X a_176_21# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.10025 ps=0.985 w=0.65 l=0.15
+X4 VPWR a_176_21# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14825 pd=1.34 as=0.135 ps=1.27 w=1 l=0.15
+X5 VGND B a_176_21# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.0567 ps=0.69 w=0.42 l=0.15
+X6 X a_176_21# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.14575 ps=1.335 w=1 l=0.15
+X7 a_176_21# a_27_47# a_472_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X8 a_472_297# B a_388_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0567 ps=0.69 w=0.42 l=0.15
+X9 a_176_21# A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.101875 ps=0.99 w=0.42 l=0.15
+X10 a_176_21# a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X11 VGND C_N a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.10025 pd=0.985 as=0.1092 ps=1.36 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__dfrtp_4 CLK D RESET_B VGND VNB VPB VPWR Q
+X0 a_1217_47# a_27_47# a_1108_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0669 pd=0.75 as=0.0711 ps=0.755 w=0.36 l=0.15
+X1 a_805_47# a_761_289# a_639_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1401 ps=1.1 w=0.42 l=0.15
+X2 a_1108_47# a_193_47# a_761_289# VNB sky130_fd_pr__nfet_01v8 ad=0.0711 pd=0.755 as=0.0999 ps=0.985 w=0.36 l=0.15
+X3 a_1283_21# a_1108_47# a_1462_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.06405 ps=0.725 w=0.42 l=0.15
+X4 a_651_413# a_27_47# a_543_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1155 pd=0.97 as=0.07245 ps=0.765 w=0.42 l=0.15
+X5 VGND RESET_B a_805_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1346 pd=1.15 as=0.0441 ps=0.63 w=0.42 l=0.15
+X6 VPWR a_1283_21# Q VPB sky130_fd_pr__pfet_01v8_hvt ad=0.305 pd=2.61 as=0.135 ps=1.27 w=1 l=0.15
+X7 VPWR CLK a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X8 a_448_47# D VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0651 pd=0.73 as=0.1092 ps=1.36 w=0.42 l=0.15
+X9 Q a_1283_21# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X10 VPWR a_1283_21# Q VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X11 a_761_289# a_543_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0999 pd=0.985 as=0.1346 ps=1.15 w=0.64 l=0.15
+X12 Q a_1283_21# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+X13 a_193_47# a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X14 a_1108_47# a_27_47# a_761_289# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0588 pd=0.7 as=0.12915 ps=1.185 w=0.42 l=0.15
+X15 a_543_47# a_27_47# a_448_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0594 pd=0.69 as=0.066 ps=0.745 w=0.36 l=0.15
+X16 a_1462_47# RESET_B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.06405 pd=0.725 as=0.12495 ps=1.015 w=0.42 l=0.15
+X17 a_543_47# a_193_47# a_448_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.07245 pd=0.765 as=0.0651 ps=0.73 w=0.42 l=0.15
+X18 a_448_47# D VGND VNB sky130_fd_pr__nfet_01v8 ad=0.066 pd=0.745 as=0.2205 ps=1.89 w=0.42 l=0.15
+X19 VPWR a_1283_21# a_1270_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0567 ps=0.69 w=0.42 l=0.15
+X20 VPWR a_1108_47# a_1283_21# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1134 pd=1.38 as=0.0567 ps=0.69 w=0.42 l=0.15
+X21 Q a_1283_21# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X22 a_1270_413# a_193_47# a_1108_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0588 ps=0.7 w=0.42 l=0.15
+X23 a_193_47# a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X24 a_1283_21# RESET_B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0819 ps=0.81 w=0.42 l=0.15
+X25 VGND a_1283_21# Q VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X26 VGND a_1283_21# Q VNB sky130_fd_pr__nfet_01v8 ad=0.182 pd=1.86 as=0.08775 ps=0.92 w=0.65 l=0.15
+X27 VPWR a_761_289# a_651_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.07035 pd=0.755 as=0.1155 ps=0.97 w=0.42 l=0.15
+X28 a_639_47# a_193_47# a_543_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1401 pd=1.1 as=0.0594 ps=0.69 w=0.36 l=0.15
+X29 VGND a_1283_21# a_1217_47# VNB sky130_fd_pr__nfet_01v8 ad=0.12495 pd=1.015 as=0.0669 ps=0.75 w=0.42 l=0.15
+X30 a_651_413# RESET_B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.07035 ps=0.755 w=0.42 l=0.15
+X31 VGND CLK a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X32 a_761_289# a_543_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.12915 pd=1.185 as=0.2184 ps=2.2 w=0.84 l=0.15
+X33 Q a_1283_21# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__a32o_1 A1 A2 A3 B1 B2 VGND VNB VPB VPWR X
+X0 a_93_21# A1 a_346_47# VNB sky130_fd_pr__nfet_01v8 ad=0.143 pd=1.09 as=0.14625 ps=1.1 w=0.65 l=0.15
+X1 a_93_21# B1 a_250_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.185 ps=1.37 w=1 l=0.15
+X2 a_584_47# B1 a_93_21# VNB sky130_fd_pr__nfet_01v8 ad=0.06825 pd=0.86 as=0.143 ps=1.09 w=0.65 l=0.15
+X3 VPWR a_93_21# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2425 pd=1.485 as=0.33 ps=2.66 w=1 l=0.15
+X4 VGND B2 a_584_47# VNB sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.06825 ps=0.86 w=0.65 l=0.15
+X5 a_256_47# A3 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0975 pd=0.95 as=0.167375 ps=1.165 w=0.65 l=0.15
+X6 a_250_297# B2 a_93_21# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.14 ps=1.28 w=1 l=0.15
+X7 VGND a_93_21# X VNB sky130_fd_pr__nfet_01v8 ad=0.167375 pd=1.165 as=0.2145 ps=1.96 w=0.65 l=0.15
+X8 a_250_297# A3 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.165 pd=1.33 as=0.2425 ps=1.485 w=1 l=0.15
+X9 VPWR A2 a_250_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.225 pd=1.45 as=0.165 ps=1.33 w=1 l=0.15
+X10 a_250_297# A1 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.185 pd=1.37 as=0.225 ps=1.45 w=1 l=0.15
+X11 a_346_47# A2 a_256_47# VNB sky130_fd_pr__nfet_01v8 ad=0.14625 pd=1.1 as=0.0975 ps=0.95 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__and2_1 A B VGND VNB VPB VPWR X
+X0 VPWR B a_59_75# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.16655 pd=1.39 as=0.0567 ps=0.69 w=0.42 l=0.15
+X1 X a_59_75# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.475 pd=2.95 as=0.16655 ps=1.39 w=1 l=0.15
+X2 VGND B a_145_75# VNB sky130_fd_pr__nfet_01v8 ad=0.1118 pd=1.04 as=0.0567 ps=0.69 w=0.42 l=0.15
+X3 a_59_75# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.1176 ps=1.4 w=0.42 l=0.15
+X4 X a_59_75# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.182 pd=1.86 as=0.1118 ps=1.04 w=0.65 l=0.15
+X5 a_145_75# A a_59_75# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1176 ps=1.4 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__dfstp_1 CLK D SET_B VGND VNB VPB VPWR Q
+X0 VGND a_652_21# a_586_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0882 pd=0.84 as=0.06705 ps=0.75 w=0.42 l=0.15
+X1 a_956_413# a_476_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0483 pd=0.65 as=0.0567 ps=0.69 w=0.42 l=0.15
+X2 VPWR a_476_47# a_652_21# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0567 ps=0.69 w=0.42 l=0.15
+X3 a_586_47# a_193_47# a_476_47# VNB sky130_fd_pr__nfet_01v8 ad=0.06705 pd=0.75 as=0.072 ps=0.76 w=0.36 l=0.15
+X4 VPWR CLK a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0864 pd=0.91 as=0.1664 ps=1.8 w=0.64 l=0.15
+X5 a_476_47# a_27_47# a_381_47# VNB sky130_fd_pr__nfet_01v8 ad=0.072 pd=0.76 as=0.0935 ps=0.965 w=0.36 l=0.15
+X6 a_1056_47# a_476_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1092 ps=1.36 w=0.42 l=0.15
+X7 a_381_47# D VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.12495 pd=1.175 as=0.2184 ps=2.2 w=0.84 l=0.15
+X8 a_652_21# SET_B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.0798 ps=0.8 w=0.42 l=0.15
+X9 a_1224_47# a_27_47# a_1032_413# VNB sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.0693 ps=0.75 w=0.42 l=0.15
+X10 a_562_413# a_27_47# a_476_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0945 pd=0.87 as=0.0567 ps=0.69 w=0.42 l=0.15
+X11 VGND a_1032_413# a_1602_47# VNB sky130_fd_pr__nfet_01v8 ad=0.097 pd=0.975 as=0.1092 ps=1.36 w=0.42 l=0.15
+X12 VPWR a_1182_261# a_1140_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.0441 ps=0.63 w=0.42 l=0.15
+X13 Q a_1602_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.149 ps=1.325 w=1 l=0.15
+X14 a_1032_413# a_193_47# a_1056_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.0441 ps=0.63 w=0.42 l=0.15
+X15 a_476_47# a_193_47# a_381_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.12495 ps=1.175 w=0.42 l=0.15
+X16 a_1296_47# a_1182_261# a_1224_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0483 pd=0.65 as=0.0441 ps=0.63 w=0.42 l=0.15
+X17 a_193_47# a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+X18 VPWR a_652_21# a_562_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0798 pd=0.8 as=0.0945 ps=0.87 w=0.42 l=0.15
+X19 VPWR SET_B a_1032_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.12285 pd=1.17 as=0.1092 ps=1.36 w=0.42 l=0.15
+X20 a_1032_413# a_27_47# a_956_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0819 pd=0.81 as=0.0483 ps=0.65 w=0.42 l=0.15
+X21 a_1182_261# a_1032_413# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2184 pd=2.2 as=0.12285 ps=1.17 w=0.84 l=0.15
+X22 Q a_1602_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.097 ps=0.975 w=0.65 l=0.15
+X23 a_193_47# a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1664 pd=1.8 as=0.0864 ps=0.91 w=0.64 l=0.15
+X24 a_1140_413# a_193_47# a_1032_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0441 pd=0.63 as=0.0819 ps=0.81 w=0.42 l=0.15
+X25 VPWR a_1032_413# a_1602_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.149 pd=1.325 as=0.1664 ps=1.8 w=0.64 l=0.15
+X26 a_796_47# SET_B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.0882 ps=0.84 w=0.42 l=0.15
+X27 a_381_47# D VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0935 pd=0.965 as=0.1664 ps=1.8 w=0.64 l=0.15
+X28 a_1182_261# a_1032_413# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1404 pd=1.6 as=0.1137 ps=1.01 w=0.54 l=0.15
+X29 a_652_21# a_476_47# a_796_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0441 ps=0.63 w=0.42 l=0.15
+X30 VGND CLK a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X31 VGND SET_B a_1296_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1137 pd=1.01 as=0.0483 ps=0.65 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__or3b_1 A B C_N VGND VNB VPB VPWR X
+X0 a_109_93# C_N VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.1092 ps=1.36 w=0.42 l=0.15
+X1 a_215_53# B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.0567 ps=0.69 w=0.42 l=0.15
+X2 VGND a_109_93# a_215_53# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X3 VGND A a_215_53# VNB sky130_fd_pr__nfet_01v8 ad=0.10025 pd=0.985 as=0.0567 ps=0.69 w=0.42 l=0.15
+X4 VPWR A a_369_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14825 pd=1.34 as=0.06825 ps=0.745 w=0.42 l=0.15
+X5 a_369_297# B a_297_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.06825 pd=0.745 as=0.0441 ps=0.63 w=0.42 l=0.15
+X6 X a_215_53# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.275 pd=2.55 as=0.14825 ps=1.34 w=1 l=0.15
+X7 a_297_297# a_109_93# a_215_53# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0441 pd=0.63 as=0.1092 ps=1.36 w=0.42 l=0.15
+X8 a_109_93# C_N VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.1092 ps=1.36 w=0.42 l=0.15
+X9 X a_215_53# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.17875 pd=1.85 as=0.10025 ps=0.985 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__a21oi_1 A1 A2 B1 VGND VNB VPB VPWR Y
+X0 a_199_47# A1 Y VNB sky130_fd_pr__nfet_01v8 ad=0.095875 pd=0.945 as=0.091 ps=0.93 w=0.65 l=0.15
+X1 a_113_297# A2 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.1475 ps=1.295 w=1 l=0.15
+X2 Y B1 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.091 pd=0.93 as=0.17225 ps=1.83 w=0.65 l=0.15
+X3 VPWR A1 a_113_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1475 pd=1.295 as=0.14 ps=1.28 w=1 l=0.15
+X4 a_113_297# B1 Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.265 ps=2.53 w=1 l=0.15
+X5 VGND A2 a_199_47# VNB sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.095875 ps=0.945 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__buf_1 A VGND VNB VPB VPWR X
+X0 VPWR A a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.11455 pd=1.08 as=0.2054 ps=2.1 w=0.79 l=0.15
+X1 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1352 pd=1.56 as=0.0754 ps=0.81 w=0.52 l=0.15
+X2 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2054 pd=2.1 as=0.11455 ps=1.08 w=0.79 l=0.15
+X3 VGND A a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0754 pd=0.81 as=0.1352 ps=1.56 w=0.52 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__nor2_2 A B VGND VNB VPB VPWR Y
+X0 Y B a_27_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X1 Y B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X2 a_27_297# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X3 VGND A Y VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X4 Y A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.182 ps=1.86 w=0.65 l=0.15
+X5 VGND B Y VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X6 VPWR A a_27_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.28 ps=2.56 w=1 l=0.15
+X7 a_27_297# B Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__clkbuf_16 A VGND VNB VPB VPWR X
+X0 VPWR A a_110_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X1 VPWR a_110_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X2 X a_110_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X3 X a_110_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X4 VPWR a_110_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X5 VPWR a_110_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.14 ps=1.28 w=1 l=0.15
+X6 a_110_47# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.265 ps=2.53 w=1 l=0.15
+X7 a_110_47# A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X8 VGND a_110_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X9 X a_110_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X10 VGND a_110_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X11 a_110_47# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X12 VGND A a_110_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X13 VGND a_110_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.05775 pd=0.695 as=0.0588 ps=0.7 w=0.42 l=0.15
+X14 VPWR a_110_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X15 X a_110_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X16 VGND A a_110_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X17 VGND a_110_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.1113 pd=1.37 as=0.0588 ps=0.7 w=0.42 l=0.15
+X18 VPWR a_110_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1375 pd=1.275 as=0.14 ps=1.28 w=1 l=0.15
+X19 VGND a_110_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X20 X a_110_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.1375 ps=1.275 w=1 l=0.15
+X21 a_110_47# A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.1113 ps=1.37 w=0.42 l=0.15
+X22 VPWR A a_110_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X23 VPWR a_110_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X24 VPWR a_110_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X25 VGND a_110_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X26 X a_110_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X27 VGND a_110_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X28 VGND a_110_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X29 X a_110_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X30 X a_110_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X31 X a_110_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X32 X a_110_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X33 VPWR a_110_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X34 X a_110_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X35 X a_110_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X36 X a_110_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X37 X a_110_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X38 X a_110_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X39 X a_110_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.05775 ps=0.695 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__a221o_1 A1 A2 B1 B2 C1 VGND VNB VPB VPWR X
+X0 a_465_47# A1 a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.10725 pd=0.98 as=0.169 ps=1.82 w=0.65 l=0.15
+X1 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.1575 ps=1.315 w=1 l=0.15
+X2 a_109_297# B1 a_193_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X3 a_193_297# B2 a_109_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X4 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.102375 ps=0.965 w=0.65 l=0.15
+X5 a_205_47# B2 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.06825 pd=0.86 as=0.10725 ps=0.98 w=0.65 l=0.15
+X6 VPWR A2 a_193_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1575 pd=1.315 as=0.165 ps=1.33 w=1 l=0.15
+X7 a_193_297# A1 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.165 pd=1.33 as=0.26 ps=2.52 w=1 l=0.15
+X8 a_27_47# B1 a_205_47# VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.06825 ps=0.86 w=0.65 l=0.15
+X9 a_109_297# C1 a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X10 VGND C1 a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.10725 pd=0.98 as=0.169 ps=1.82 w=0.65 l=0.15
+X11 VGND A2 a_465_47# VNB sky130_fd_pr__nfet_01v8 ad=0.102375 pd=0.965 as=0.10725 ps=0.98 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__and2_2 A B VGND VNB VPB VPWR X
+X0 X a_61_75# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.195 pd=1.39 as=0.16655 ps=1.39 w=1 l=0.15
+X1 VPWR a_61_75# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.38 pd=2.76 as=0.195 ps=1.39 w=1 l=0.15
+X2 VPWR B a_61_75# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.16655 pd=1.39 as=0.0567 ps=0.69 w=0.42 l=0.15
+X3 VGND B a_147_75# VNB sky130_fd_pr__nfet_01v8 ad=0.1118 pd=1.04 as=0.0567 ps=0.69 w=0.42 l=0.15
+X4 X a_61_75# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.12675 pd=1.04 as=0.1118 ps=1.04 w=0.65 l=0.15
+X5 VGND a_61_75# X VNB sky130_fd_pr__nfet_01v8 ad=0.247 pd=2.06 as=0.12675 ps=1.04 w=0.65 l=0.15
+X6 a_61_75# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.1176 ps=1.4 w=0.42 l=0.15
+X7 a_147_75# A a_61_75# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1176 ps=1.4 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__buf_2 A VGND VNB VPB VPWR X
+X0 VPWR a_27_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.135 ps=1.27 w=1 l=0.15
+X1 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.149 ps=1.325 w=1 l=0.15
+X2 VPWR A a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.149 pd=1.325 as=0.1664 ps=1.8 w=0.64 l=0.15
+X3 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.097 ps=0.975 w=0.65 l=0.15
+X4 VGND a_27_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.08775 ps=0.92 w=0.65 l=0.15
+X5 VGND A a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.097 pd=0.975 as=0.1092 ps=1.36 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__and3_1 A B C VGND VNB VPB VPWR X
+X0 VPWR A a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X1 VPWR C a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.142225 pd=1.335 as=0.06615 ps=0.735 w=0.42 l=0.15
+X2 a_181_47# B a_109_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.0441 ps=0.63 w=0.42 l=0.15
+X3 VGND C a_181_47# VNB sky130_fd_pr__nfet_01v8 ad=0.13165 pd=1.14 as=0.0441 ps=0.63 w=0.42 l=0.15
+X4 a_27_47# B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.06615 pd=0.735 as=0.0567 ps=0.69 w=0.42 l=0.15
+X5 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.142225 ps=1.335 w=1 l=0.15
+X6 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.13165 ps=1.14 w=0.65 l=0.15
+X7 a_109_47# A a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0441 pd=0.63 as=0.1092 ps=1.36 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__clkbuf_4 A VGND VNB VPB VPWR X
+X0 VPWR A a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.165 pd=1.33 as=0.265 ps=2.53 w=1 l=0.15
+X1 VGND a_27_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.0588 ps=0.7 w=0.42 l=0.15
+X2 VGND a_27_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X3 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X4 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.0588 ps=0.7 w=0.42 l=0.15
+X5 VGND A a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.07035 pd=0.755 as=0.1113 ps=1.37 w=0.42 l=0.15
+X6 VPWR a_27_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.3 pd=2.6 as=0.14 ps=1.28 w=1 l=0.15
+X7 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0588 pd=0.7 as=0.07035 ps=0.755 w=0.42 l=0.15
+X8 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.165 ps=1.33 w=1 l=0.15
+X9 VPWR a_27_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__and2b_1 A_N B VGND VNB VPB VPWR X
+X0 VPWR B a_207_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.2279 pd=1.74 as=0.0609 ps=0.71 w=0.42 l=0.15
+X1 X a_207_413# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.2279 ps=1.74 w=1 l=0.15
+X2 a_297_47# a_27_413# a_207_413# VNB sky130_fd_pr__nfet_01v8 ad=0.0504 pd=0.66 as=0.1092 ps=1.36 w=0.42 l=0.15
+X3 X a_207_413# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.1013 ps=0.99 w=0.65 l=0.15
+X4 a_207_413# a_27_413# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0609 pd=0.71 as=0.0714 ps=0.76 w=0.42 l=0.15
+X5 VPWR A_N a_27_413# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0714 pd=0.76 as=0.1092 ps=1.36 w=0.42 l=0.15
+X6 VGND B a_297_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1013 pd=0.99 as=0.0504 ps=0.66 w=0.42 l=0.15
+X7 a_27_413# A_N VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.1092 ps=1.36 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__nor3b_1 A B C_N VGND VNB VPB VPWR Y
+X0 VGND a_91_199# Y VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.221 ps=1.98 w=0.65 l=0.15
+X1 Y B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X2 VPWR A a_245_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14575 pd=1.335 as=0.135 ps=1.27 w=1 l=0.15
+X3 a_91_199# C_N VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.10025 ps=0.985 w=0.42 l=0.15
+X4 VGND A Y VNB sky130_fd_pr__nfet_01v8 ad=0.10025 pd=0.985 as=0.08775 ps=0.92 w=0.65 l=0.15
+X5 a_245_297# B a_161_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X6 a_91_199# C_N VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.14575 ps=1.335 w=0.42 l=0.15
+X7 a_161_297# a_91_199# Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.32 ps=2.64 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__nand2_2 A B VGND VNB VPB VPWR Y
+X0 VPWR A Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X1 Y A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X2 VPWR B Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X3 a_27_47# B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X4 a_27_47# A Y VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X5 Y A a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.08775 ps=0.92 w=0.65 l=0.15
+X6 Y B VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X7 VGND B a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__or2_1 A B VGND VNB VPB VPWR X
+X0 VGND A a_68_297# VNB sky130_fd_pr__nfet_01v8 ad=0.10025 pd=0.985 as=0.0567 ps=0.69 w=0.42 l=0.15
+X1 a_68_297# B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X2 X a_68_297# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.10025 ps=0.985 w=0.65 l=0.15
+X3 VPWR A a_150_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14575 pd=1.335 as=0.0441 ps=0.63 w=0.42 l=0.15
+X4 X a_68_297# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.34 pd=2.68 as=0.14575 ps=1.335 w=1 l=0.15
+X5 a_150_297# B a_68_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0441 pd=0.63 as=0.1092 ps=1.36 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__clkbuf_2 A VGND VNB VPB VPWR X
+X0 VPWR A a_27_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1625 pd=1.325 as=0.265 ps=2.53 w=1 l=0.15
+X1 VPWR a_27_47# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+X2 VGND A a_27_47# VNB sky130_fd_pr__nfet_01v8 ad=0.06825 pd=0.745 as=0.1113 ps=1.37 w=0.42 l=0.15
+X3 X a_27_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.1625 ps=1.325 w=1 l=0.15
+X4 X a_27_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.06825 ps=0.745 w=0.42 l=0.15
+X5 VGND a_27_47# X VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__mux2_1 A0 A1 S VGND VNB VPB VPWR X
+X0 VPWR a_505_21# a_535_374# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0693 pd=0.75 as=0.0441 ps=0.63 w=0.42 l=0.15
+X1 a_505_21# S VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1176 pd=1.4 as=0.0693 ps=0.75 w=0.42 l=0.15
+X2 a_218_374# S VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.07665 pd=0.785 as=0.15835 ps=1.395 w=0.42 l=0.15
+X3 VGND a_505_21# a_439_47# VNB sky130_fd_pr__nfet_01v8 ad=0.1449 pd=1.11 as=0.0693 ps=0.75 w=0.42 l=0.15
+X4 a_76_199# A0 a_218_374# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1932 pd=1.34 as=0.07665 ps=0.785 w=0.42 l=0.15
+X5 a_505_21# S VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.1449 ps=1.11 w=0.42 l=0.15
+X6 a_439_47# A0 a_76_199# VNB sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.09975 ps=0.895 w=0.42 l=0.15
+X7 a_535_374# A1 a_76_199# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0441 pd=0.63 as=0.1932 ps=1.34 w=0.42 l=0.15
+X8 a_76_199# A1 a_218_47# VNB sky130_fd_pr__nfet_01v8 ad=0.09975 pd=0.895 as=0.0693 ps=0.75 w=0.42 l=0.15
+X9 a_218_47# S VGND VNB sky130_fd_pr__nfet_01v8 ad=0.0693 pd=0.75 as=0.11285 ps=1.045 w=0.42 l=0.15
+X10 VPWR a_76_199# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.15835 pd=1.395 as=0.26 ps=2.52 w=1 l=0.15
+X11 VGND a_76_199# X VNB sky130_fd_pr__nfet_01v8 ad=0.11285 pd=1.045 as=0.169 ps=1.82 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__a21boi_2 A1 A2 B1_N VGND VNB VPB VPWR Y
+X0 Y a_61_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.183125 ps=1.24 w=0.65 l=0.15
+X1 VPWR A2 a_217_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X2 a_217_297# a_61_47# Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.135 ps=1.27 w=1 l=0.15
+X3 a_479_47# A2 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.06825 pd=0.86 as=0.10725 ps=0.98 w=0.65 l=0.15
+X4 a_217_297# A2 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.285 pd=2.57 as=0.14 ps=1.28 w=1 l=0.15
+X5 Y a_61_47# a_217_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X6 VPWR A1 a_217_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X7 a_61_47# B1_N VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1113 pd=1.37 as=0.1113 ps=1.37 w=0.42 l=0.15
+X8 VGND A2 a_637_47# VNB sky130_fd_pr__nfet_01v8 ad=0.18525 pd=1.87 as=0.091 ps=0.93 w=0.65 l=0.15
+X9 VGND a_61_47# Y VNB sky130_fd_pr__nfet_01v8 ad=0.10725 pd=0.98 as=0.08775 ps=0.92 w=0.65 l=0.15
+X10 Y A1 a_479_47# VNB sky130_fd_pr__nfet_01v8 ad=0.091 pd=0.93 as=0.06825 ps=0.86 w=0.65 l=0.15
+X11 VGND B1_N a_61_47# VNB sky130_fd_pr__nfet_01v8 ad=0.183125 pd=1.24 as=0.126 ps=1.44 w=0.42 l=0.15
+X12 a_217_297# A1 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.135 ps=1.27 w=1 l=0.15
+X13 a_637_47# A1 Y VNB sky130_fd_pr__nfet_01v8 ad=0.091 pd=0.93 as=0.091 ps=0.93 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__inv_2 A VGND VNB VPB VPWR Y
+X0 Y A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.135 pd=1.27 as=0.26 ps=2.52 w=1 l=0.15
+X1 VGND A Y VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X2 Y A VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+X3 VPWR A Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.135 ps=1.27 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__a211o_1 A1 A2 B1 C1 VGND VNB VPB VPWR X
+X0 VPWR a_80_21# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.265 ps=2.53 w=1 l=0.15
+X1 a_80_21# C1 a_472_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.265 pd=2.53 as=0.155 ps=1.31 w=1 l=0.15
+X2 VPWR A2 a_217_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.265 ps=2.53 w=1 l=0.15
+X3 VGND B1 a_80_21# VNB sky130_fd_pr__nfet_01v8 ad=0.10075 pd=0.96 as=0.091 ps=0.93 w=0.65 l=0.15
+X4 VGND a_80_21# X VNB sky130_fd_pr__nfet_01v8 ad=0.26 pd=1.45 as=0.17225 ps=1.83 w=0.65 l=0.15
+X5 a_300_47# A2 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.091 pd=0.93 as=0.26 ps=1.45 w=0.65 l=0.15
+X6 a_217_297# A1 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14 pd=1.28 as=0.14 ps=1.28 w=1 l=0.15
+X7 a_80_21# A1 a_300_47# VNB sky130_fd_pr__nfet_01v8 ad=0.091 pd=0.93 as=0.091 ps=0.93 w=0.65 l=0.15
+X8 a_472_297# B1 a_217_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.155 pd=1.31 as=0.14 ps=1.28 w=1 l=0.15
+X9 a_80_21# C1 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.17225 pd=1.83 as=0.10075 ps=0.96 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__dlygate4sd3_1 A VGND VNB VPB VPWR X
+X0 VPWR A a_49_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X1 VGND a_285_47# a_391_47# VNB sky130_fd_pr__nfet_01v8 ad=0.097 pd=0.975 as=0.1092 ps=1.36 w=0.42 l=0.5
+X2 X a_391_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.14075 ps=1.325 w=1 l=0.15
+X3 VGND A a_49_47# VNB sky130_fd_pr__nfet_01v8 ad=0.0567 pd=0.69 as=0.1092 ps=1.36 w=0.42 l=0.15
+X4 VPWR a_285_47# a_391_47# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.14075 pd=1.325 as=0.1092 ps=1.36 w=0.42 l=0.5
+X5 a_285_47# a_49_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.5
+X6 a_285_47# a_49_47# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1092 pd=1.36 as=0.0567 ps=0.69 w=0.42 l=0.5
+X7 X a_391_47# VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.097 ps=0.975 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__o21a_1 A1 A2 B1 VGND VNB VPB VPWR X
+X0 VPWR A1 a_382_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.1525 ps=1.305 w=1 l=0.15
+X1 a_297_47# B1 a_79_21# VNB sky130_fd_pr__nfet_01v8 ad=0.10075 pd=0.96 as=0.169 ps=1.82 w=0.65 l=0.15
+X2 a_297_47# A1 VGND VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X3 VGND A2 a_297_47# VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.10075 ps=0.96 w=0.65 l=0.15
+X4 VPWR a_79_21# X VPB sky130_fd_pr__pfet_01v8_hvt ad=0.3275 pd=1.655 as=0.28 ps=2.56 w=1 l=0.15
+X5 a_79_21# B1 VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0.195 pd=1.39 as=0.3275 ps=1.655 w=1 l=0.15
+X6 a_382_297# A2 a_79_21# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.1525 pd=1.305 as=0.195 ps=1.39 w=1 l=0.15
+X7 VGND a_79_21# X VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.169 ps=1.82 w=0.65 l=0.15
+.ends
+
+.subckt sky130_fd_sc_hd__nor2_1 A B VGND VNB VPB VPWR Y
+X0 VPWR A a_109_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.26 pd=2.52 as=0.105 ps=1.21 w=1 l=0.15
+X1 VGND A Y VNB sky130_fd_pr__nfet_01v8 ad=0.169 pd=1.82 as=0.08775 ps=0.92 w=0.65 l=0.15
+X2 a_109_297# B Y VPB sky130_fd_pr__pfet_01v8_hvt ad=0.105 pd=1.21 as=0.26 ps=2.52 w=1 l=0.15
+X3 Y B VGND VNB sky130_fd_pr__nfet_01v8 ad=0.08775 pd=0.92 as=0.169 ps=1.82 w=0.65 l=0.15
+.ends
+
+.subckt sar_logic clk cmp_keep comp_clk dout[0] dout[1] dout[2] dout[3] dout[4] dout[5]
++ dout[6] dout[7] dout[8] dout[9] eoc gn[0] gn[1] gn[2] gn[3] gn[4] gn[5] gn[6] gn[7]
++ gn[8] gn[9] gn_dum rp_n[0] rp_n[1] rp_n[2] rp_n[3] rp_n[4] rp_n[5] rp_n[6] rp_n[7]
++ rp_n[8] rp_n[9] rst_n sn sp start tn tp VPWR VGND
+XFILLER_0_3_39 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_294_ clknet_2_0__leaf_clk _024_ net42 VGND VGND VPWR VPWR ring\[6\] sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_13_84 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_11_206 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_277_ clknet_2_2__leaf_clk _007_ net43 VGND VGND VPWR VPWR net5 sky130_fd_sc_hd__dfrtp_1
+X_131_ _042_ _043_ VGND VGND VPWR VPWR _004_ sky130_fd_sc_hd__nand2_1
+X_200_ _078_ VGND VGND VPWR VPWR _012_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_0_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_9_27 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XPHY_EDGE_ROW_8_Left_25 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_0_206 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_16_73 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_8_147 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_12_153 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xoutput31 net31 VGND VGND VPWR VPWR rp_n[4] sky130_fd_sc_hd__buf_4
+Xoutput20 net20 VGND VGND VPWR VPWR gn[4] sky130_fd_sc_hd__buf_4
+Xoutput7 net7 VGND VGND VPWR VPWR dout[2] sky130_fd_sc_hd__buf_4
+X_293_ clknet_2_0__leaf_clk _023_ net42 VGND VGND VPWR VPWR ring\[5\] sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_11_218 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_276_ clknet_2_2__leaf_clk net47 net43 VGND VGND VPWR VPWR net15 sky130_fd_sc_hd__dfrtp_1
+XPHY_EDGE_ROW_12_Right_12 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_130_ scnt state\[2\] VGND VGND VPWR VPWR _043_ sky130_fd_sc_hd__or2b_1
+XFILLER_0_4_50 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_259_ _116_ VGND VGND VPWR VPWR _033_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_0_218 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_1_51 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_16_63 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_6_29 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_12_165 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_12_121 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XPHY_EDGE_ROW_6_Right_6 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+Xoutput32 net32 VGND VGND VPWR VPWR rp_n[5] sky130_fd_sc_hd__buf_4
+Xoutput21 net21 VGND VGND VPWR VPWR gn[5] sky130_fd_sc_hd__buf_4
+Xoutput10 net10 VGND VGND VPWR VPWR dout[5] sky130_fd_sc_hd__buf_4
+Xoutput8 net8 VGND VGND VPWR VPWR dout[3] sky130_fd_sc_hd__buf_4
+X_292_ clknet_2_3__leaf_clk _022_ net44 VGND VGND VPWR VPWR ring\[4\] sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_14_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_275_ clknet_2_1__leaf_clk _006_ net41 VGND VGND VPWR VPWR net37 sky130_fd_sc_hd__dfrtp_1
+X_258_ code\[5\] _092_ _115_ _091_ VGND VGND VPWR VPWR _116_ sky130_fd_sc_hd__a22o_1
+X_189_ net1 ring\[3\] VGND VGND VPWR VPWR _070_ sky130_fd_sc_hd__or2b_1
+XFILLER_0_12_177 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_12_133 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_8_105 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+Xoutput33 net33 VGND VGND VPWR VPWR rp_n[6] sky130_fd_sc_hd__buf_4
+Xoutput22 net22 VGND VGND VPWR VPWR gn[6] sky130_fd_sc_hd__buf_4
+Xoutput11 net11 VGND VGND VPWR VPWR dout[6] sky130_fd_sc_hd__buf_4
+Xoutput9 net9 VGND VGND VPWR VPWR dout[4] sky130_fd_sc_hd__buf_4
+XFILLER_0_9_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_291_ clknet_2_3__leaf_clk _021_ net44 VGND VGND VPWR VPWR ring\[3\] sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_4_185 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_14_217 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_274_ clknet_2_2__leaf_clk _002_ net43 VGND VGND VPWR VPWR state\[3\] sky130_fd_sc_hd__dfrtp_2
+X_188_ _069_ VGND VGND VPWR VPWR _009_ sky130_fd_sc_hd__clkbuf_1
+X_257_ code\[5\] _076_ ring\[6\] VGND VGND VPWR VPWR _115_ sky130_fd_sc_hd__a21o_1
+XFILLER_0_15_175 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_12_189 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+Xoutput34 net34 VGND VGND VPWR VPWR rp_n[7] sky130_fd_sc_hd__buf_4
+Xoutput23 net23 VGND VGND VPWR VPWR gn[7] sky130_fd_sc_hd__buf_4
+Xoutput12 net12 VGND VGND VPWR VPWR dout[7] sky130_fd_sc_hd__buf_4
+XFILLER_0_7_183 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_5_109 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_4_120 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_4_197 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_290_ clknet_2_3__leaf_clk _020_ net43 VGND VGND VPWR VPWR ring\[2\] sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_14_229 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_13_77 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_273_ clknet_2_1__leaf_clk _004_ net41 VGND VGND VPWR VPWR state\[2\] sky130_fd_sc_hd__dfrtp_1
+X_256_ _114_ VGND VGND VPWR VPWR _032_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_10_89 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_187_ code\[2\] _002_ _067_ _068_ VGND VGND VPWR VPWR _069_ sky130_fd_sc_hd__a31o_1
+X_308_ net45 _000_ net41 VGND VGND VPWR VPWR net39 sky130_fd_sc_hd__dfrtp_1
+XPHY_EDGE_ROW_12_Left_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_239_ state\[3\] state\[0\] net26 VGND VGND VPWR VPWR _103_ sky130_fd_sc_hd__or3b_2
+Xoutput35 net35 VGND VGND VPWR VPWR rp_n[8] sky130_fd_sc_hd__buf_4
+Xoutput24 net24 VGND VGND VPWR VPWR gn[8] sky130_fd_sc_hd__buf_4
+Xoutput13 net13 VGND VGND VPWR VPWR dout[8] sky130_fd_sc_hd__buf_4
+XFILLER_0_7_195 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_EDGE_ROW_15_Left_32 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_4_132 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_1_102 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_272_ clknet_2_1__leaf_clk _003_ net41 VGND VGND VPWR VPWR net26 sky130_fd_sc_hd__dfrtp_4
+XPHY_EDGE_ROW_0_Left_17 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_6_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_255_ code\[4\] _042_ _113_ _091_ net50 VGND VGND VPWR VPWR _114_ sky130_fd_sc_hd__a32o_1
+XFILLER_0_10_79 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_186_ net7 _061_ VGND VGND VPWR VPWR _068_ sky130_fd_sc_hd__and2_1
+XPHY_EDGE_ROW_3_Left_20 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_307_ clknet_2_0__leaf_clk _037_ net41 VGND VGND VPWR VPWR code\[9\] sky130_fd_sc_hd__dfrtp_1
+X_238_ _102_ VGND VGND VPWR VPWR _026_ sky130_fd_sc_hd__clkbuf_1
+X_169_ net26 ring\[0\] VGND VGND VPWR VPWR _056_ sky130_fd_sc_hd__nand2_1
+Xoutput36 net36 VGND VGND VPWR VPWR rp_n[9] sky130_fd_sc_hd__buf_4
+Xoutput25 net25 VGND VGND VPWR VPWR gn[9] sky130_fd_sc_hd__buf_4
+Xoutput14 net14 VGND VGND VPWR VPWR dout[9] sky130_fd_sc_hd__buf_4
+XFILLER_0_4_144 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_7_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_13_24 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_1_169 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_9_225 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_271_ clknet_2_1__leaf_clk _001_ net41 VGND VGND VPWR VPWR state\[0\] sky130_fd_sc_hd__dfstp_1
+XFILLER_0_6_217 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_10_36 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_185_ net1 ring\[2\] VGND VGND VPWR VPWR _067_ sky130_fd_sc_hd__or2b_1
+X_254_ _103_ net1 ring\[4\] VGND VGND VPWR VPWR _113_ sky130_fd_sc_hd__or3b_1
+X_306_ clknet_2_1__leaf_clk _036_ net42 VGND VGND VPWR VPWR code\[8\] sky130_fd_sc_hd__dfrtp_2
+X_168_ scnt state\[2\] net38 VGND VGND VPWR VPWR _000_ sky130_fd_sc_hd__a21oi_1
+X_237_ ring\[9\] _090_ _093_ ring\[8\] VGND VGND VPWR VPWR _102_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_11_90 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_16_46 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_16_35 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xoutput37 net37 VGND VGND VPWR VPWR sn sky130_fd_sc_hd__buf_4
+Xoutput26 net26 VGND VGND VPWR VPWR gn_dum sky130_fd_sc_hd__buf_4
+XPHY_EDGE_ROW_1_Right_1 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+Xoutput15 net15 VGND VGND VPWR VPWR eoc sky130_fd_sc_hd__buf_4
+XFILLER_0_4_112 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_4_156 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_7_44 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_13_47 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_9_237 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_270_ _123_ VGND VGND VPWR VPWR _037_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_4_56 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_6_229 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_253_ _112_ VGND VGND VPWR VPWR _031_ sky130_fd_sc_hd__clkbuf_1
+X_184_ _066_ VGND VGND VPWR VPWR _008_ sky130_fd_sc_hd__clkbuf_1
+X_167_ _055_ VGND VGND VPWR VPWR net4 sky130_fd_sc_hd__buf_1
+X_305_ clknet_2_1__leaf_clk _035_ net42 VGND VGND VPWR VPWR code\[7\] sky130_fd_sc_hd__dfrtp_1
+X_236_ _101_ VGND VGND VPWR VPWR _025_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_15_146 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_15_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_1_57 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_219_ _058_ _089_ VGND VGND VPWR VPWR _092_ sky130_fd_sc_hd__nor2_2
+Xoutput27 net27 VGND VGND VPWR VPWR rp_n[0] sky130_fd_sc_hd__buf_4
+Xoutput16 net16 VGND VGND VPWR VPWR gn[0] sky130_fd_sc_hd__buf_4
+Xoutput38 net38 VGND VGND VPWR VPWR sp sky130_fd_sc_hd__buf_4
+Xclkbuf_0_clk clk VGND VGND VPWR VPWR clknet_0_clk sky130_fd_sc_hd__clkbuf_16
+XPHY_EDGE_ROW_15_Right_15 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_4_168 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_13_37 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_1_116 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_9_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_252_ ring\[4\] _090_ _092_ code\[3\] _111_ VGND VGND VPWR VPWR _112_ sky130_fd_sc_hd__a221o_1
+X_183_ code\[1\] _002_ _064_ _065_ VGND VGND VPWR VPWR _066_ sky130_fd_sc_hd__a31o_1
+X_304_ clknet_2_1__leaf_clk _034_ net42 VGND VGND VPWR VPWR code\[6\] sky130_fd_sc_hd__dfrtp_1
+X_235_ ring\[8\] _090_ _093_ ring\[7\] VGND VGND VPWR VPWR _101_ sky130_fd_sc_hd__a22o_1
+X_166_ _038_ net46 VGND VGND VPWR VPWR _055_ sky130_fd_sc_hd__and2_2
+XFILLER_0_1_69 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XPHY_EDGE_ROW_7_Left_24 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_149_ _052_ VGND VGND VPWR VPWR net24 sky130_fd_sc_hd__clkbuf_1
+X_218_ _090_ VGND VGND VPWR VPWR _091_ sky130_fd_sc_hd__buf_2
+Xoutput28 net28 VGND VGND VPWR VPWR rp_n[1] sky130_fd_sc_hd__buf_4
+Xoutput17 net17 VGND VGND VPWR VPWR gn[1] sky130_fd_sc_hd__buf_4
+Xoutput39 net39 VGND VGND VPWR VPWR tn sky130_fd_sc_hd__buf_4
+XFILLER_0_7_57 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_16_231 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_16_220 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_13_16 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_13_212 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_10_237 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_5_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xclkbuf_2_0__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_2_0__leaf_clk sky130_fd_sc_hd__clkbuf_16
+XFILLER_0_14_70 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_5_220 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_251_ code\[3\] _070_ _090_ VGND VGND VPWR VPWR _111_ sky130_fd_sc_hd__and3_1
+X_182_ net6 _061_ VGND VGND VPWR VPWR _065_ sky130_fd_sc_hd__and2_1
+Xfanout41 net2 VGND VGND VPWR VPWR net41 sky130_fd_sc_hd__clkbuf_4
+X_303_ clknet_2_3__leaf_clk _033_ net44 VGND VGND VPWR VPWR code\[5\] sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_1_15 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_234_ _100_ VGND VGND VPWR VPWR _024_ sky130_fd_sc_hd__clkbuf_1
+X_148_ code\[8\] net26 VGND VGND VPWR VPWR _052_ sky130_fd_sc_hd__and2b_1
+X_217_ _089_ VGND VGND VPWR VPWR _090_ sky130_fd_sc_hd__buf_2
+Xoutput29 net29 VGND VGND VPWR VPWR rp_n[2] sky130_fd_sc_hd__buf_4
+Xoutput18 net18 VGND VGND VPWR VPWR gn[2] sky130_fd_sc_hd__buf_4
+XPHY_EDGE_ROW_5_Right_5 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_9_218 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_10_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_4_15 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_250_ _110_ VGND VGND VPWR VPWR _030_ sky130_fd_sc_hd__clkbuf_1
+Xfanout42 net2 VGND VGND VPWR VPWR net42 sky130_fd_sc_hd__buf_2
+X_181_ net1 ring\[1\] VGND VGND VPWR VPWR _064_ sky130_fd_sc_hd__or2b_1
+XFILLER_0_2_202 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_302_ clknet_2_1__leaf_clk _032_ net42 VGND VGND VPWR VPWR code\[4\] sky130_fd_sc_hd__dfrtp_1
+X_164_ _054_ code\[9\] VGND VGND VPWR VPWR net36 sky130_fd_sc_hd__nand2_1
+XFILLER_0_1_27 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_233_ ring\[7\] _090_ _093_ ring\[6\] VGND VGND VPWR VPWR _100_ sky130_fd_sc_hd__a22o_1
+X_147_ _051_ VGND VGND VPWR VPWR net23 sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_7_113 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_216_ state\[3\] state\[0\] net26 VGND VGND VPWR VPWR _089_ sky130_fd_sc_hd__nor3b_1
+Xoutput19 net19 VGND VGND VPWR VPWR gn[3] sky130_fd_sc_hd__buf_4
+XFILLER_0_7_15 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XPHY_EDGE_ROW_11_Right_11 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_13_225 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xfanout43 net44 VGND VGND VPWR VPWR net43 sky130_fd_sc_hd__clkbuf_4
+X_180_ _063_ VGND VGND VPWR VPWR _007_ sky130_fd_sc_hd__clkbuf_1
+X_163_ _054_ code\[8\] VGND VGND VPWR VPWR net35 sky130_fd_sc_hd__nand2_1
+X_301_ clknet_2_3__leaf_clk _031_ net44 VGND VGND VPWR VPWR code\[3\] sky130_fd_sc_hd__dfrtp_1
+X_232_ _099_ VGND VGND VPWR VPWR _023_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_1_39 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_146_ code\[7\] net26 VGND VGND VPWR VPWR _051_ sky130_fd_sc_hd__and2b_1
+XFILLER_0_12_109 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_215_ _088_ VGND VGND VPWR VPWR _017_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_7_125 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_7_147 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_7_169 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_7_27 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_129_ net3 _041_ VGND VGND VPWR VPWR _042_ sky130_fd_sc_hd__nand2_2
+XFILLER_0_13_237 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_0_197 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_0_186 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+Xfanout44 net2 VGND VGND VPWR VPWR net44 sky130_fd_sc_hd__clkbuf_4
+XFILLER_0_3_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_162_ _054_ code\[7\] VGND VGND VPWR VPWR net34 sky130_fd_sc_hd__nand2_1
+X_300_ clknet_2_3__leaf_clk _030_ net44 VGND VGND VPWR VPWR code\[2\] sky130_fd_sc_hd__dfrtp_1
+X_231_ ring\[6\] _090_ _093_ ring\[5\] VGND VGND VPWR VPWR _099_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_11_96 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_11_41 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xinput1 cmp_keep VGND VGND VPWR VPWR net1 sky130_fd_sc_hd__buf_2
+X_145_ _050_ VGND VGND VPWR VPWR net22 sky130_fd_sc_hd__clkbuf_1
+XPHY_EDGE_ROW_11_Left_28 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_214_ state\[2\] _057_ _042_ scnt VGND VGND VPWR VPWR _088_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_7_137 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_7_159 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_128_ state\[3\] state\[0\] VGND VGND VPWR VPWR _041_ sky130_fd_sc_hd__or2_1
+XFILLER_0_13_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XPHY_EDGE_ROW_9_Right_9 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_EDGE_ROW_14_Left_31 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_8_93 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_4_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_2_238 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_161_ _054_ code\[6\] VGND VGND VPWR VPWR net33 sky130_fd_sc_hd__nand2_1
+X_230_ _098_ VGND VGND VPWR VPWR _022_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_11_53 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_14_141 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xinput2 rst_n VGND VGND VPWR VPWR net2 sky130_fd_sc_hd__clkbuf_2
+X_144_ code\[6\] _038_ VGND VGND VPWR VPWR _050_ sky130_fd_sc_hd__and2b_1
+X_213_ _087_ VGND VGND VPWR VPWR _016_ sky130_fd_sc_hd__clkbuf_1
+X_127_ _040_ VGND VGND VPWR VPWR _003_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_16_247 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_0_177 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_5_225 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_5_51 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_5_73 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_160_ _054_ code\[5\] VGND VGND VPWR VPWR net32 sky130_fd_sc_hd__nand2_1
+Xinput3 start VGND VGND VPWR VPWR net3 sky130_fd_sc_hd__buf_1
+X_289_ clknet_2_3__leaf_clk _019_ net43 VGND VGND VPWR VPWR ring\[1\] sky130_fd_sc_hd__dfrtp_1
+X_143_ _049_ VGND VGND VPWR VPWR net21 sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_14_197 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_212_ net51 _086_ _002_ VGND VGND VPWR VPWR _087_ sky130_fd_sc_hd__mux2_1
+XFILLER_0_2_41 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_2_85 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_126_ _038_ _039_ scnt state\[2\] VGND VGND VPWR VPWR _040_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_3_120 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XPHY_EDGE_ROW_0_Right_0 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_8_51 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_5_237 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_12_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_1_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xclkbuf_2_1__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_2_1__leaf_clk sky130_fd_sc_hd__clkbuf_16
+X_288_ clknet_2_3__leaf_clk _018_ net43 VGND VGND VPWR VPWR ring\[0\] sky130_fd_sc_hd__dfrtp_1
+X_142_ code\[5\] _038_ VGND VGND VPWR VPWR _049_ sky130_fd_sc_hd__and2b_1
+X_211_ _073_ ring\[9\] code\[9\] VGND VGND VPWR VPWR _086_ sky130_fd_sc_hd__a21boi_2
+XFILLER_0_11_135 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_11_124 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_2_53 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_125_ ring\[0\] VGND VGND VPWR VPWR _039_ sky130_fd_sc_hd__inv_2
+XFILLER_0_0_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_8_63 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_14_22 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_5_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_287_ clknet_2_1__leaf_clk _017_ net41 VGND VGND VPWR VPWR scnt sky130_fd_sc_hd__dfrtp_1
+X_141_ _048_ VGND VGND VPWR VPWR net20 sky130_fd_sc_hd__clkbuf_1
+X_210_ _085_ VGND VGND VPWR VPWR _015_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_11_158 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_2_65 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_124_ net26 VGND VGND VPWR VPWR _038_ sky130_fd_sc_hd__clkbuf_2
+XPHY_EDGE_ROW_6_Left_23 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_3_199 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_0_169 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_0_147 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_12_231 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_8_75 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_11_57 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_286_ clknet_2_2__leaf_clk _016_ net43 VGND VGND VPWR VPWR net14 sky130_fd_sc_hd__dfrtp_1
+X_140_ code\[4\] _038_ VGND VGND VPWR VPWR _048_ sky130_fd_sc_hd__and2b_1
+XPHY_EDGE_ROW_14_Right_14 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_9_183 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_2_77 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_2_99 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_269_ code\[9\] _103_ _086_ _058_ VGND VGND VPWR VPWR _123_ sky130_fd_sc_hd__a211o_1
+XFILLER_0_6_197 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_0_126 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_12_243 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XPHY_EDGE_ROW_4_Right_4 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_8_237 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_10_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_1_221 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_285_ clknet_2_2__leaf_clk _015_ net44 VGND VGND VPWR VPWR net13 sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_9_195 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_9_151 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_268_ _122_ VGND VGND VPWR VPWR _036_ sky130_fd_sc_hd__clkbuf_1
+X_199_ code\[5\] _002_ _076_ _077_ VGND VGND VPWR VPWR _078_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_10_193 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_12_200 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_8_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_14_58 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_5_208 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_284_ clknet_2_0__leaf_clk _014_ net41 VGND VGND VPWR VPWR net12 sky130_fd_sc_hd__dfrtp_1
+X_267_ code\[8\] _092_ _121_ _091_ VGND VGND VPWR VPWR _122_ sky130_fd_sc_hd__a22o_1
+X_198_ net10 _056_ VGND VGND VPWR VPWR _077_ sky130_fd_sc_hd__and2_1
+XFILLER_0_6_166 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_16_209 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_15_231 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_0_106 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_4_231 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_1_245 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_1_201 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_283_ clknet_2_0__leaf_clk _013_ net41 VGND VGND VPWR VPWR net11 sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_14_137 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_266_ code\[8\] _083_ ring\[9\] VGND VGND VPWR VPWR _121_ sky130_fd_sc_hd__a21o_1
+X_197_ net1 ring\[5\] VGND VGND VPWR VPWR _076_ sky130_fd_sc_hd__or2b_1
+XFILLER_0_12_70 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XPHY_EDGE_ROW_10_Right_10 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_10_151 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_249_ code\[2\] _092_ _109_ _091_ VGND VGND VPWR VPWR _110_ sky130_fd_sc_hd__a22o_1
+XPHY_EDGE_ROW_10_Left_27 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_15_243 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_14_49 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+Xhold1 state\[3\] VGND VGND VPWR VPWR net47 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_4_243 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XPHY_EDGE_ROW_8_Right_8 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_EDGE_ROW_13_Left_30 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_0_91 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_1_213 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_15_70 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_282_ clknet_2_2__leaf_clk _012_ net44 VGND VGND VPWR VPWR net10 sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_13_182 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_11_108 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_265_ _120_ VGND VGND VPWR VPWR _035_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_2_15 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_196_ _075_ VGND VGND VPWR VPWR _011_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_10_185 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_248_ code\[2\] _067_ ring\[3\] VGND VGND VPWR VPWR _109_ sky130_fd_sc_hd__a21o_1
+XFILLER_0_3_105 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_179_ code\[0\] _002_ _060_ _062_ VGND VGND VPWR VPWR _063_ sky130_fd_sc_hd__a31o_1
+Xclkbuf_2_2__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_2_2__leaf_clk sky130_fd_sc_hd__clkbuf_16
+Xhold2 ring\[8\] VGND VGND VPWR VPWR net48 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_8_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_5_15 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_11_29 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_11_18 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_281_ clknet_2_2__leaf_clk _011_ net44 VGND VGND VPWR VPWR net9 sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_14_106 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_264_ code\[7\] _042_ _119_ _091_ net48 VGND VGND VPWR VPWR _120_ sky130_fd_sc_hd__a32o_1
+X_195_ net49 _061_ _074_ code\[4\] VGND VGND VPWR VPWR _075_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_10_197 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_247_ _108_ VGND VGND VPWR VPWR _029_ sky130_fd_sc_hd__clkbuf_1
+X_178_ net5 _061_ VGND VGND VPWR VPWR _062_ sky130_fd_sc_hd__and2_1
+XFILLER_0_8_15 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_8_209 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xhold3 net9 VGND VGND VPWR VPWR net49 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_5_27 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_16_181 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_280_ clknet_2_2__leaf_clk _010_ net44 VGND VGND VPWR VPWR net8 sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_14_129 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_13_151 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_263_ _103_ net1 ring\[7\] VGND VGND VPWR VPWR _119_ sky130_fd_sc_hd__or3b_1
+X_194_ _073_ ring\[4\] _061_ VGND VGND VPWR VPWR _074_ sky130_fd_sc_hd__a21oi_1
+XFILLER_0_12_40 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_246_ code\[1\] _092_ _107_ _091_ VGND VGND VPWR VPWR _108_ sky130_fd_sc_hd__a22o_1
+X_177_ _056_ VGND VGND VPWR VPWR _061_ sky130_fd_sc_hd__buf_2
+XFILLER_0_3_93 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_229_ ring\[5\] _090_ _093_ ring\[4\] VGND VGND VPWR VPWR _098_ sky130_fd_sc_hd__a22o_1
+Xhold4 ring\[5\] VGND VGND VPWR VPWR net50 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_9_92 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_9_70 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_13_163 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_9_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XPHY_EDGE_ROW_2_Left_19 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_262_ _118_ VGND VGND VPWR VPWR _034_ sky130_fd_sc_hd__clkbuf_1
+X_193_ net1 VGND VGND VPWR VPWR _073_ sky130_fd_sc_hd__inv_2
+XFILLER_0_12_85 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_10_144 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_2_29 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_176_ net1 ring\[0\] VGND VGND VPWR VPWR _060_ sky130_fd_sc_hd__or2b_1
+X_245_ code\[1\] _064_ ring\[2\] VGND VGND VPWR VPWR _107_ sky130_fd_sc_hd__a21o_1
+XFILLER_0_2_141 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XPHY_EDGE_ROW_5_Left_22 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_159_ _054_ code\[4\] VGND VGND VPWR VPWR net31 sky130_fd_sc_hd__nand2_1
+X_228_ _097_ VGND VGND VPWR VPWR _021_ sky130_fd_sc_hd__clkbuf_1
+Xhold5 net14 VGND VGND VPWR VPWR net51 sky130_fd_sc_hd__dlygate4sd3_1
+XFILLER_0_6_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_261_ code\[6\] _042_ _117_ _091_ ring\[7\] VGND VGND VPWR VPWR _118_ sky130_fd_sc_hd__a32o_1
+X_192_ _072_ VGND VGND VPWR VPWR _010_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_12_97 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_175_ _059_ VGND VGND VPWR VPWR _006_ sky130_fd_sc_hd__clkbuf_1
+X_244_ _106_ VGND VGND VPWR VPWR _028_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_3_51 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+X_158_ _054_ code\[3\] VGND VGND VPWR VPWR net30 sky130_fd_sc_hd__nand2_1
+X_227_ ring\[4\] _090_ _093_ ring\[3\] VGND VGND VPWR VPWR _097_ sky130_fd_sc_hd__a22o_1
+Xhold6 state\[0\] VGND VGND VPWR VPWR net52 sky130_fd_sc_hd__dlygate4sd3_1
+XPHY_EDGE_ROW_3_Right_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_15_97 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_260_ _103_ net1 ring\[6\] VGND VGND VPWR VPWR _117_ sky130_fd_sc_hd__or3b_1
+X_191_ code\[3\] _002_ _070_ _071_ VGND VGND VPWR VPWR _072_ sky130_fd_sc_hd__a31o_1
+XFILLER_0_6_129 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_5_162 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_5_184 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_174_ net37 _041_ _058_ _043_ _000_ VGND VGND VPWR VPWR _059_ sky130_fd_sc_hd__a221o_1
+X_243_ code\[0\] _093_ _105_ _091_ VGND VGND VPWR VPWR _106_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_2_132 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_157_ _054_ code\[2\] VGND VGND VPWR VPWR net29 sky130_fd_sc_hd__nand2_1
+X_226_ _096_ VGND VGND VPWR VPWR _020_ sky130_fd_sc_hd__clkbuf_1
+X_209_ code\[8\] _002_ _083_ _084_ VGND VGND VPWR VPWR _085_ sky130_fd_sc_hd__a31o_1
+XPHY_EDGE_ROW_13_Right_13 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_6_41 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_190_ net8 _061_ VGND VGND VPWR VPWR _071_ sky130_fd_sc_hd__and2_1
+X_242_ code\[0\] _060_ ring\[1\] VGND VGND VPWR VPWR _105_ sky130_fd_sc_hd__a21o_1
+XFILLER_0_5_196 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_173_ state\[3\] state\[0\] net3 VGND VGND VPWR VPWR _058_ sky130_fd_sc_hd__o21a_1
+X_156_ _054_ code\[1\] VGND VGND VPWR VPWR net28 sky130_fd_sc_hd__nand2_1
+X_225_ ring\[3\] _090_ _093_ ring\[2\] VGND VGND VPWR VPWR _096_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_7_225 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XPHY_EDGE_ROW_9_Left_26 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_139_ _047_ VGND VGND VPWR VPWR net19 sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_0_43 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_208_ net13 _056_ VGND VGND VPWR VPWR _084_ sky130_fd_sc_hd__and2_1
+XFILLER_0_9_52 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xclkbuf_2_3__f_clk clknet_0_clk VGND VGND VPWR VPWR clknet_2_3__leaf_clk sky130_fd_sc_hd__clkbuf_16
+XFILLER_0_16_197 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_0_231 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_9_139 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_6_53 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_4_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_10_137 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_241_ _104_ VGND VGND VPWR VPWR _027_ sky130_fd_sc_hd__clkbuf_1
+X_172_ net3 _057_ VGND VGND VPWR VPWR _001_ sky130_fd_sc_hd__nor2_1
+X_155_ _054_ code\[0\] VGND VGND VPWR VPWR net27 sky130_fd_sc_hd__nand2_1
+X_224_ _095_ VGND VGND VPWR VPWR _019_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_7_204 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_7_237 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_138_ code\[3\] _038_ VGND VGND VPWR VPWR _047_ sky130_fd_sc_hd__and2b_1
+X_207_ net1 ring\[8\] VGND VGND VPWR VPWR _083_ sky130_fd_sc_hd__or2b_1
+XFILLER_0_0_66 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_15_89 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_15_34 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_16_132 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XPHY_EDGE_ROW_7_Right_7 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_16_154 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_13_113 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_240_ ring\[9\] _058_ _103_ VGND VGND VPWR VPWR _104_ sky130_fd_sc_hd__o21a_1
+X_171_ net47 net52 VGND VGND VPWR VPWR _057_ sky130_fd_sc_hd__nor2_1
+XFILLER_0_2_157 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_3_77 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_14_241 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_223_ ring\[2\] _091_ _093_ ring\[1\] VGND VGND VPWR VPWR _095_ sky130_fd_sc_hd__a22o_1
+X_154_ _038_ VGND VGND VPWR VPWR _054_ sky130_fd_sc_hd__buf_2
+XFILLER_0_7_216 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_7_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_137_ _046_ VGND VGND VPWR VPWR net18 sky130_fd_sc_hd__clkbuf_1
+X_206_ _082_ VGND VGND VPWR VPWR _014_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_0_78 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_0_23 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_13_169 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_13_125 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+X_170_ _056_ VGND VGND VPWR VPWR _002_ sky130_fd_sc_hd__inv_2
+X_299_ clknet_2_3__leaf_clk _029_ net2 VGND VGND VPWR VPWR code\[1\] sky130_fd_sc_hd__dfrtp_1
+X_153_ net39 VGND VGND VPWR VPWR net40 sky130_fd_sc_hd__inv_2
+X_222_ _094_ VGND VGND VPWR VPWR _018_ sky130_fd_sc_hd__clkbuf_1
+X_136_ code\[2\] _038_ VGND VGND VPWR VPWR _046_ sky130_fd_sc_hd__and2b_1
+X_205_ net12 _061_ _081_ code\[7\] VGND VGND VPWR VPWR _082_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_0_57 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_13_3 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_8_120 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_12_15 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XFILLER_0_8_197 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_5_101 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_5_145 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_2_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_298_ clknet_2_3__leaf_clk _028_ net43 VGND VGND VPWR VPWR code\[0\] sky130_fd_sc_hd__dfrtp_1
+X_152_ net37 VGND VGND VPWR VPWR net38 sky130_fd_sc_hd__inv_2
+X_221_ ring\[1\] _091_ _093_ ring\[0\] VGND VGND VPWR VPWR _094_ sky130_fd_sc_hd__a22o_1
+X_204_ _073_ ring\[7\] _061_ VGND VGND VPWR VPWR _081_ sky130_fd_sc_hd__a21oi_1
+X_135_ _045_ VGND VGND VPWR VPWR net17 sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_16_113 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+XPHY_EDGE_ROW_16_Left_33 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XPHY_EDGE_ROW_1_Left_18 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_5_113 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_297_ clknet_2_0__leaf_clk _027_ net41 VGND VGND VPWR VPWR ring\[9\] sky130_fd_sc_hd__dfrtp_1
+X_151_ _053_ VGND VGND VPWR VPWR net25 sky130_fd_sc_hd__clkbuf_1
+X_220_ _092_ VGND VGND VPWR VPWR _093_ sky130_fd_sc_hd__buf_2
+XFILLER_0_11_225 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XPHY_EDGE_ROW_4_Left_21 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_6_241 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_134_ code\[1\] _038_ VGND VGND VPWR VPWR _045_ sky130_fd_sc_hd__and2b_1
+X_203_ _080_ VGND VGND VPWR VPWR _013_ sky130_fd_sc_hd__clkbuf_1
+XFILLER_0_0_37 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_0_15 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_3_233 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_16_92 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_8_166 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xoutput4 net4 VGND VGND VPWR VPWR comp_clk sky130_fd_sc_hd__buf_1
+XFILLER_0_5_125 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_5_169 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+X_296_ clknet_2_0__leaf_clk _026_ net42 VGND VGND VPWR VPWR ring\[8\] sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_7_90 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_3_15 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_150_ code\[9\] net26 VGND VGND VPWR VPWR _053_ sky130_fd_sc_hd__and2b_1
+XPHY_EDGE_ROW_16_Right_16 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_11_237 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_279_ clknet_2_2__leaf_clk _009_ net43 VGND VGND VPWR VPWR net7 sky130_fd_sc_hd__dfrtp_1
+X_165__1 clknet_2_1__leaf_clk VGND VGND VPWR VPWR net45 sky130_fd_sc_hd__inv_2
+X_133_ _044_ VGND VGND VPWR VPWR net16 sky130_fd_sc_hd__clkbuf_1
+X_202_ net11 _061_ _079_ code\[6\] VGND VGND VPWR VPWR _080_ sky130_fd_sc_hd__a22o_1
+XFILLER_0_10_50 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_3_245 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XPHY_EDGE_ROW_2_Right_2 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_6_15 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_8_156 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+XFILLER_0_8_178 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xoutput40 net40 VGND VGND VPWR VPWR tp sky130_fd_sc_hd__buf_4
+XFILLER_0_12_29 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xoutput5 net5 VGND VGND VPWR VPWR dout[0] sky130_fd_sc_hd__buf_4
+XFILLER_0_11_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_3_27 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_295_ clknet_2_0__leaf_clk _025_ net42 VGND VGND VPWR VPWR ring\[7\] sky130_fd_sc_hd__dfrtp_1
+X_278_ clknet_2_2__leaf_clk _008_ net43 VGND VGND VPWR VPWR net6 sky130_fd_sc_hd__dfrtp_1
+XFILLER_0_0_3 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+XFILLER_0_11_249 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_6
+X_132_ code\[0\] _038_ VGND VGND VPWR VPWR _044_ sky130_fd_sc_hd__and2b_1
+X_165__2 clknet_2_1__leaf_clk VGND VGND VPWR VPWR net46 sky130_fd_sc_hd__inv_2
+XFILLER_0_4_70 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+X_201_ _073_ ring\[6\] _061_ VGND VGND VPWR VPWR _079_ sky130_fd_sc_hd__a21oi_1
+XFILLER_0_10_62 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_3
+XFILLER_0_15_193 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_8
+XFILLER_0_8_135 VGND VGND VPWR VPWR sky130_fd_sc_hd__decap_4
+Xoutput30 net30 VGND VGND VPWR VPWR rp_n[3] sky130_fd_sc_hd__buf_4
+XFILLER_0_12_141 VGND VPWR VPWR VGND sky130_ef_sc_hd__decap_12
+Xoutput6 net6 VGND VGND VPWR VPWR dout[1] sky130_fd_sc_hd__buf_4
+.ends
+
+.subckt sar_adc vcm vdd vss vin vref clk rst_n start eoc dout[0] dout[1] dout[2] dout[3]
++ dout[4] dout[5] dout[6] dout[7] dout[8] dout[9]
+XXcmp vcm Xcdac/x Xcmp/clk Xcmp/q Xcmp/qb vdd vss comparator
+XXcdac Xsar/gn[9] Xcdac/rp_b9 Xsar/gn[8] Xcdac/rp_b8 Xsar/gn[7] Xcdac/rp_b7 Xsar/gn[6]
++ Xcdac/rp_b6 Xsar/gn[5] Xcdac/rp_b5 Xsar/gn[4] Xcdac/rp_b4 Xsar/gn[3] Xcdac/rp_b3
++ Xsar/gn[2] Xcdac/rp_b2 Xsar/gn[1] Xcdac/rp_b1 Xsar/gn[0] Xcdac/rp_b0 Xsar/gn_dum
++ vin vref Xsar/sn Xsar/sp vss Xcdac/x vcm Xsar/tn Xsar/tp vdd cdac
+XXsar clk Xcmp/q Xcmp/clk dout[0] dout[1] dout[2] dout[3] dout[4] dout[5] dout[6]
++ dout[7] dout[8] dout[9] eoc Xsar/gn[0] Xsar/gn[1] Xsar/gn[2] Xsar/gn[3] Xsar/gn[4]
++ Xsar/gn[5] Xsar/gn[6] Xsar/gn[7] Xsar/gn[8] Xsar/gn[9] Xsar/gn_dum Xcdac/rp_b0 Xcdac/rp_b1
++ Xcdac/rp_b2 Xcdac/rp_b3 Xcdac/rp_b4 Xcdac/rp_b5 Xcdac/rp_b6 Xcdac/rp_b7 Xcdac/rp_b8
++ Xcdac/rp_b9 rst_n Xsar/sn Xsar/sp start Xsar/tn Xsar/tp vdd vss sar_logic
+.ends
+

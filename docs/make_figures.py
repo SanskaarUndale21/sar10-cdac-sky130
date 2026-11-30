@@ -204,3 +204,40 @@ if __name__ == "__main__":
     timing(d)
     copy_results()
     print("figures written to", IMG)
+
+
+# --------------------------------------------------------------------------
+def annotated_chip(raw=None):
+    """Full-chip layout with block annotations (image axes in microns)."""
+    raw = raw or os.path.join(IMG, "layout", "sar_adc_full_raw.png")
+    if not os.path.exists(raw):
+        return
+    img = plt.imread(raw)
+    fig, ax = plt.subplots(figsize=(12, 10.2))
+    ax.imshow(img, extent=[-30, 178, -90, 230])
+    notes = [
+        ((84, 212), (200, 215), "StrongARM comparator\n+ SR latch  (custom)"),
+        ((16, 200), (200, 190), "top-plate switch (x <-> VCM)"),
+        ((83, 120), (200, 130), "1024-unit MIM CDAC\n32 x 32, common-centroid columns\n(edge dummy columns)"),
+        ((89, 70), (200, 80), "mixed column: b4..b0 + dummy\n(escape lines in the gap)"),
+        ((83, 34), (200, 40), "11 bottom-plate buses (met1)"),
+        ((60, 13), (200, 10), "bottom-plate switch bank\nGND / VREF / Vin-TG per bit"),
+        ((55, -47), (200, -40), "SAR controller (OpenLane)\n185 sky130_fd_sc_hd cells"),
+        ((-6, 100), (-40, 125), "sn sp tn tp comp_clk\ncmp_keep risers (met3)"),
+        ((-16, 60), (-40, 45), "vdd trunk (met4)"),
+        ((172, -20), (200, -75), "vss trunk (met4)"),
+    ]
+    for (x, y), (tx, ty), text in notes:
+        ax.annotate(text, xy=(x, y), xytext=(tx, ty), fontsize=9.5, color=NAVY,
+                    ha="left" if tx > 0 else "right", va="center",
+                    arrowprops=dict(arrowstyle="->", color=ORANGE, lw=1.3))
+    ax.set_xlim(-150, 300)
+    ax.set_ylim(-95, 232)
+    ax.axis("off")
+    ax.plot([-20, 30], [-93, -93], color="k", lw=2)          # 50 um scale bar
+    ax.text(5, -91, "50 um", ha="center", va="bottom", fontsize=9)
+    ax.set_title("sar_adc - 10-bit SAR ADC in SkyWater sky130  (198 x 308 um, DRC/LVS clean)",
+                 color=NAVY, fontweight="bold")
+    fig.tight_layout()
+    fig.savefig(os.path.join(IMG, "layout", "sar_adc_annotated.png"), dpi=130)
+    plt.close(fig)

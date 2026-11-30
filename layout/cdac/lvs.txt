@@ -1,0 +1,107 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_4HESKE in circuit cdac (0)(14 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_PNPMGE in circuit cdac (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_YXDSKL in circuit cdac (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_UUS8K8 in circuit cdac (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_XRLSKY in circuit cdac (0)(3 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_XQP9AL in circuit cdac (0)(13 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_UQK6GH in circuit cdac (0)(3 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_UQTYGH in circuit cdac (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_XQ3SAL in circuit cdac (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_VC9T4W in circuit cdac (0)(2 instances)
+
+Class cdac (0):  Merged 1194 parallel devices.
+Subcircuit summary:
+Circuit 1: cdac                            |Circuit 2: cdac                            
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (82->23)           |sky130_fd_pr__nfet_01v8 (82->23)           
+sky130_fd_pr__pfet_01v8 (81->22)           |sky130_fd_pr__pfet_01v8 (81->22)           
+sky130_fd_pr__cap_mim_m3_1 (1088->12)      |sky130_fd_pr__cap_mim_m3_1 (1088->12)      
+Number of devices: 57                      |Number of devices: 57                      
+Number of nets: 42                         |Number of nets: 42                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cdac                            |Circuit 2: cdac                            
+-------------------------------------------|-------------------------------------------
+vref                                       |vref                                       
+x                                          |x                                          
+vcm                                        |vcm                                        
+vin                                        |vin                                        
+vdd                                        |vdd                                        
+sn                                         |sn                                         
+sp                                         |sp                                         
+rp_b5                                      |rp_b5                                      
+rp_b4                                      |rp_b4                                      
+rp_b3                                      |rp_b3                                      
+rp_b2                                      |rp_b2                                      
+rp_b1                                      |rp_b1                                      
+rp_b0                                      |rp_b0                                      
+rp_b6                                      |rp_b6                                      
+rp_b7                                      |rp_b7                                      
+rp_b8                                      |rp_b8                                      
+rp_b9                                      |rp_b9                                      
+gn_b2                                      |gn_b2                                      
+gn_b1                                      |gn_b1                                      
+gn_b0                                      |gn_b0                                      
+gn_b5                                      |gn_b5                                      
+gn_b4                                      |gn_b4                                      
+gn_b3                                      |gn_b3                                      
+gn_b6                                      |gn_b6                                      
+gn_b7                                      |gn_b7                                      
+gn_b8                                      |gn_b8                                      
+gn_b9                                      |gn_b9                                      
+gn_dum                                     |gn_dum                                     
+tn                                         |tn                                         
+tp                                         |tp                                         
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cdac and cdac are equivalent.
+
+Final result: Circuits match uniquely.
+.

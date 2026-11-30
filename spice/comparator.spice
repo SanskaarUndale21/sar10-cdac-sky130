@@ -1,0 +1,50 @@
+* StrongARM latch comparator + output buffers + NOR SR latch (sky130, 1.8 V)
+*
+*   clk = 0 : reset    -> dp, dn, outp_l, outn_l precharged to VDD
+*   clk = 1 : evaluate -> the side with the HIGHER input discharges first
+*
+*   q = 1  when  V(inp) > V(inn)      (held by the SR latch while clk = 0)
+*
+* The inverters isolate the latch core from the SR latch, so both core outputs
+* always see the same load, independent of the previously stored decision
+* (a NAND latch hung directly on the core gives a history-dependent offset).
+*
+* Ports: inp inn clk q qb vdd vss
+.subckt comparator inp inn clk q qb vdd vss
+* tail: deliberately weak (W/L = 2/0.3) -> dp/dn integrate the input difference
+XM0  tail clk vss vss  sky130_fd_pr__nfet_01v8 w=2 l=0.3 m=1
+* input pair (wide + longer channel for lower offset)
+XM1  dp inp tail vss   sky130_fd_pr__nfet_01v8 w=4 l=0.3 m=2
+XM2  dn inn tail vss   sky130_fd_pr__nfet_01v8 w=4 l=0.3 m=2
+* cross-coupled NMOS
+XM3  outn_l outp_l dp vss  sky130_fd_pr__nfet_01v8 w=2 l=0.15 m=1
+XM4  outp_l outn_l dn vss  sky130_fd_pr__nfet_01v8 w=2 l=0.15 m=1
+* cross-coupled PMOS
+XM5  outn_l outp_l vdd vdd sky130_fd_pr__pfet_01v8 w=2 l=0.15 m=1
+XM6  outp_l outn_l vdd vdd sky130_fd_pr__pfet_01v8 w=2 l=0.15 m=1
+* reset switches
+XM7  outn_l clk vdd vdd sky130_fd_pr__pfet_01v8 w=2 l=0.15 m=1
+XM8  outp_l clk vdd vdd sky130_fd_pr__pfet_01v8 w=2 l=0.15 m=1
+XM9  dp clk vdd vdd     sky130_fd_pr__pfet_01v8 w=2 l=0.15 m=1
+XM10 dn clk vdd vdd     sky130_fd_pr__pfet_01v8 w=2 l=0.15 m=1
+* buffers (identical loads on both core outputs)
+XIS  s outn_l vdd vss inv
+XIR  r outp_l vdd vss inv
+* NOR SR latch: inp > inn -> outn_l falls -> s = 1 -> q = 1
+XNR1 q  r qb vdd vss nor2
+XNR2 qb s q  vdd vss nor2
+.ends comparator
+
+* inverter: out in
+.subckt inv out in vdd vss
+XP out in vdd vdd sky130_fd_pr__pfet_01v8 w=2 l=0.15 m=1
+XN out in vss vss sky130_fd_pr__nfet_01v8 w=2 l=0.15 m=1
+.ends inv
+
+* 2-input NOR: out a b
+.subckt nor2 out a b vdd vss
+XP1 mid a vdd vdd sky130_fd_pr__pfet_01v8 w=4 l=0.15 m=1
+XP2 out b mid vdd sky130_fd_pr__pfet_01v8 w=4 l=0.15 m=1
+XN1 out a vss vss sky130_fd_pr__nfet_01v8 w=2 l=0.15 m=1
+XN2 out b vss vss sky130_fd_pr__nfet_01v8 w=2 l=0.15 m=1
+.ends nor2

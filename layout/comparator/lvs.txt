@@ -1,0 +1,67 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_4HESKE in circuit comparator (0)(8 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_X4T9AL in circuit comparator (0)(8 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_4WH2K8 in circuit comparator (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_NWG6ZR in circuit comparator (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_XQP9AL in circuit comparator (0)(4 instances)
+Flattening unmatched subcell inv in circuit comparator (1)(2 instances)
+Flattening unmatched subcell nor2 in circuit comparator (1)(2 instances)
+
+Class comparator (0):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: comparator                      |Circuit 2: comparator                      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (13->11)           |sky130_fd_pr__nfet_01v8 (13->11)           
+sky130_fd_pr__pfet_01v8 (12)               |sky130_fd_pr__pfet_01v8 (12)               
+Number of devices: 23                      |Number of devices: 23                      
+Number of nets: 16                         |Number of nets: 16                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: comparator                      |Circuit 2: comparator                      
+-------------------------------------------|-------------------------------------------
+inn                                        |inn                                        
+inp                                        |inp                                        
+clk                                        |clk                                        
+qb                                         |qb                                         
+q                                          |q                                          
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes comparator and comparator are equivalent.
+
+Final result: Circuits match uniquely.
+.

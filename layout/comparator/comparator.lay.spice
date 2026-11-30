@@ -1,0 +1,50 @@
+* NGSPICE file created from comparator.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_4HESKE a_15_n200# a_n73_n200# a_n33_n288# VSUBS
+X0 a_15_n200# a_n33_n288# a_n73_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_X4T9AL a_15_n200# w_n109_n300# a_n33_n297# a_n73_n200#
+X0 a_15_n200# a_n33_n297# a_n73_n200# w_n109_n300# sky130_fd_pr__pfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_4WH2K8 a_30_n200# a_n88_n200# a_n33_n288# VSUBS
+X0 a_30_n200# a_n33_n288# a_n88_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.3
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_NWG6ZR a_n29_n400# a_n92_n488# a_89_n400# a_26_n488#
++ a_n147_n400# VSUBS
+X0 a_n29_n400# a_n92_n488# a_n147_n400# VSUBS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.29 as=1.16 ps=8.58 w=4 l=0.3
+X1 a_89_n400# a_26_n488# a_n29_n400# VSUBS sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=0.58 ps=4.29 w=4 l=0.3
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_XQP9AL a_n73_n400# a_15_n400# w_n109_n500# a_n33_n497#
+X0 a_15_n400# a_n33_n497# a_n73_n400# w_n109_n500# sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.15
+.ends
+
+.subckt comparator inp inn clk q qb vdd vss
+XIS_n m1_8872_678# vss m1_1312_678# vss sky130_fd_pr__nfet_01v8_4HESKE
+XIS_p m1_8872_678# vdd m1_1312_678# vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM10 m1_5888_588# vdd clk vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM0 m1_2690_948# vss clk vss sky130_fd_pr__nfet_01v8_4WH2K8
+XM1 m1_1224_858# inp m1_2690_948# inp m1_2690_948# vss sky130_fd_pr__nfet_01v8_NWG6ZR
+XM2 m1_5888_588# inn m1_2690_948# inn m1_2690_948# vss sky130_fd_pr__nfet_01v8_NWG6ZR
+XM4 m1_840_530# m1_5888_588# m1_1312_678# vss sky130_fd_pr__nfet_01v8_4HESKE
+XM3 m1_1312_678# m1_1224_858# m1_840_530# vss sky130_fd_pr__nfet_01v8_4HESKE
+XM5 m1_1312_678# vdd m1_840_530# vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM6 m1_840_530# vdd m1_1312_678# vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM7 m1_1312_678# vdd clk vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM8 m1_840_530# vdd clk vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XM9 m1_1224_858# vdd clk vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XIR_n m1_10272_678# vss m1_840_530# vss sky130_fd_pr__nfet_01v8_4HESKE
+XIR_p m1_10272_678# vdd m1_840_530# vdd sky130_fd_pr__pfet_01v8_X4T9AL
+XP2a m1_15032_5336# q vdd qb sky130_fd_pr__pfet_01v8_XQP9AL
+XP2b m1_18392_5336# qb vdd q sky130_fd_pr__pfet_01v8_XQP9AL
+XP1a vdd m1_15032_5336# vdd m1_10272_678# sky130_fd_pr__pfet_01v8_XQP9AL
+XP1b vdd m1_18392_5336# vdd m1_8872_678# sky130_fd_pr__pfet_01v8_XQP9AL
+XN2a q vss qb vss sky130_fd_pr__nfet_01v8_4HESKE
+XN2b qb vss q vss sky130_fd_pr__nfet_01v8_4HESKE
+XN1a q vss m1_10272_678# vss sky130_fd_pr__nfet_01v8_4HESKE
+XN1b qb vss m1_8872_678# vss sky130_fd_pr__nfet_01v8_4HESKE
+.ends
+

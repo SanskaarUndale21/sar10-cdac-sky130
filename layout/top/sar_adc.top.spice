@@ -1,0 +1,5 @@
+.subckt sar_adc vin vref vcm vdd vss clk rst_n start eoc dout[0] dout[1] dout[2] dout[3] dout[4] dout[5] dout[6] dout[7] dout[8] dout[9]
+Xcdac x vin vref vcm sn sp tn tp rp_b0 rp_b1 rp_b2 rp_b3 rp_b4 rp_b5 rp_b6 rp_b7 rp_b8 rp_b9 gn_b0 gn_b1 gn_b2 gn_b3 gn_b4 gn_b5 gn_b6 gn_b7 gn_b8 gn_b9 gn_dum vdd vss cdac
+Xcmp vcm x comp_clk cmp_keep qb vdd vss comparator
+Xsar vss vdd clk cmp_keep comp_clk eoc gn_dum rst_n sn sp start tn tp dout[9] dout[8] dout[7] dout[6] dout[5] dout[4] dout[3] dout[2] dout[1] dout[0] gn_b9 gn_b8 gn_b7 gn_b6 gn_b5 gn_b4 gn_b3 gn_b2 gn_b1 gn_b0 rp_b9 rp_b8 rp_b7 rp_b6 rp_b5 rp_b4 rp_b3 rp_b2 rp_b1 rp_b0 sar_logic
+.ends sar_adc
