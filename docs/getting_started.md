@@ -9,6 +9,10 @@
 | Icarus Verilog | 11+ | RTL simulation |
 | Yosys | 0.9+ | synthesis |
 | Python 3 | numpy, matplotlib | model, netlist generation, plots |
+| Magic | 8.3.4xx | layout generation, DRC, extraction (PEX) |
+| Netgen | 1.5.2xx | LVS |
+| KLayout | 0.28+ | layout images (`docs/render_layout.py`) |
+| OpenLane 1 (Docker image `efabless/openlane:14b94a6…`) | | SAR controller RTL → GDS |
 
 ### Installing the PDK
 ```bash
@@ -29,8 +33,12 @@ make rtl         # SAR controller test (iverilog)
 make synth       # yosys synthesis, prints cell count / area
 make spice-sar   # closed-loop transistor sim -> results/spice/sar_summary.txt
 make spice-mc    # mismatch Monte-Carlo     -> results/spice/
+make comparator  # comparator offset / hysteresis / delay / Monte Carlo
+make openlane    # SAR controller RTL -> GDS (Docker), copies final artifacts
+make layout      # CDAC + comparator layout, PEX, full chip with DRC + LVS
+make postlayout  # comparator + closed loop + linearity on the extracted layout
 make figures     # rebuild docs/images from the results
-make all         # everything above except spice-mc
+make all         # model, rtl, synth, spice-sar, figures
 ```
 
 ### Options
@@ -38,6 +46,8 @@ make all         # everything above except spice-mc
 python3 model/cdac_model.py --mc 1000 --seed 7
 python3 spice/gen_cdac.py sar --n 20 --corner ss         # 20 random extra inputs, slow corner
 python3 spice/gen_cdac.py weights --mc 10 --seed 100     # 10 mismatch runs
+python3 spice/gen_cdac.py sar --comp ideal                # ideal comparator instead of StrongARM
+python3 spice/gen_cdac.py sar --pex                       # simulate the extracted layout
 ```
 
 Each conversion takes about 10 s and each Monte-Carlo run about 40 s. Loading the
@@ -52,5 +62,16 @@ Parameters are at the top of each script:
 | Unit cap size | `CU_W`, `CU_L` in `spice/gen_cdac.py`, `UNIT_W/L` in `model/cdac_model.py` |
 | VREF / VCM / VDD | `spice/gen_cdac.py` |
 | Clock (bit period, sample time) | `TB`, `TS` in `spice/gen_cdac.py` |
-| Switch sizing | `switch_m()` and `analog_core()` in `spice/gen_cdac.py` |
+| Switch sizing | `switch_nf()` / `cdac_subckt()` in `spice/gen_cdac.py`; keep `nf_of()` in `layout/cdac_layout.py` identical (LVS checks it) |
+| Comparator sizes | `spice/comparator.spice` and the `Dev(...)` lists in `layout/comparator_layout.py` (LVS checks they match) |
 | Resolution | `NB` / `NBITS` (all files), `N` parameter of `sar_logic.v` |
+
+## Viewing the layout
+
+```bash
+klayout layout/top/sar_adc.gds                       # GDS (all blocks flattened in)
+cd layout/top && magic -rcfile $PDK_ROOT/sky130A/libs.tech/magic/sky130A.magicrc sar_adc.mag
+```
+In Magic, the generated device cells live in `layout/devlib`, so first add the paths
+with `addpath ../cdac; addpath ../comparator; addpath ../devlib;
+addpath ../../openlane/sar_logic/final/mag`.

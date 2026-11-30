@@ -1,122 +1,147 @@
-# 10-bit SAR ADC Capacitive DAC — SkyWater sky130
+# 10-bit SAR ADC in SkyWater sky130: from model to DRC/LVS-clean GDS
 
 ![PDK](https://img.shields.io/badge/PDK-SkyWater%20sky130-1f3b73)
+![DRC](https://img.shields.io/badge/Magic%20DRC-0%20errors-2a8a3a)
+![LVS](https://img.shields.io/badge/Netgen%20LVS-match-2a8a3a)
 ![ngspice](https://img.shields.io/badge/ngspice-44%20%2B%20XSPICE-e07b00)
-![Verilog](https://img.shields.io/badge/RTL-Verilog%20%7C%20iverilog%20%7C%20yosys-2a8a3a)
-![Python](https://img.shields.io/badge/model-Python%20%2F%20numpy-555555)
+![OpenLane](https://img.shields.io/badge/digital-OpenLane-555555)
 
-A mixed-signal VLSI project: the **charge-redistribution capacitive DAC (CDAC)** of a
-10-bit successive-approximation ADC. It is designed in the open-source SkyWater
-130 nm PDK and verified at three levels of abstraction: a behavioural model,
-transistor-level SPICE, and synthesisable RTL.
+A complete **mixed-signal VLSI chip**: a 10-bit successive-approximation ADC
+built around a **charge-redistribution capacitive DAC**, designed in the
+open-source SkyWater 130 nm PDK. It goes from a Python behavioural model, through
+transistor-level and post-layout SPICE, to a **DRC-clean, LVS-matched full-chip
+GDS** (197.8 × 308 µm). The layout is produced entirely by scripts.
 
-<p align="center"><img src="docs/images/cdac_architecture.png" width="900"></p>
+<p align="center"><img src="docs/images/layout/sar_adc_annotated.png" width="900"></p>
 
-## Highlights
+## The chip
+
+| Block | Implementation | Size | DRC | LVS |
+|---|---|---|---|---|
+| **CDAC**: 1024 × 20 fF MIM, bottom-plate switches, top-plate switch | custom layout, Python → Magic | 171 × 207 µm | 0 | match |
+| **Comparator**: StrongARM + buffers + NOR SR latch | custom, mirror-symmetric channel router | 110 × 33 µm | 0 | match |
+| **SAR controller** | Verilog → OpenLane (185 std cells, 50 MHz) | 130 × 70 µm | 0 | 0 errors |
+| **`sar_adc` top level** | scripted integration and routing | **197.8 × 308 µm = 0.061 mm²** | **0** | **"Circuits match uniquely"** |
+
+Final GDS: [`layout/top/sar_adc.gds`](layout/top/sar_adc.gds). The physical design is
+described in [docs/chip.md](docs/chip.md).
+
+## Specification and results
 
 | | |
 |---|---|
-| **Resolution / range** | 10 bit, 0 – 1.8 V single-ended, LSB = 1.758 mV |
-| **Array** | binary-weighted, 1024 × 20 fF sky130 MIM unit caps (≈ 20.5 pF) |
-| **Sampling** | bottom-plate, top plate reset to VCM = 0.9 V |
-| **Speed** | 40 ns sample + 10 × 20 ns bit cycles ≈ 4 MS/s |
-| **Linearity (500-run MC)** | mean max\|DNL\| **0.32 LSB**, max\|INL\| **0.24 LSB** |
-| **SNDR / ENOB (model, mismatch + noise)** | **60.3 dB / 9.73 bit** |
-| **Transistor-level conversions** | **16/16 bit-exact** after the −0.81 LSB top-switch offset |
-| **SAR controller** | 1024/1024 codes pass, 111 sky130 std cells, 1466 µm² |
+| Resolution / range | 10 bit, 0 – 1.8 V single-ended, LSB = 1.758 mV |
+| Supply / references | VDD = VREF = 1.8 V, VCM = 0.9 V |
+| Conversion | 2 sample cycles + 10 bit cycles at 50 MHz → ≈ 3.8 MS/s |
+| CDAC | binary-weighted, 32 × 32 common-centroid MIM array, 20.5 pF |
+| Linearity, mismatch Monte Carlo (500 runs, model) | mean max\|DNL\| **0.32 LSB**, max\|INL\| **0.24 LSB** |
+| Linearity, **post-layout** (extracted parasitics) | max\|DNL\| **0.14 LSB**, max\|INL\| **0.09 LSB** |
+| Closed-loop conversions, schematic and **post-layout** | **16/16 bit-exact** after removing a constant offset |
+| Comparator (post-layout) | offset +1.3 mV, decision in 1.2 ns, no hysteresis |
+| SNDR / ENOB (model, mismatch + kT/C + comparator noise) | 60.3 dB / 9.73 bit |
+| Controller signoff | setup slack +3.58 ns, hold slack +0.14 ns, 0 antenna violations |
 
 ## How a conversion works
 
-The SAR logic does a binary search. Each cycle it tries one more bit on the
-DAC and asks the comparator whether that trial is above or below the sampled
-input. This is the real waveform from the transistor-level simulation:
+The SAR logic does a binary search. Each cycle it puts one more trial bit on
+the DAC, and the comparator decides whether that trial is above or below the
+sampled input:
 
 <p align="center"><img src="docs/images/sar_binary_search.png" width="820"></p>
 <p align="center"><img src="docs/images/sar_timing.png" width="820"></p>
 
-## Key result — why binary-weighted and not split-capacitor?
+<p align="center"><img src="docs/images/cdac_architecture.png" width="860"></p>
 
-The split (bridge) array uses **16× less capacitance**, but each MSB unit then
-weighs 32 LSB. With sky130 MIM matching (σ = 2.8 %·µm) its mismatch error lands
-straight in the MSB transitions:
+## Design decisions backed by simulation
 
-<p align="center"><img src="docs/images/model_dnl_inl_binary_vs_split.png" width="820"></p>
-<p align="center"><img src="docs/images/mc_histograms.png" width="720"></p>
+**1. Binary-weighted rather than split-capacitor CDAC.** The split array needs 16×
+less capacitance, but each MSB unit then weighs 32 LSB. With sky130 MIM matching
+(σ = 2.8 %·µm) the DNL fails. At 10 bit in sky130 the CDAC is matching-limited,
+not kT/C-limited.
 
-| 500-run Monte-Carlo | Total C | mean max\|DNL\| | mean max\|INL\| | yield (DNL & INL < 0.5 LSB) |
+<p align="center"><img src="docs/images/model_dnl_inl_binary_vs_split.png" width="800"></p>
+
+| 500-run Monte Carlo | Total C | mean max\|DNL\| | mean max\|INL\| | yield (DNL & INL < 0.5 LSB) |
 |---|---|---|---|---|
 | **Binary (this design)** | 1024 Cu | **0.32 LSB** | **0.24 LSB** | **82.6 %** |
 | Split 5 + 5 | 65 Cu | 1.41 LSB | 1.25 LSB | 0.8 % |
 
-At 10 bit in sky130 the CDAC is **matching-limited, not noise-limited**: the
-kT/C noise of 20 pF is only 14 µV. Details are in [docs/design.md](docs/design.md).
+**2. A mirror-symmetric comparator layout.** Post-layout simulation of the
+first comparator layout showed a **+8 LSB offset**. Extraction traced it to up to
+4.8 fF imbalance between matched nodes, caused by asymmetric routing. Rebuilding
+the cell mirror-symmetric, with shared or shielded lanes for matched pairs, cut
+the imbalance to ≤ 0.5 fF and the offset from ~14 mV to 1.3 mV:
 
-## Transistor-level linearity (sky130 `tt_mm`, mismatch on)
+<p align="center"><img src="docs/images/postlayout_summary.png" width="900"></p>
 
-<p align="center"><img src="docs/images/spice_dnl_inl.png" width="760"></p>
+## Bugs found by verification
 
-Each bit weight is extracted from the real netlist with the PDK mismatch models on.
-Over 3 Monte-Carlo runs: max|DNL| 0.20 – 0.34 LSB and max|INL| 0.17 – 0.27 LSB,
-which agrees with the behavioural model.
+| # | Where | Symptom | Root cause | Fix |
+|---|---|---|---|---|
+| 1 | closed-loop SPICE | full scale reads −9 LSB | `conv` and the MSB trial rose together, so a `gnd_en` glitch grounded the MSB and x hit −0.75 V | load the MSB trial during SAMPLE (RTL) |
+| 2 | closed-loop SPICE | near-zero input reads +1 LSB | make-before-break: x overshot to 2.26 V | drop the rejected bit before raising the next trial |
+| 3 | closed-loop SPICE | full scale reads −66 LSB | decision latched after the trial pulse ended | decide 3 ns before the end of the cycle |
+| 4 | comparator SPICE | wrong decisions at ±1 mV | tail too strong (input pair collapsed in 150 ps); a NAND latch loaded the core with history-dependent capacitance | weak tail; buffered NOR SR latch |
+| 5 | post-layout SPICE | +8 LSB offset | asymmetric comparator routing | mirror-symmetric layout (above) |
+| 6 | full-chip LVS | VPWR open, `dout` pins missing | power-strap coordinates not offset to the block's position; Tcl expanded `dout[0]` | fixed in `top_layout.py` / `maglib.py` |
 
-## Bugs found by closed-loop verification
-
-Three real failures only appeared once real switches and digital logic drove
-the array. Each one was a ~1 ns timing problem that pushed the top plate past a
-supply rail, forward-biased a switch junction and destroyed charge:
-
-| # | Symptom | Root cause | Fix |
-|---|---|---|---|
-| 1 | Full scale reads −9 LSB | `conv` and the MSB trial rose together, so the `gnd_en` glitch grounded the MSB | load the MSB trial during SAMPLE |
-| 2 | Near-zero input reads +1 LSB extra | make-before-break: x overshot to 2.26 V | drop the rejected bit before raising the next trial |
-| 3 | Full scale reads −66 LSB | decision latched after the trial pulse ended | decide 3 ns before the end of the cycle |
-
-The full debug story with waveforms is in [docs/verification.md](docs/verification.md).
+The full debug stories are in [docs/verification.md](docs/verification.md).
 
 ## Repository layout
 
 ```
 sar10_cdac/
-├── model/cdac_model.py     behavioural CDAC model: binary vs split, mismatch MC, parasitics, FFT
-├── spice/gen_cdac.py       sky130 netlist generator + runner
-│                             sar     : closed-loop conversion (XSPICE SAR logic)
-│                             weights : bit-weight extraction / Monte-Carlo
-├── spice/.spiceinit        ngspice settings required by the sky130 models
-├── rtl/sar_logic.v         synthesisable 10-bit SAR controller
-├── rtl/tb_sar_logic.v      exhaustive 1024-code testbench with a real-valued CDAC model
-├── docs/                   design notes, verification report, figures
-└── results/                simulation outputs (summaries, plots)
+├── model/cdac_model.py         behavioural CDAC model: binary vs split, mismatch MC, FFT
+├── spice/
+│   ├── gen_cdac.py             sky130 netlists + runner (sar | weights, --pex for post-layout)
+│   ├── cdac.spice              CDAC subcircuit (generated; LVS reference)
+│   ├── comparator.spice        StrongARM comparator + SR latch
+│   └── comp_char.py            comparator offset / hysteresis / delay / Monte Carlo
+├── rtl/                        SAR controller + exhaustive testbench
+├── layout/
+│   ├── maglib.py               Python -> Magic layout layer (devices, vias, ports)
+│   ├── rowcell.py              mirror-symmetric two-row channel router
+│   ├── cdac_layout.py          CDAC generator (array + switch bank)
+│   ├── comparator_layout.py    comparator generator
+│   ├── top_layout.py           full-chip integration, DRC, LVS
+│   ├── pex.py                  parasitic extraction
+│   └── {cdac,comparator,top}/  generated GDS / Magic views + DRC/LVS reports
+├── openlane/sar_logic/         OpenLane config, DEF pin template, final artifacts
+├── docs/                       design, verification, chip docs + figures
+└── results/                    simulation summaries and plots
 ```
 
-## Quick start
+## Reproduce
 
-Requires the sky130 PDK, ngspice ≥ 42 with XSPICE, Icarus Verilog, Yosys,
-Python 3 with numpy and matplotlib. See [docs/getting_started.md](docs/getting_started.md).
+Tools needed: the sky130 PDK, ngspice ≥ 42 (XSPICE), Magic, Netgen, KLayout,
+OpenLane (Docker), Icarus Verilog, Yosys, and Python 3 with numpy and matplotlib.
+See [docs/getting_started.md](docs/getting_started.md).
 
 ```bash
-export PDK_ROOT=~/pdk          # folder that contains sky130A/
-make model      # behavioural model + plots             (~10 s)
-make rtl        # SAR controller, all 1024 codes         (~1 s)
-make synth      # yosys -> sky130_fd_sc_hd               (~2 s)
-make spice-sar  # transistor-level closed-loop SAR       (~3 min)
-make spice-mc   # transistor-level mismatch Monte-Carlo  (~1 min/run)
-make figures    # regenerate docs/images
+export PDK_ROOT=~/pdk
+make model rtl synth            # model, RTL test, quick synthesis
+make spice-sar spice-mc         # transistor-level verification
+make layout                     # CDAC + comparator layout, PEX, full chip (DRC + LVS)
+make postlayout                 # post-layout closed loop + linearity
+make figures                    # regenerate docs/images
 ```
 
 ## Documentation
 
-- [docs/design.md](docs/design.md): theory, equations, sizing, architecture trade-offs
+- [docs/design.md](docs/design.md): theory, equations, sizing, timing, comparator design
+- [docs/chip.md](docs/chip.md): physical design of every block and the top level
 - [docs/verification.md](docs/verification.md): every simulation, results, and the bugs found
-- [docs/getting_started.md](docs/getting_started.md): tool installation and running the flow
+- [docs/getting_started.md](docs/getting_started.md): tools and running the flow
 
 ## Roadmap
 
-- [ ] Transistor-level comparator (StrongARM latch + preamp): noise, offset, kickback
+- [x] Transistor-level StrongARM comparator
+- [x] Common-centroid CDAC layout, PEX, post-layout simulation
+- [x] OpenLane controller and full-chip DRC/LVS
+- [ ] Pad ring + ESD, KLayout DRC and metal fill for a shuttle submission
 - [ ] Bootstrapped input switch
 - [ ] Differential array with VCM-based / monotonic switching (512 Cu, rail margin)
-- [ ] Common-centroid layout in Magic, PEX, post-layout Monte-Carlo
-- [ ] Reference buffer + decoupling model
-- [ ] Xschem schematics
+- [ ] Offset calibration and a reference buffer
 
 ## License
 

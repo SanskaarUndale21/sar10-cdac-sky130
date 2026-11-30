@@ -1,0 +1,21 @@
+[strongarm comparator, corner tt] measuring top-plate offset ...
+Top-plate switch charge-injection offset: -0.102 mV = -0.06 LSB
+Running 16 conversions ...
+   Vin [V] expected  spice  err
+   1.20136      683    682   -1
+   0.00078        0      0    0
+   0.00253        1      0   -1
+   0.44902      255    254   -1
+   0.89902      511    510   -1
+   0.90078      512    511   -1
+   0.90253      513    512   -1
+   1.34902      767    766   -1
+   1.79726     1022   1021   -1
+   1.79902     1023   1022   -1
+   1.45976      830    829   -1
+   0.15371       87     86   -1
+   0.32246      183    182   -1
+   0.42617      242    241   -1
+   0.32597      185    184   -1
+   1.44218      820    819   -1
+Constant code shift (comparator offset) = -1 LSB; residual code error after removing it: max |err| = 0 LSB -> PASS

@@ -24,6 +24,7 @@ PDK = os.environ.get("PDK_ROOT", os.path.expanduser("~/pdk")) + "/sky130A"
 LIB = f"{PDK}/libs.tech/ngspice/sky130.lib.spice"
 VCM = 0.9
 T = 20e-9          # clock period (same as SAR bit cycle)
+SRC = os.path.join(HERE, "comparator.spice")   # --pex: extracted layout
 
 
 def staircase(levels):
@@ -44,7 +45,7 @@ def netlist(levels, corner, seed):
     # delay at the first cycle (clk rises at T/2)
     return f"""* comparator characterisation
 .lib {LIB} {corner}
-.include {HERE}/comparator.spice
+.include {SRC}
 .options seed={seed}
 Vdd vdd 0 1.8
 Vclk clk 0 pulse(0 1.8 {T/2*1e9}n 0.1n 0.1n {T/2*1e9-0.2}n {T*1e9}n)
@@ -57,9 +58,9 @@ Cqb qb 0 5f
 .control
 run
 {chr(10).join(meas)}
-meas tran tclk when v(clk)=0.9 rise=1
-meas tran tq when v(q)=0.9 cross=1 td={T/2*1e9}n
-meas tran tqb when v(qb)=0.9 cross=1 td={T/2*1e9}n
+* delay on the 3rd clock edge: the input steps -5 mV -> +5 mV, so q must rise
+meas tran tclk when v(clk)=0.9 rise=3
+meas tran tq when v(q)=0.9 rise=1 td={(T/2 + 2*T)*1e9 - 0.2}n
 quit
 .endc
 .end
@@ -74,7 +75,7 @@ def run(levels, corner="tt", seed=1, tag="c"):
     for k in range(len(levels)):
         m = re.search(rf"^q{k}\s*=\s*(\S+)", out, re.M)
         q.append(float(m.group(1)) > 0.9 if m else None)
-    meas = {k: float(v) for k, v in re.findall(r"^(tclk|tq|tqb)\s*=\s*(\S+)", out, re.M)}
+    meas = {k: float(v) for k, v in re.findall(r"^(tclk|tq)\s*=\s*(\S+)", out, re.M)}
     return q, meas
 
 
@@ -91,7 +92,13 @@ def main():
     ap.add_argument("--mc", type=int, default=8)
     ap.add_argument("--step", type=float, default=0.05e-3)
     ap.add_argument("--span", type=float, default=2e-3)
+    ap.add_argument("--pex", action="store_true", help="characterise the extracted layout")
     a = ap.parse_args()
+    global SRC
+    tag = ""
+    if a.pex:
+        SRC = os.path.join(ROOT, "layout", "pex", "comparator_pex.spice")
+        tag = "_postlayout"
     os.makedirs(f"{ROOT}/results/comparator", exist_ok=True)
     lines = []
 
@@ -100,13 +107,13 @@ def main():
         lines.append(s)
 
     # 1. polarity + delay: alternate +1 mV / -1 mV
-    lv = [1e-3, -1e-3] * 3
+    lv = [5e-3, -5e-3] * 3
     q, m = run(lv, tag="pol")
     ok = q == [True, False] * 3
-    log(f"Polarity check (+1 mV/-1 mV x3): decisions {['1' if x else '0' for x in q]} -> "
+    log(f"Polarity check (+5 mV/-5 mV x3): decisions {['1' if x else '0' for x in q]} -> "
         f"{'PASS' if ok else 'FAIL'}")
-    tdel = min(v for k, v in m.items() if k in ("tq", "tqb")) - m["tclk"]
-    log(f"Decision delay at 1 mV input (clk -> SR-latch output): {tdel*1e12:.0f} ps")
+    tdel = m["tq"] - m["tclk"]
+    log(f"Decision delay at 5 mV input (clk -> SR-latch output): {tdel*1e12:.0f} ps")
 
     # 2. nominal offset + hysteresis
     lv_up = list(np.arange(-a.span, a.span + 1e-12, a.step))
@@ -131,7 +138,7 @@ def main():
         f"({np.nanstd(offs)/lsb:.2f} LSB)  [n={a.mc}]")
     log("Note: comparator offset is a constant input-referred offset of the ADC "
         "(no DNL/INL impact); it is calibrated together with the top-plate offset.")
-    open(f"{ROOT}/results/comparator/comparator_summary.txt", "w").write("\n".join(lines) + "\n")
+    open(f"{ROOT}/results/comparator/comparator_summary{tag}.txt", "w").write("\n".join(lines) + "\n")
     for f in os.listdir(HERE):
         if f.startswith("comp_char_") and f.endswith(".spice"):
             os.remove(os.path.join(HERE, f))

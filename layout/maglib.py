@@ -71,13 +71,27 @@ class Device:
         return {"n": "sky130_fd_pr__nfet_01v8", "p": "sky130_fd_pr__pfet_01v8"}[self.kind]
 
 
+def mag_unit(path):
+    """Size of one .mag database unit in um: 10 nm lambda, divided by the
+    'magscale a b' header if present (Magic writes 'magscale 1 2' only when
+    the cell needs the finer 5 nm grid)."""
+    for line in open(path):
+        if line.startswith("magscale"):
+            a, b = map(int, line.split()[1:3])
+            return 0.01 * a / b
+        if line.startswith("<<"):
+            break
+    return 0.01
+
+
 def _parse_mag(path):
     rects, layer = {}, None
+    u = mag_unit(path)
     for line in open(path):
         if line.startswith("<< "):
             layer = line.split()[1]
         elif line.startswith("rect ") and layer:
-            x0, y0, x1, y1 = (int(v) * UNIT for v in line.split()[1:5])
+            x0, y0, x1, y1 = (int(v) * u for v in line.split()[1:5])
             rects.setdefault(layer, []).append(Rect(x0, y0, x1, y1))
     return rects
 
@@ -235,11 +249,12 @@ class Layout:
 def read_ports(magfile):
     """{label: [(layer, Rect), ...]} from a .mag file (rlabel/flabel lines)."""
     out = {}
+    u = mag_unit(magfile)
     for line in open(magfile):
         t = line.split()
         if not t or t[0] not in ("flabel", "rlabel"):
             continue
-        x0, y0, x1, y1 = (int(v) * UNIT for v in t[2:6])
+        x0, y0, x1, y1 = (int(v) * u for v in t[2:6])
         out.setdefault(t[-1], []).append((t[1], Rect(x0, y0, x1, y1)))
     return out
 
@@ -247,11 +262,12 @@ def read_ports(magfile):
 def read_bbox(magfile):
     """Bounding box (Rect) of all paint in a .mag file (excluding checkpaint)."""
     xs, ys, layer = [], [], None
+    u = mag_unit(magfile)
     for line in open(magfile):
         if line.startswith("<< "):
             layer = line.split()[1]
         elif line.startswith("rect ") and layer not in ("checkpaint", None):
-            v = [int(q) * UNIT for q in line.split()[1:5]]
+            v = [int(q) * u for q in line.split()[1:5]]
             xs += [v[0], v[2]]
             ys += [v[1], v[3]]
     return Rect(min(xs), min(ys), max(xs), max(ys))

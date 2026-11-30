@@ -11,8 +11,10 @@
 *
 * Ports: inp inn clk q qb vdd vss
 .subckt comparator inp inn clk q qb vdd vss
-* tail: deliberately weak (W/L = 2/0.3) -> dp/dn integrate the input difference
-XM0  tail clk vss vss  sky130_fd_pr__nfet_01v8 w=2 l=0.3 m=1
+* tail: deliberately weak (W/L = 2/0.3, built as two mirrored 2/0.6 halves
+* in parallel for a symmetric layout) -> dp/dn integrate the input difference
+XM0a tail clk vss vss  sky130_fd_pr__nfet_01v8 w=2 l=0.6 m=1
+XM0b tail clk vss vss  sky130_fd_pr__nfet_01v8 w=2 l=0.6 m=1
 * input pair (wide + longer channel for lower offset)
 XM1  dp inp tail vss   sky130_fd_pr__nfet_01v8 w=4 l=0.3 m=2
 XM2  dn inn tail vss   sky130_fd_pr__nfet_01v8 w=4 l=0.3 m=2

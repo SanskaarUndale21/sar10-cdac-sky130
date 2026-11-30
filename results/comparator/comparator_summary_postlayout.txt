@@ -1,0 +1,5 @@
+Polarity check (+5 mV/-5 mV x3): decisions ['1', '0', '1', '0', '1', '0'] -> PASS
+Decision delay at 5 mV input (clk -> SR-latch output): 1174 ps
+Nominal (tt) threshold: rising +1.325 mV, falling +1.325 mV -> hysteresis 0.000 mV (resolution 0.05 mV)
+MC offset: mean +nan mV, sigma nan mV (nan LSB)  [n=0]
+Note: comparator offset is a constant input-referred offset of the ADC (no DNL/INL impact); it is calibrated together with the top-plate offset.

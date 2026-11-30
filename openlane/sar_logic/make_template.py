@@ -19,7 +19,10 @@ W, H = 130.0, 70.0            # die size
 OX, OY = -10.0, -82.0         # die origin in the top-level
 TRACK0, TRACKP = 0.23, 0.46   # met2 vertical track grid
 # top-level risers along the left side of the CDAC (global x)
-RISERS = {"sn": -4.0, "sp": -5.0, "tn": -6.0, "tp": -7.0, "comp_clk": -8.0, "cmp_keep": -9.0}
+# comparator signals take the risers nearest the CDAC; the one landing on the
+# lower comparator lane (cmp_keep -> q) is the innermost, so neither horizontal
+# hop to the comparator crosses another met3 riser
+RISERS = {"cmp_keep": -4.0, "comp_clk": -5.0, "sn": -6.0, "sp": -7.0, "tn": -8.0, "tp": -9.0}
 
 
 def snap_track(xl):

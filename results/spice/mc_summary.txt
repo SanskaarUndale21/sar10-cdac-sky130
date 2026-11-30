@@ -1,5 +1,3 @@
-run 0 seed 1: gain(w_all) = 0.9916  MSB =  511.932 LSB  max|DNL| = 0.203  max|INL| = 0.270
-run 1 seed 2: gain(w_all) = 0.9916  MSB =  512.025 LSB  max|DNL| = 0.344  max|INL| = 0.250
-run 2 seed 3: gain(w_all) = 0.9916  MSB =  512.077 LSB  max|DNL| = 0.203  max|INL| = 0.172
-
-[exited with code 0]
+run 0 seed 1: gain(w_all) = 0.9993  MSB =  512.025 LSB  max|DNL| = 0.203  max|INL| = 0.247
+run 1 seed 2: gain(w_all) = 0.9993  MSB =  512.126 LSB  max|DNL| = 0.312  max|INL| = 0.312
+run 2 seed 3: gain(w_all) = 0.9993  MSB =  512.184 LSB  max|DNL| = 0.359  max|INL| = 0.241

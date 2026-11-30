@@ -86,14 +86,17 @@ width with the cap size keeps one time constant for every bit:
 
 | Switch | Device | Size per branch of n units |
 |---|---|---|
-| Vin (transmission gate) | nfet_01v8 + pfet_01v8 | m = max(1, n/2) × (1/0.15 µm N, 2/0.15 µm P) |
-| VREF | pfet_01v8 | m = max(1, n/2) × 2/0.15 µm |
-| GND | nfet_01v8 | m = max(1, n/2) × 1/0.15 µm |
-| Top plate → VCM | TG | N 40 × 5/0.15 µm, P 80 × 5/0.15 µm |
+| Vin (transmission gate) | nfet_01v8 + pfet_01v8 | nf = max(1, n/32) fingers × (2/0.15 µm N, 4/0.15 µm P) |
+| VREF | pfet_01v8 | nf × 4/0.15 µm |
+| GND | nfet_01v8 | nf × 2/0.15 µm |
+| Top plate → VCM | TG | N 8 × 2/0.15 µm, P 8 × 4/0.15 µm |
 
-The resulting branch τ is ≈ 0.1 ns. A 20 ns bit cycle (17 ns before the decision)
-is more than ln(2¹¹) ≈ 7.6 τ, so every bit settles well below ½ LSB. Since VREF = VDD,
-the VREF/GND pair is simply an inverter with split gates, which gives
+The total width is units/16 µm (N), so the MSB switch is 32 µm. The worst branch
+τ is < 1 ns, and a bit cycle leaves 8 ns before the comparator fires, so every bit
+settles far below ½ LSB. (The first version used units/2 µm: 8× oversized, with
+256-finger devices that a layout could not hold.)
+Because the top-plate switch is small, its charge-injection offset is only −0.1 mV.
+Since VREF = VDD, the VREF/GND pair is an inverter with split gates, which gives
 break-before-make control.
 
 ## 4. Timing
@@ -103,15 +106,56 @@ break-before-make control.
 | φs (bottom) and φs,e (top) high | 0 – 40 ns (φs,e falls at 39 ns) |
 | `conv` rises | 40.5 ns |
 | Trial pulse for bit *b* (cycle k = 9 − b) | 40.5 + 20k − 0.3 ns … +20 ns − 0.6 ns |
-| Comparator decision for bit *b* | 3 ns before the end of its cycle |
+| Comparator evaluates (StrongARM clock high) | 8 ns … 19.5 ns into each cycle |
+| Decision latched by the SAR flip-flop | 3 ns before the end of its cycle |
 | Conversion done | 240.5 ns |
+
+(These are the transistor-level testbench timings. The RTL uses the same
+order with 10 ns clock phases: DAC settles while `clk` is high, the comparator
+evaluates while `clk` is low, and the decision is taken at the next rising edge.)
 
 These offsets of a few hundred ps are **required, not cosmetic**: they ensure
 that (a) `gnd_en` never glitches when conversion starts, (b) a rejected bit
 leaves VREF before the next trial bit rises, and (c) the latched decision is
 stable before the trial pulse ends.
 
-## 5. SAR controller
+## 5. Comparator
+
+![comparator layout](images/layout/comparator.png)
+
+`spice/comparator.spice` is a StrongARM latch followed by two inverters and a
+NOR SR latch:
+
+| Device | Size (W/L µm) | Role |
+|---|---|---|
+| M0a, M0b | 2/0.6 each, in parallel (= 2/0.3) | tail. Deliberately weak, so the input pair *integrates* the input difference instead of collapsing in 150 ps |
+| M1, M2 | 2 × 4/0.3 | input pair: `inp` = VCM, `inn` = x |
+| M3/M4, M5/M6 | 2/0.15 | cross-coupled NMOS / PMOS latch |
+| M7–M10 | 2/0.15 | reset of dp, dn, outp_l, outn_l |
+| IS, IR | inverters | isolate the latch core from the SR latch |
+| NOR SR latch | 2/0.15 N, 4/0.15 P | holds the decision through the reset phase |
+
+* **Timing:** the comparator is clocked by `comp_clk = conv & ~clk`. The DAC settles
+  while `clk` is high, the comparator evaluates while `clk` is low, and the SR
+  latch output `q` (= keep bit) is sampled at the next rising edge.
+* **Why the buffers:** a NAND SR latch hung directly on the core loads the two
+  outputs with gate capacitance that depends on the *previous* decision. That
+  gives a history-dependent offset, found in simulation as wrong decisions at
+  ±1 mV. With identical inverter loads both sides always see the same capacitance.
+* **Results:**
+
+| | Schematic | Post-layout |
+|---|---|---|
+| Systematic offset | ≈ 0 (±0.025 mV) | +1.3 mV |
+| Hysteresis / memory | < 0.05 mV | < 0.05 mV |
+| Decision delay (clk → q, 5 mV input) | – | 1.17 ns |
+| Random offset (8-run MC, `tt_mm`) | σ ≈ 7 mV | – |
+
+Every offset is a constant input-referred ADC offset: it shifts all codes
+equally and has no effect on DNL/INL. It is removed by the usual offset
+calibration. A larger input pair would reduce the random part (σ ∝ 1/√(WL)).
+
+## 6. SAR controller
 
 `rtl/sar_logic.v` is a 4-state FSM (IDLE → SAMPLE → CONV × N → DONE) with a
 one-hot `ring` register pointing at the bit under test:
@@ -121,7 +165,18 @@ code <= (cmp_keep ? code : (code & ~ring)) | (ring >> 1);   // resolve + next tr
 ring <= ring >> 1;
 ```
 
-`ref_en = conv ? code : 0` and `gnd_en = conv ? ~code : 0`. The MSB trial is
-loaded into `code` during SAMPLE, so `code` is already stable when `conv` rises.
-This is the RTL form of the glitch fix described in verification.md.
-Synthesis with sky130_fd_sc_hd gives 111 cells / 1466 µm².
+The analog interface is driven directly by the controller:
+
+| Output | Meaning |
+|---|---|
+| `sn` / `sp` | Vin transmission gate (complementary) |
+| `tn` / `tp` | top-plate transmission gate. It falls on the clock *negedge* of the last sample cycle, half a cycle before the bottom plates are released (bottom-plate sampling) |
+| `rp_n[i]` = `~(conv & code[i])` | VREF pmos gate, active low |
+| `gn[i]` = `conv & ~code[i]` | GND nmos gate |
+| `gn_dum` | dummy unit cap to GND during conversion |
+| `comp_clk` = `conv & ~clk` | comparator evaluate phase |
+
+The MSB trial is loaded into `code` during SAMPLE, so `code` is already stable
+when `conv` rises. This is the RTL form of the glitch fix described in
+verification.md. Hardened with OpenLane at 50 MHz, the controller has
+185 cells, setup slack +3.58 ns and hold slack +0.14 ns.

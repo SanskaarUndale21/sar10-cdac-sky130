@@ -118,7 +118,9 @@ def load_wave():
     return np.genfromtxt(os.path.join(ROOT, "results/spice/sar_wave.txt"), names=True)
 
 
-def binary_search(d, vin=1.201465, ts=40e-9, t0=40.5e-9, tb=20e-9, nb=10):
+def binary_search(d, vin=None, ts=40e-9, t0=40.5e-9, tb=20e-9, nb=10):
+    if vin is None:   # first input of the closed-loop run (the plotted waveform)
+        vin = float(open(os.path.join(ROOT, "results/spice/sar_codes.txt")).readlines()[1].split()[0])
     t, vx = d["time"], d["vx"]
     vos = np.interp(ts - 0.2e-9, t, vx) - 0.9
     fig, ax = plt.subplots(figsize=(10, 4.6))
@@ -166,7 +168,7 @@ def timing(d):
         x0 = 40.5 + k * 20
         ax[0].axvline(x0, color="#cccccc", lw=.6)
         ax[0].text(x0 + 10, 0.27, f"b{9-k}", ha="center", fontsize=8, color=GREY)
-    ax[0].set_title("Transistor-level SAR conversion (sky130, tt, 27 °C) — Vin = 1.2015 V", fontsize=11)
+    ax[0].set_title("Transistor-level SAR conversion with the StrongARM comparator (sky130, tt) — code 683", fontsize=11)
     ax[1].plot(t, d["vsn"], color=GREEN, label="φs  (bottom-plate Vin switches)")
     ax[1].plot(t, d["vtn"] + 0.05, color=ORANGE, ls="--", label="φs,e (top-plate switch, opens 1 ns earlier)")
     ax[1].legend(loc="upper right", fontsize=8)
@@ -197,13 +199,6 @@ def copy_results():
         shutil.copy(os.path.join(ROOT, src), os.path.join(IMG, dst))
 
 
-if __name__ == "__main__":
-    architecture()
-    d = load_wave()
-    binary_search(d)
-    timing(d)
-    copy_results()
-    print("figures written to", IMG)
 
 
 # --------------------------------------------------------------------------
@@ -241,3 +236,47 @@ def annotated_chip(raw=None):
     fig.tight_layout()
     fig.savefig(os.path.join(IMG, "layout", "sar_adc_annotated.png"), dpi=130)
     plt.close(fig)
+
+
+# --------------------------------------------------------------------------
+def postlayout_summary():
+    """Post-layout results: CDAC bit-weight errors and the comparator
+    matched-node imbalance before / after the symmetric re-layout."""
+    w = np.loadtxt(os.path.join(ROOT, "results/postlayout/bit_weights.txt"), ndmin=2)[-1] * 1024
+    err = w - 2.0 ** np.arange(10)
+    fig, ax = plt.subplots(1, 2, figsize=(12, 4.3))
+    ax[0].bar([f"b{b}" for b in range(10)], err, color=[NAVY] * 9 + [ORANGE])
+    ax[0].axhline(0, color="k", lw=0.8)
+    ax[0].set_ylabel("bit-weight error [LSB]")
+    ax[0].set_ylim(-0.5, 0.5)
+    ax[0].set_title("Extracted CDAC (layout parasitics, no mismatch)\n"
+                    "max|DNL| 0.14 LSB, max|INL| 0.09 LSB", fontsize=10)
+    ax[0].grid(axis="y", alpha=.3)
+    pairs = ["dp / dn", "outp_l / outn_l", "s / r", "q / qb"]
+    before = [1.80, 1.55, 0.72, 4.84]     # |dC| fF, first (asymmetric) layout
+    after = [0.32, 0.27, 0.51, 0.46]      # mirror-symmetric layout
+    x = np.arange(len(pairs))
+    ax[1].bar(x - 0.2, before, 0.4, color=RED, label="first layout (offset ~14 mV, +8 LSB)")
+    ax[1].bar(x + 0.2, after, 0.4, color=GREEN, label="mirror-symmetric layout (offset 1.3 mV)")
+    ax[1].set_xticks(x)
+    ax[1].set_xticklabels(pairs)
+    ax[1].set_ylabel("|C(a) - C(b)| extracted [fF]")
+    ax[1].set_title("Comparator matched-node parasitic imbalance", fontsize=10)
+    ax[1].legend(fontsize=8.5)
+    ax[1].grid(axis="y", alpha=.3)
+    fig.tight_layout()
+    fig.savefig(os.path.join(IMG, "postlayout_summary.png"), dpi=150)
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    architecture()
+    d = load_wave()
+    binary_search(d)
+    timing(d)
+    copy_results()
+    annotated_chip()
+    postlayout_summary()
+    shutil.copy(os.path.join(ROOT, "results/postlayout/spice_dnl_inl.png"),
+                os.path.join(IMG, "postlayout_dnl_inl.png"))
+    print("figures written to", IMG)

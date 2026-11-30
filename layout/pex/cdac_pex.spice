@@ -2,8 +2,8 @@
 
 .subckt sky130_fd_pr__nfet_01v8_4HESKE a_15_n200# a_n73_n200# a_n33_n288# VSUBS
 X0 a_15_n200# a_n33_n288# a_n73_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
-C0 a_n73_n200# a_15_n200# 0.321048f
-C1 a_n73_n200# a_n33_n288# 0.031221f
+C0 a_n33_n288# a_n73_n200# 0.031221f
+C1 a_n73_n200# a_15_n200# 0.321048f
 C2 a_n33_n288# a_15_n200# 0.031221f
 C3 a_15_n200# VSUBS 0.197304f
 C4 a_n73_n200# VSUBS 0.197304f
@@ -32,83 +32,83 @@ X12 a_735_n200# a_687_222# a_639_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.62 pd=
 X13 a_n129_n200# a_n177_n288# a_n225_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
 X14 a_n417_n200# a_n465_222# a_n513_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
 X15 a_639_n200# a_591_n288# a_543_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
-C0 a_n465_222# a_n513_n200# 0.017011f
-C1 a_n753_n288# a_n705_n200# 0.017011f
-C2 a_303_222# a_495_222# 0.02473f
-C3 a_15_n288# a_n81_222# 0.013333f
-C4 a_n273_222# a_n321_n200# 0.017011f
-C5 a_n465_222# a_n273_222# 0.02473f
-C6 a_543_n200# a_447_n200# 0.296004f
-C7 a_n225_n200# a_n273_222# 0.017011f
-C8 a_n797_n200# a_n705_n200# 0.296004f
-C9 a_n273_222# a_n81_222# 0.02473f
-C10 a_n513_n200# a_n561_n288# 0.017011f
-C11 a_n177_n288# a_n225_n200# 0.017011f
-C12 a_n417_n200# a_n321_n200# 0.296004f
-C13 a_n177_n288# a_n81_222# 0.013333f
-C14 a_n417_n200# a_n465_222# 0.017011f
-C15 a_111_222# a_207_n288# 0.013333f
-C16 a_n33_n200# a_63_n200# 0.296004f
-C17 a_n609_n200# a_n561_n288# 0.017011f
-C18 a_303_222# a_351_n200# 0.017011f
-C19 a_399_n288# a_495_222# 0.013333f
-C20 a_687_222# a_495_222# 0.02473f
-C21 a_543_n200# a_639_n200# 0.296004f
-C22 a_n465_222# a_n657_222# 0.02473f
-C23 a_735_n200# a_687_222# 0.017011f
-C24 a_111_222# a_63_n200# 0.017011f
-C25 a_591_n288# a_495_222# 0.013333f
-C26 a_255_n200# a_207_n288# 0.017011f
-C27 a_15_n288# a_n33_n200# 0.017011f
-C28 a_447_n200# a_495_222# 0.017011f
-C29 a_n657_222# a_n561_n288# 0.013333f
-C30 a_n225_n200# a_n321_n200# 0.296004f
-C31 a_351_n200# a_399_n288# 0.017011f
-C32 a_15_n288# a_111_222# 0.013333f
-C33 a_n657_222# a_n753_n288# 0.013333f
-C34 a_n465_222# a_n561_n288# 0.013333f
-C35 a_447_n200# a_351_n200# 0.296004f
-C36 a_15_n288# a_207_n288# 0.02473f
-C37 a_n177_n288# a_n129_n200# 0.017011f
-C38 a_543_n200# a_495_222# 0.017011f
-C39 a_303_222# a_399_n288# 0.013333f
-C40 a_735_n200# a_639_n200# 0.296004f
-C41 a_n369_n288# a_n273_222# 0.013333f
-C42 a_15_n288# a_63_n200# 0.017011f
-C43 a_n561_n288# a_n753_n288# 0.02473f
-C44 a_111_222# a_159_n200# 0.017011f
-C45 a_n369_n288# a_n177_n288# 0.02473f
-C46 a_n609_n200# a_n705_n200# 0.296004f
-C47 a_n33_n200# a_n81_222# 0.017011f
-C48 a_n369_n288# a_n417_n200# 0.017011f
-C49 a_n797_n200# a_n753_n288# 0.017011f
-C50 a_255_n200# a_351_n200# 0.296004f
-C51 a_159_n200# a_207_n288# 0.017011f
-C52 a_303_222# a_111_222# 0.02473f
-C53 a_111_222# a_n81_222# 0.02473f
-C54 a_591_n288# a_399_n288# 0.02473f
-C55 a_n129_n200# a_n225_n200# 0.296004f
-C56 a_255_n200# a_159_n200# 0.296004f
-C57 a_n129_n200# a_n81_222# 0.017011f
-C58 a_591_n288# a_687_222# 0.013333f
-C59 a_n513_n200# a_n609_n200# 0.296004f
-C60 a_447_n200# a_399_n288# 0.017011f
-C61 a_303_222# a_207_n288# 0.013333f
-C62 a_n657_222# a_n705_n200# 0.017011f
-C63 a_n177_n288# a_15_n288# 0.02473f
-C64 a_63_n200# a_159_n200# 0.296004f
-C65 a_255_n200# a_303_222# 0.017011f
-C66 a_n369_n288# a_n321_n200# 0.017011f
-C67 a_n369_n288# a_n465_222# 0.013333f
-C68 a_n177_n288# a_n273_222# 0.013333f
-C69 a_n417_n200# a_n513_n200# 0.296004f
-C70 a_n369_n288# a_n561_n288# 0.02473f
-C71 a_399_n288# a_207_n288# 0.02473f
-C72 a_639_n200# a_687_222# 0.017011f
-C73 a_n129_n200# a_n33_n200# 0.296004f
-C74 a_n657_222# a_n609_n200# 0.017011f
-C75 a_639_n200# a_591_n288# 0.017011f
-C76 a_543_n200# a_591_n288# 0.017011f
+C0 a_591_n288# a_639_n200# 0.017011f
+C1 a_n369_n288# a_n273_222# 0.013333f
+C2 a_n513_n200# a_n609_n200# 0.296004f
+C3 a_15_n288# a_63_n200# 0.017011f
+C4 a_159_n200# a_111_222# 0.017011f
+C5 a_303_222# a_111_222# 0.02473f
+C6 a_n465_222# a_n561_n288# 0.013333f
+C7 a_399_n288# a_495_222# 0.013333f
+C8 a_n321_n200# a_n273_222# 0.017011f
+C9 a_495_222# a_687_222# 0.02473f
+C10 a_n753_n288# a_n561_n288# 0.02473f
+C11 a_n81_222# a_111_222# 0.02473f
+C12 a_543_n200# a_639_n200# 0.296004f
+C13 a_n657_222# a_n609_n200# 0.017011f
+C14 a_447_n200# a_543_n200# 0.296004f
+C15 a_207_n288# a_159_n200# 0.017011f
+C16 a_351_n200# a_399_n288# 0.017011f
+C17 a_303_222# a_207_n288# 0.013333f
+C18 a_n177_n288# a_n273_222# 0.013333f
+C19 a_n81_222# a_n273_222# 0.02473f
+C20 a_n321_n200# a_n225_n200# 0.296004f
+C21 a_n657_222# a_n705_n200# 0.017011f
+C22 a_n321_n200# a_n369_n288# 0.017011f
+C23 a_n33_n200# a_n81_222# 0.017011f
+C24 a_n129_n200# a_n33_n200# 0.296004f
+C25 a_15_n288# a_111_222# 0.013333f
+C26 a_63_n200# a_111_222# 0.017011f
+C27 a_n417_n200# a_n465_222# 0.017011f
+C28 a_399_n288# a_591_n288# 0.02473f
+C29 a_591_n288# a_687_222# 0.013333f
+C30 a_n177_n288# a_n225_n200# 0.017011f
+C31 a_n609_n200# a_n561_n288# 0.017011f
+C32 a_n129_n200# a_n225_n200# 0.296004f
+C33 a_351_n200# a_255_n200# 0.296004f
+C34 a_399_n288# a_207_n288# 0.02473f
+C35 a_n797_n200# a_n753_n288# 0.017011f
+C36 a_n177_n288# a_n369_n288# 0.02473f
+C37 a_15_n288# a_207_n288# 0.02473f
+C38 a_495_222# a_591_n288# 0.013333f
+C39 a_n705_n200# a_n753_n288# 0.017011f
+C40 a_n273_222# a_n465_222# 0.02473f
+C41 a_15_n288# a_n33_n200# 0.017011f
+C42 a_n33_n200# a_63_n200# 0.296004f
+C43 a_495_222# a_543_n200# 0.017011f
+C44 a_639_n200# a_735_n200# 0.296004f
+C45 a_255_n200# a_207_n288# 0.017011f
+C46 a_n177_n288# a_n81_222# 0.013333f
+C47 a_n129_n200# a_n177_n288# 0.017011f
+C48 a_n129_n200# a_n81_222# 0.017011f
+C49 a_n369_n288# a_n561_n288# 0.02473f
+C50 a_n369_n288# a_n465_222# 0.013333f
+C51 a_687_222# a_639_n200# 0.017011f
+C52 a_n705_n200# a_n609_n200# 0.296004f
+C53 a_207_n288# a_111_222# 0.013333f
+C54 a_447_n200# a_399_n288# 0.017011f
+C55 a_n797_n200# a_n705_n200# 0.296004f
+C56 a_n513_n200# a_n561_n288# 0.017011f
+C57 a_n513_n200# a_n465_222# 0.017011f
+C58 a_399_n288# a_303_222# 0.013333f
+C59 a_63_n200# a_159_n200# 0.296004f
+C60 a_591_n288# a_543_n200# 0.017011f
+C61 a_n177_n288# a_15_n288# 0.02473f
+C62 a_15_n288# a_n81_222# 0.013333f
+C63 a_447_n200# a_495_222# 0.017011f
+C64 a_n417_n200# a_n369_n288# 0.017011f
+C65 a_495_222# a_303_222# 0.02473f
+C66 a_n657_222# a_n561_n288# 0.013333f
+C67 a_n657_222# a_n465_222# 0.02473f
+C68 a_687_222# a_735_n200# 0.017011f
+C69 a_n657_222# a_n753_n288# 0.013333f
+C70 a_447_n200# a_351_n200# 0.296004f
+C71 a_n321_n200# a_n417_n200# 0.296004f
+C72 a_255_n200# a_159_n200# 0.296004f
+C73 a_n225_n200# a_n273_222# 0.017011f
+C74 a_303_222# a_255_n200# 0.017011f
+C75 a_351_n200# a_303_222# 0.017011f
+C76 a_n513_n200# a_n417_n200# 0.296004f
 C77 a_735_n200# VSUBS 0.202695f
 C78 a_639_n200# VSUBS 0.046266f
 C79 a_543_n200# VSUBS 0.046266f
@@ -148,13 +148,13 @@ C109 a_n657_222# VSUBS 0.165192f
 + a_n125_n200# VSUBS
 X0 a_n33_n200# a_n81_n288# a_n125_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.62 ps=4.62 w=2 l=0.15
 X1 a_63_n200# a_15_222# a_n33_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.62 pd=4.62 as=0.33 ps=2.33 w=2 l=0.15
-C0 a_n81_n288# a_n33_n200# 0.017011f
-C1 a_n125_n200# a_n81_n288# 0.017011f
-C2 a_n125_n200# a_n33_n200# 0.296004f
-C3 a_n81_n288# a_15_222# 0.013333f
-C4 a_63_n200# a_n33_n200# 0.296004f
-C5 a_n33_n200# a_15_222# 0.017011f
-C6 a_63_n200# a_15_222# 0.017011f
+C0 a_15_222# a_63_n200# 0.017011f
+C1 a_n125_n200# a_n33_n200# 0.296004f
+C2 a_n81_n288# a_n125_n200# 0.017011f
+C3 a_n81_n288# a_n33_n200# 0.017011f
+C4 a_n33_n200# a_63_n200# 0.296004f
+C5 a_15_222# a_n33_n200# 0.017011f
+C6 a_n81_n288# a_15_222# 0.013333f
 C7 a_63_n200# VSUBS 0.202695f
 C8 a_n33_n200# VSUBS 0.046266f
 C9 a_n125_n200# VSUBS 0.202695f
@@ -168,23 +168,23 @@ X0 a_n33_n200# a_n81_222# a_n129_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=
 X1 a_159_n200# a_111_222# a_63_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.62 pd=4.62 as=0.33 ps=2.33 w=2 l=0.15
 X2 a_63_n200# a_15_n288# a_n33_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
 X3 a_n129_n200# a_n177_n288# a_n221_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.62 ps=4.62 w=2 l=0.15
-C0 a_n177_n288# a_15_n288# 0.02473f
-C1 a_n81_222# a_n129_n200# 0.017011f
-C2 a_n81_222# a_n33_n200# 0.017011f
-C3 a_n129_n200# a_n33_n200# 0.296004f
-C4 a_111_222# a_15_n288# 0.013333f
-C5 a_n177_n288# a_n221_n200# 0.017011f
-C6 a_n177_n288# a_n81_222# 0.013333f
-C7 a_15_n288# a_63_n200# 0.017011f
-C8 a_111_222# a_63_n200# 0.017011f
-C9 a_n177_n288# a_n129_n200# 0.017011f
-C10 a_111_222# a_159_n200# 0.017011f
-C11 a_15_n288# a_n81_222# 0.013333f
-C12 a_111_222# a_n81_222# 0.02473f
-C13 a_15_n288# a_n33_n200# 0.017011f
-C14 a_159_n200# a_63_n200# 0.296004f
-C15 a_63_n200# a_n33_n200# 0.296004f
-C16 a_n221_n200# a_n129_n200# 0.296004f
+C0 a_111_222# a_15_n288# 0.013333f
+C1 a_111_222# a_63_n200# 0.017011f
+C2 a_15_n288# a_63_n200# 0.017011f
+C3 a_n177_n288# a_15_n288# 0.02473f
+C4 a_15_n288# a_n33_n200# 0.017011f
+C5 a_63_n200# a_n33_n200# 0.296004f
+C6 a_n177_n288# a_n129_n200# 0.017011f
+C7 a_n129_n200# a_n33_n200# 0.296004f
+C8 a_n81_222# a_111_222# 0.02473f
+C9 a_n177_n288# a_n221_n200# 0.017011f
+C10 a_n129_n200# a_n221_n200# 0.296004f
+C11 a_111_222# a_159_n200# 0.017011f
+C12 a_n81_222# a_15_n288# 0.013333f
+C13 a_n177_n288# a_n81_222# 0.013333f
+C14 a_n81_222# a_n129_n200# 0.017011f
+C15 a_n81_222# a_n33_n200# 0.017011f
+C16 a_63_n200# a_159_n200# 0.296004f
 C17 a_159_n200# VSUBS 0.202695f
 C18 a_63_n200# VSUBS 0.046266f
 C19 a_n33_n200# VSUBS 0.046266f
@@ -207,43 +207,43 @@ X4 a_159_n200# a_111_222# a_63_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.
 X5 a_n225_n200# a_n273_222# a_n321_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
 X6 a_63_n200# a_15_n288# a_n33_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
 X7 a_n129_n200# a_n177_n288# a_n225_n200# VSUBS sky130_fd_pr__nfet_01v8 ad=0.33 pd=2.33 as=0.33 ps=2.33 w=2 l=0.15
-C0 a_n369_n288# a_n413_n200# 0.017011f
-C1 a_111_222# a_207_n288# 0.013333f
-C2 a_n33_n200# a_63_n200# 0.296004f
-C3 a_n33_n200# a_15_n288# 0.017011f
-C4 a_n273_222# a_n369_n288# 0.013333f
-C5 a_111_222# a_63_n200# 0.017011f
-C6 a_111_222# a_15_n288# 0.013333f
-C7 a_n273_222# a_n81_222# 0.02473f
-C8 a_n321_n200# a_n413_n200# 0.296004f
-C9 a_255_n200# a_351_n200# 0.296004f
-C10 a_255_n200# a_207_n288# 0.017011f
-C11 a_n177_n288# a_15_n288# 0.02473f
-C12 a_n273_222# a_n321_n200# 0.017011f
-C13 a_n273_222# a_n225_n200# 0.017011f
-C14 a_15_n288# a_207_n288# 0.02473f
-C15 a_111_222# a_303_222# 0.02473f
-C16 a_15_n288# a_63_n200# 0.017011f
-C17 a_n369_n288# a_n321_n200# 0.017011f
-C18 a_n273_222# a_n177_n288# 0.013333f
-C19 a_351_n200# a_303_222# 0.017011f
-C20 a_303_222# a_207_n288# 0.013333f
-C21 a_255_n200# a_303_222# 0.017011f
-C22 a_n33_n200# a_n81_222# 0.017011f
-C23 a_n81_222# a_n129_n200# 0.017011f
-C24 a_159_n200# a_111_222# 0.017011f
-C25 a_n81_222# a_111_222# 0.02473f
-C26 a_n225_n200# a_n321_n200# 0.296004f
-C27 a_n177_n288# a_n369_n288# 0.02473f
-C28 a_n177_n288# a_n81_222# 0.013333f
-C29 a_n129_n200# a_n225_n200# 0.296004f
-C30 a_n33_n200# a_n129_n200# 0.296004f
-C31 a_159_n200# a_207_n288# 0.017011f
-C32 a_255_n200# a_159_n200# 0.296004f
-C33 a_159_n200# a_63_n200# 0.296004f
-C34 a_n177_n288# a_n225_n200# 0.017011f
-C35 a_n81_222# a_15_n288# 0.013333f
-C36 a_n177_n288# a_n129_n200# 0.017011f
+C0 a_n81_222# a_111_222# 0.02473f
+C1 a_n177_n288# a_n273_222# 0.013333f
+C2 a_n321_n200# a_n413_n200# 0.296004f
+C3 a_255_n200# a_351_n200# 0.296004f
+C4 a_n129_n200# a_n177_n288# 0.017011f
+C5 a_63_n200# a_159_n200# 0.296004f
+C6 a_159_n200# a_207_n288# 0.017011f
+C7 a_255_n200# a_159_n200# 0.296004f
+C8 a_n321_n200# a_n273_222# 0.017011f
+C9 a_n225_n200# a_n273_222# 0.017011f
+C10 a_111_222# a_159_n200# 0.017011f
+C11 a_n129_n200# a_n225_n200# 0.296004f
+C12 a_n177_n288# a_n81_222# 0.013333f
+C13 a_n33_n200# a_15_n288# 0.017011f
+C14 a_15_n288# a_63_n200# 0.017011f
+C15 a_15_n288# a_207_n288# 0.02473f
+C16 a_n369_n288# a_n177_n288# 0.02473f
+C17 a_111_222# a_15_n288# 0.013333f
+C18 a_n81_222# a_15_n288# 0.013333f
+C19 a_n369_n288# a_n321_n200# 0.017011f
+C20 a_n33_n200# a_n129_n200# 0.296004f
+C21 a_303_222# a_207_n288# 0.013333f
+C22 a_n33_n200# a_63_n200# 0.296004f
+C23 a_255_n200# a_303_222# 0.017011f
+C24 a_n369_n288# a_n413_n200# 0.017011f
+C25 a_111_222# a_303_222# 0.02473f
+C26 a_n81_222# a_n273_222# 0.02473f
+C27 a_n177_n288# a_n225_n200# 0.017011f
+C28 a_n177_n288# a_15_n288# 0.02473f
+C29 a_255_n200# a_207_n288# 0.017011f
+C30 a_111_222# a_63_n200# 0.017011f
+C31 a_n33_n200# a_n81_222# 0.017011f
+C32 a_n129_n200# a_n81_222# 0.017011f
+C33 a_111_222# a_207_n288# 0.013333f
+C34 a_n369_n288# a_n273_222# 0.013333f
+C35 a_351_n200# a_303_222# 0.017011f
+C36 a_n321_n200# a_n225_n200# 0.296004f
 C37 a_351_n200# VSUBS 0.202695f
 C38 a_255_n200# VSUBS 0.046266f
 C39 a_159_n200# VSUBS 0.046266f
@@ -266,12 +266,12 @@ C53 a_n273_222# VSUBS 0.165192f
 .subckt sky130_fd_pr__pfet_01v8_XQP9AL a_n73_n400# a_15_n400# w_n109_n500# a_n33_n497#
 + VSUBS
 X0 a_15_n400# a_n33_n497# a_n73_n400# w_n109_n500# sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.15
-C0 a_n33_n497# a_15_n400# 0.038532f
-C1 a_n73_n400# a_15_n400# 0.638918f
-C2 a_n33_n497# w_n109_n500# 0.107113f
-C3 w_n109_n500# a_n73_n400# 0.015487f
-C4 w_n109_n500# a_15_n400# 0.015487f
-C5 a_n33_n497# a_n73_n400# 0.038532f
+C0 w_n109_n500# a_n73_n400# 0.015487f
+C1 w_n109_n500# a_15_n400# 0.015487f
+C2 w_n109_n500# a_n33_n497# 0.107113f
+C3 a_15_n400# a_n73_n400# 0.638918f
+C4 a_n33_n497# a_n73_n400# 0.038532f
+C5 a_15_n400# a_n33_n497# 0.038532f
 C6 a_15_n400# VSUBS 0.351064f
 C7 a_n73_n400# VSUBS 0.351064f
 C8 a_n33_n497# VSUBS 0.225623f
@@ -290,53 +290,53 @@ X4 a_n321_n400# a_n369_n497# a_n413_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 a
 X5 a_159_n400# a_111_431# a_63_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
 X6 a_n225_n400# a_n273_431# a_n321_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
 X7 a_63_n400# a_15_n497# a_n33_n400# w_n449_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
-C0 a_n177_n497# w_n449_n500# 0.072617f
-C1 w_n449_n500# a_351_n400# 0.015053f
-C2 a_n225_n400# a_n273_431# 0.025214f
-C3 a_255_n400# a_303_431# 0.025214f
-C4 a_n413_n400# a_n321_n400# 0.588942f
-C5 a_n129_n400# a_n177_n497# 0.025214f
-C6 a_n33_n400# a_n81_431# 0.025214f
-C7 w_n449_n500# a_303_431# 0.070217f
-C8 a_n413_n400# a_n369_n497# 0.025214f
-C9 a_n81_431# a_111_431# 0.025732f
-C10 a_n177_n497# a_n369_n497# 0.025732f
-C11 a_n177_n497# a_n273_431# 0.012606f
-C12 a_n33_n400# a_63_n400# 0.588942f
-C13 a_n33_n400# a_15_n497# 0.025214f
-C14 a_159_n400# a_111_431# 0.025214f
-C15 a_15_n497# a_n81_431# 0.012606f
-C16 w_n449_n500# a_n369_n497# 0.070217f
-C17 a_n273_431# w_n449_n500# 0.071974f
-C18 a_n177_n497# a_n81_431# 0.012606f
-C19 a_159_n400# a_63_n400# 0.588942f
-C20 a_63_n400# a_111_431# 0.025214f
-C21 a_15_n497# a_111_431# 0.012606f
-C22 a_n369_n497# a_n321_n400# 0.025214f
-C23 a_159_n400# a_207_n497# 0.025214f
-C24 a_207_n497# a_111_431# 0.012606f
-C25 a_n177_n497# a_n225_n400# 0.025214f
-C26 a_n273_431# a_n321_n400# 0.025214f
-C27 a_n129_n400# a_n33_n400# 0.588942f
-C28 w_n449_n500# a_n81_431# 0.072617f
-C29 a_15_n497# a_63_n400# 0.025214f
-C30 a_303_431# a_111_431# 0.025732f
-C31 a_255_n400# a_159_n400# 0.588942f
-C32 a_n129_n400# a_n81_431# 0.025214f
-C33 a_n273_431# a_n369_n497# 0.012606f
-C34 a_207_n497# a_15_n497# 0.025732f
-C35 a_n177_n497# a_15_n497# 0.025732f
-C36 w_n449_n500# a_111_431# 0.072617f
-C37 a_n129_n400# a_n225_n400# 0.588942f
-C38 a_n225_n400# a_n321_n400# 0.588942f
-C39 a_207_n497# a_303_431# 0.012606f
-C40 a_255_n400# a_207_n497# 0.025214f
-C41 w_n449_n500# a_15_n497# 0.072617f
-C42 a_n273_431# a_n81_431# 0.025732f
-C43 a_303_431# a_351_n400# 0.025214f
-C44 a_n413_n400# w_n449_n500# 0.015053f
-C45 a_255_n400# a_351_n400# 0.588942f
-C46 w_n449_n500# a_207_n497# 0.071974f
+C0 a_207_n497# w_n449_n500# 0.071974f
+C1 a_111_431# a_303_431# 0.025732f
+C2 a_255_n400# a_303_431# 0.025214f
+C3 w_n449_n500# a_351_n400# 0.015053f
+C4 a_207_n497# a_111_431# 0.012606f
+C5 a_207_n497# a_255_n400# 0.025214f
+C6 a_n321_n400# a_n225_n400# 0.588942f
+C7 a_n33_n400# a_63_n400# 0.588942f
+C8 a_n33_n400# a_15_n497# 0.025214f
+C9 a_n321_n400# a_n273_431# 0.025214f
+C10 a_255_n400# a_351_n400# 0.588942f
+C11 a_207_n497# a_15_n497# 0.025732f
+C12 a_159_n400# a_111_431# 0.025214f
+C13 a_255_n400# a_159_n400# 0.588942f
+C14 a_n413_n400# a_n369_n497# 0.025214f
+C15 a_n33_n400# a_n129_n400# 0.588942f
+C16 a_n177_n497# w_n449_n500# 0.072617f
+C17 a_n369_n497# a_n321_n400# 0.025214f
+C18 w_n449_n500# a_n81_431# 0.072617f
+C19 w_n449_n500# a_111_431# 0.072617f
+C20 a_n177_n497# a_n81_431# 0.012606f
+C21 a_n177_n497# a_n225_n400# 0.025214f
+C22 a_63_n400# a_159_n400# 0.588942f
+C23 w_n449_n500# a_n273_431# 0.071974f
+C24 a_111_431# a_n81_431# 0.025732f
+C25 a_n177_n497# a_n273_431# 0.012606f
+C26 a_207_n497# a_303_431# 0.012606f
+C27 a_15_n497# w_n449_n500# 0.072617f
+C28 a_n273_431# a_n81_431# 0.025732f
+C29 w_n449_n500# a_n369_n497# 0.070217f
+C30 a_n225_n400# a_n273_431# 0.025214f
+C31 a_n177_n497# a_15_n497# 0.025732f
+C32 a_n413_n400# a_n321_n400# 0.588942f
+C33 a_n177_n497# a_n369_n497# 0.025732f
+C34 a_15_n497# a_n81_431# 0.012606f
+C35 a_351_n400# a_303_431# 0.025214f
+C36 a_63_n400# a_111_431# 0.025214f
+C37 a_15_n497# a_111_431# 0.012606f
+C38 a_207_n497# a_159_n400# 0.025214f
+C39 a_n177_n497# a_n129_n400# 0.025214f
+C40 a_n369_n497# a_n273_431# 0.012606f
+C41 a_n129_n400# a_n81_431# 0.025214f
+C42 a_n33_n400# a_n81_431# 0.025214f
+C43 w_n449_n500# a_303_431# 0.070217f
+C44 a_n225_n400# a_n129_n400# 0.588942f
+C45 a_63_n400# a_15_n497# 0.025214f
+C46 a_n413_n400# w_n449_n500# 0.015053f
 C47 a_351_n400# VSUBS 0.357851f
 C48 a_255_n400# VSUBS 0.057271f
 C49 a_159_n400# VSUBS 0.057271f
@@ -361,17 +361,17 @@ C64 w_n449_n500# VSUBS 2.67211f
 + a_n33_n400# a_n81_n497# VSUBS
 X0 a_n33_n400# a_n81_n497# a_n125_n400# w_n161_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=1.24 ps=8.62 w=4 l=0.15
 X1 a_63_n400# a_15_431# a_n33_n400# w_n161_n500# sky130_fd_pr__pfet_01v8 ad=1.24 pd=8.62 as=0.66 ps=4.33 w=4 l=0.15
-C0 a_15_431# a_n33_n400# 0.025214f
-C1 a_15_431# a_n81_n497# 0.012606f
-C2 w_n161_n500# a_n81_n497# 0.069574f
-C3 a_15_431# a_63_n400# 0.025214f
-C4 a_n81_n497# a_n33_n400# 0.025214f
-C5 w_n161_n500# a_63_n400# 0.015053f
-C6 w_n161_n500# a_n125_n400# 0.015053f
-C7 a_63_n400# a_n33_n400# 0.588942f
-C8 a_n125_n400# a_n33_n400# 0.588942f
-C9 a_n125_n400# a_n81_n497# 0.025214f
-C10 w_n161_n500# a_15_431# 0.069574f
+C0 w_n161_n500# a_n125_n400# 0.015053f
+C1 w_n161_n500# a_15_431# 0.069574f
+C2 a_n81_n497# a_n125_n400# 0.025214f
+C3 a_n81_n497# a_n33_n400# 0.025214f
+C4 a_15_431# a_n81_n497# 0.012606f
+C5 a_63_n400# a_n33_n400# 0.588942f
+C6 a_63_n400# a_15_431# 0.025214f
+C7 a_n125_n400# a_n33_n400# 0.588942f
+C8 w_n161_n500# a_n81_n497# 0.069574f
+C9 a_15_431# a_n33_n400# 0.025214f
+C10 a_63_n400# w_n161_n500# 0.015053f
 C11 a_63_n400# VSUBS 0.357851f
 C12 a_n33_n400# VSUBS 0.057271f
 C13 a_n125_n400# VSUBS 0.357851f
@@ -386,29 +386,29 @@ X0 a_n129_n400# a_n177_n497# a_n221_n400# w_n257_n500# sky130_fd_pr__pfet_01v8 a
 X1 a_n33_n400# a_n81_431# a_n129_n400# w_n257_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
 X2 a_159_n400# a_111_431# a_63_n400# w_n257_n500# sky130_fd_pr__pfet_01v8 ad=1.24 pd=8.62 as=0.66 ps=4.33 w=4 l=0.15
 X3 a_63_n400# a_15_n497# a_n33_n400# w_n257_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
-C0 a_n129_n400# a_n221_n400# 0.588942f
-C1 a_n81_431# a_15_n497# 0.012606f
-C2 a_n177_n497# a_n129_n400# 0.025214f
-C3 a_n81_431# a_n33_n400# 0.025214f
-C4 w_n257_n500# a_15_n497# 0.071974f
-C5 a_n81_431# a_111_431# 0.025732f
-C6 a_159_n400# w_n257_n500# 0.015053f
-C7 w_n257_n500# a_111_431# 0.070217f
-C8 a_n33_n400# a_15_n497# 0.025214f
+C0 a_n129_n400# a_n33_n400# 0.588942f
+C1 w_n257_n500# a_n177_n497# 0.070217f
+C2 a_n33_n400# a_63_n400# 0.588942f
+C3 a_n129_n400# a_n81_431# 0.025214f
+C4 a_63_n400# a_15_n497# 0.025214f
+C5 a_111_431# a_159_n400# 0.025214f
+C6 w_n257_n500# a_15_n497# 0.071974f
+C7 w_n257_n500# a_n81_431# 0.071974f
+C8 a_n221_n400# a_n177_n497# 0.025214f
 C9 a_111_431# a_15_n497# 0.012606f
-C10 a_n81_431# a_n177_n497# 0.012606f
-C11 a_159_n400# a_111_431# 0.025214f
-C12 w_n257_n500# a_n221_n400# 0.015053f
-C13 w_n257_n500# a_n177_n497# 0.070217f
-C14 a_n177_n497# a_15_n497# 0.025732f
-C15 a_n81_431# a_n129_n400# 0.025214f
-C16 a_n177_n497# a_n221_n400# 0.025214f
-C17 a_63_n400# a_15_n497# 0.025214f
-C18 a_159_n400# a_63_n400# 0.588942f
-C19 a_n129_n400# a_n33_n400# 0.588942f
-C20 a_63_n400# a_n33_n400# 0.588942f
-C21 a_63_n400# a_111_431# 0.025214f
-C22 w_n257_n500# a_n81_431# 0.071974f
+C10 a_n81_431# a_111_431# 0.025732f
+C11 a_n177_n497# a_15_n497# 0.025732f
+C12 a_n129_n400# a_n221_n400# 0.588942f
+C13 a_n33_n400# a_15_n497# 0.025214f
+C14 a_111_431# a_63_n400# 0.025214f
+C15 a_n81_431# a_n177_n497# 0.012606f
+C16 w_n257_n500# a_111_431# 0.070217f
+C17 a_n81_431# a_n33_n400# 0.025214f
+C18 a_n81_431# a_15_n497# 0.012606f
+C19 a_n221_n400# w_n257_n500# 0.015053f
+C20 a_63_n400# a_159_n400# 0.588942f
+C21 w_n257_n500# a_159_n400# 0.015053f
+C22 a_n129_n400# a_n177_n497# 0.025214f
 C23 a_159_n400# VSUBS 0.357851f
 C24 a_63_n400# VSUBS 0.057271f
 C25 a_n33_n400# VSUBS 0.057271f
@@ -443,101 +443,101 @@ X12 a_447_n400# a_399_n497# a_351_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=
 X13 a_n513_n400# a_n561_n497# a_n609_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
 X14 a_63_n400# a_15_n497# a_n33_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=0.66 pd=4.33 as=0.66 ps=4.33 w=4 l=0.15
 X15 a_735_n400# a_687_431# a_639_n400# w_n833_n500# sky130_fd_pr__pfet_01v8 ad=1.24 pd=8.62 as=0.66 ps=4.33 w=4 l=0.15
-C0 w_n833_n500# a_n81_431# 0.072617f
-C1 a_n609_n400# a_n705_n400# 0.588942f
-C2 a_n369_n497# a_n417_n400# 0.025214f
-C3 a_639_n400# a_543_n400# 0.588942f
-C4 a_n417_n400# a_n321_n400# 0.588942f
-C5 w_n833_n500# a_207_n497# 0.072617f
-C6 w_n833_n500# a_591_n497# 0.071974f
-C7 a_159_n400# a_111_431# 0.025214f
-C8 a_303_431# a_399_n497# 0.012606f
-C9 a_351_n400# a_255_n400# 0.588942f
-C10 a_591_n497# a_687_431# 0.012606f
-C11 a_111_431# w_n833_n500# 0.072617f
-C12 a_639_n400# a_687_431# 0.025214f
-C13 a_n753_n497# a_n797_n400# 0.025214f
-C14 a_n33_n400# a_n81_431# 0.025214f
-C15 a_495_431# a_543_n400# 0.025214f
-C16 w_n833_n500# a_n465_431# 0.072617f
-C17 a_n657_431# a_n753_n497# 0.012606f
-C18 a_639_n400# a_735_n400# 0.588942f
-C19 a_n81_431# a_n273_431# 0.025732f
-C20 a_n177_n497# a_n81_431# 0.012606f
-C21 w_n833_n500# a_495_431# 0.072617f
-C22 a_n513_n400# a_n417_n400# 0.588942f
-C23 a_15_n497# a_n81_431# 0.012606f
-C24 a_303_431# a_207_n497# 0.012606f
-C25 a_495_431# a_687_431# 0.025732f
-C26 a_n369_n497# a_n561_n497# 0.025732f
-C27 a_207_n497# a_15_n497# 0.025732f
-C28 a_303_431# a_111_431# 0.025732f
-C29 a_351_n400# a_399_n497# 0.025214f
-C30 a_207_n497# a_255_n400# 0.025214f
-C31 w_n833_n500# a_687_431# 0.070217f
-C32 a_n465_431# a_n273_431# 0.025732f
-C33 a_111_431# a_15_n497# 0.012606f
-C34 a_n561_n497# a_n753_n497# 0.025732f
-C35 a_n129_n400# a_n81_431# 0.025214f
-C36 a_n753_n497# a_n705_n400# 0.025214f
-C37 w_n833_n500# a_735_n400# 0.015053f
-C38 a_303_431# a_495_431# 0.025732f
-C39 a_687_431# a_735_n400# 0.025214f
-C40 a_n369_n497# a_n465_431# 0.012606f
-C41 a_n513_n400# a_n561_n497# 0.025214f
-C42 a_351_n400# a_447_n400# 0.588942f
-C43 a_n705_n400# a_n797_n400# 0.588942f
-C44 w_n833_n500# a_n273_431# 0.072617f
-C45 a_n657_431# a_n561_n497# 0.012606f
-C46 a_63_n400# a_111_431# 0.025214f
-C47 w_n833_n500# a_n177_n497# 0.072617f
-C48 a_303_431# w_n833_n500# 0.072617f
-C49 a_n225_n400# a_n273_431# 0.025214f
-C50 a_n657_431# a_n705_n400# 0.025214f
-C51 a_n225_n400# a_n177_n497# 0.025214f
-C52 w_n833_n500# a_15_n497# 0.072617f
-C53 a_159_n400# a_255_n400# 0.588942f
-C54 a_447_n400# a_399_n497# 0.025214f
-C55 a_n369_n497# w_n833_n500# 0.072617f
-C56 a_207_n497# a_399_n497# 0.025732f
-C57 a_n225_n400# a_n321_n400# 0.588942f
-C58 a_159_n400# a_63_n400# 0.588942f
-C59 a_n417_n400# a_n465_431# 0.025214f
-C60 a_591_n497# a_399_n497# 0.025732f
-C61 a_n513_n400# a_n465_431# 0.025214f
-C62 a_n657_431# a_n465_431# 0.025732f
-C63 a_15_n497# a_n33_n400# 0.025214f
-C64 a_n177_n497# a_n273_431# 0.012606f
-C65 w_n833_n500# a_n753_n497# 0.070217f
-C66 a_n129_n400# a_n225_n400# 0.588942f
-C67 a_15_n497# a_n177_n497# 0.025732f
-C68 a_n369_n497# a_n273_431# 0.012606f
-C69 a_n321_n400# a_n273_431# 0.025214f
-C70 w_n833_n500# a_n797_n400# 0.015053f
+C0 a_n225_n400# a_n321_n400# 0.588942f
+C1 a_399_n497# a_447_n400# 0.025214f
+C2 w_n833_n500# a_111_431# 0.072617f
+C3 a_15_n497# a_n81_431# 0.012606f
+C4 w_n833_n500# a_n753_n497# 0.070217f
+C5 a_591_n497# a_495_431# 0.012606f
+C6 a_543_n400# a_447_n400# 0.588942f
+C7 a_591_n497# w_n833_n500# 0.071974f
+C8 a_n513_n400# a_n417_n400# 0.588942f
+C9 a_735_n400# w_n833_n500# 0.015053f
+C10 a_255_n400# a_207_n497# 0.025214f
+C11 a_303_431# a_495_431# 0.025732f
+C12 a_159_n400# a_255_n400# 0.588942f
+C13 a_591_n497# a_687_431# 0.012606f
+C14 a_n609_n400# a_n513_n400# 0.588942f
+C15 a_303_431# w_n833_n500# 0.072617f
+C16 a_15_n497# w_n833_n500# 0.072617f
+C17 a_735_n400# a_687_431# 0.025214f
+C18 a_n33_n400# a_n81_431# 0.025214f
+C19 a_n417_n400# a_n321_n400# 0.588942f
+C20 a_111_431# a_207_n497# 0.012606f
+C21 a_159_n400# a_111_431# 0.025214f
+C22 a_n465_431# a_n273_431# 0.025732f
+C23 w_n833_n500# a_n797_n400# 0.015053f
+C24 a_n561_n497# a_n657_431# 0.012606f
+C25 a_n465_431# a_n561_n497# 0.012606f
+C26 a_n369_n497# a_n321_n400# 0.025214f
+C27 a_n33_n400# a_n129_n400# 0.588942f
+C28 a_303_431# a_207_n497# 0.012606f
+C29 a_15_n497# a_207_n497# 0.025732f
+C30 a_639_n400# a_543_n400# 0.588942f
+C31 a_n705_n400# a_n657_431# 0.025214f
+C32 a_n561_n497# a_n753_n497# 0.025732f
+C33 a_351_n400# a_399_n497# 0.025214f
+C34 a_351_n400# a_447_n400# 0.588942f
+C35 a_399_n497# a_591_n497# 0.025732f
+C36 a_15_n497# a_n177_n497# 0.025732f
+C37 a_63_n400# a_159_n400# 0.588942f
+C38 a_n129_n400# a_n225_n400# 0.588942f
+C39 a_303_431# a_399_n497# 0.012606f
+C40 a_n465_431# a_n657_431# 0.025732f
+C41 a_543_n400# a_591_n497# 0.025214f
+C42 a_n705_n400# a_n753_n497# 0.025214f
+C43 a_n369_n497# a_n417_n400# 0.025214f
+C44 a_n513_n400# a_n561_n497# 0.025214f
+C45 a_n657_431# a_n753_n497# 0.012606f
+C46 a_n273_431# a_n321_n400# 0.025214f
+C47 a_n81_431# w_n833_n500# 0.072617f
+C48 a_255_n400# a_351_n400# 0.588942f
+C49 a_639_n400# a_591_n497# 0.025214f
+C50 a_n705_n400# a_n797_n400# 0.588942f
+C51 a_639_n400# a_735_n400# 0.588942f
+C52 a_n369_n497# w_n833_n500# 0.072617f
+C53 a_n129_n400# a_n81_431# 0.025214f
+C54 a_n273_431# a_n225_n400# 0.025214f
+C55 a_n177_n497# a_n225_n400# 0.025214f
+C56 w_n833_n500# a_495_431# 0.072617f
+C57 a_303_431# a_255_n400# 0.025214f
+C58 a_687_431# a_495_431# 0.025732f
+C59 w_n833_n500# a_687_431# 0.070217f
+C60 a_303_431# a_111_431# 0.025732f
+C61 a_15_n497# a_111_431# 0.012606f
+C62 a_n465_431# a_n513_n400# 0.025214f
+C63 a_303_431# a_351_n400# 0.025214f
+C64 w_n833_n500# a_207_n497# 0.072617f
+C65 a_n609_n400# a_n561_n497# 0.025214f
+C66 a_n273_431# a_n81_431# 0.025732f
+C67 a_n797_n400# a_n753_n497# 0.025214f
+C68 a_n177_n497# a_n81_431# 0.012606f
+C69 a_63_n400# a_111_431# 0.025214f
+C70 a_n369_n497# a_n273_431# 0.012606f
 C71 a_n369_n497# a_n177_n497# 0.025732f
-C72 a_n513_n400# a_n609_n400# 0.588942f
-C73 a_399_n497# a_495_431# 0.012606f
-C74 a_303_431# a_255_n400# 0.025214f
-C75 a_n657_431# a_n609_n400# 0.025214f
-C76 a_n657_431# w_n833_n500# 0.071974f
-C77 a_63_n400# a_n33_n400# 0.588942f
-C78 a_111_431# a_n81_431# 0.025732f
-C79 a_n129_n400# a_n33_n400# 0.588942f
-C80 a_n465_431# a_n561_n497# 0.012606f
-C81 a_639_n400# a_591_n497# 0.025214f
-C82 a_111_431# a_207_n497# 0.012606f
-C83 a_n369_n497# a_n321_n400# 0.025214f
-C84 w_n833_n500# a_399_n497# 0.072617f
-C85 a_n129_n400# a_n177_n497# 0.025214f
-C86 a_63_n400# a_15_n497# 0.025214f
-C87 a_447_n400# a_495_431# 0.025214f
-C88 a_447_n400# a_543_n400# 0.588942f
-C89 a_591_n497# a_495_431# 0.012606f
-C90 a_159_n400# a_207_n497# 0.025214f
-C91 a_303_431# a_351_n400# 0.025214f
-C92 w_n833_n500# a_n561_n497# 0.072617f
-C93 a_n561_n497# a_n609_n400# 0.025214f
-C94 a_591_n497# a_543_n400# 0.025214f
+C72 a_n369_n497# a_n561_n497# 0.025732f
+C73 a_n273_431# w_n833_n500# 0.072617f
+C74 a_n33_n400# a_15_n497# 0.025214f
+C75 a_n609_n400# a_n705_n400# 0.588942f
+C76 a_n177_n497# w_n833_n500# 0.072617f
+C77 a_399_n497# a_495_431# 0.012606f
+C78 a_447_n400# a_495_431# 0.025214f
+C79 a_63_n400# a_15_n497# 0.025214f
+C80 a_n561_n497# w_n833_n500# 0.072617f
+C81 a_399_n497# w_n833_n500# 0.072617f
+C82 a_n129_n400# a_n177_n497# 0.025214f
+C83 a_159_n400# a_207_n497# 0.025214f
+C84 a_543_n400# a_495_431# 0.025214f
+C85 a_n465_431# a_n417_n400# 0.025214f
+C86 a_n609_n400# a_n657_431# 0.025214f
+C87 a_n33_n400# a_63_n400# 0.588942f
+C88 a_n369_n497# a_n465_431# 0.012606f
+C89 a_399_n497# a_207_n497# 0.025732f
+C90 w_n833_n500# a_n657_431# 0.071974f
+C91 a_n465_431# w_n833_n500# 0.072617f
+C92 a_n81_431# a_111_431# 0.025732f
+C93 a_639_n400# a_687_431# 0.025214f
+C94 a_n273_431# a_n177_n497# 0.012606f
 C95 a_735_n400# VSUBS 0.357851f
 C96 a_639_n400# VSUBS 0.057271f
 C97 a_543_n400# VSUBS 0.057271f
@@ -577,1456 +577,1454 @@ C128 w_n833_n500# VSUBS 4.97611f
 .subckt cdac gn_b9 rp_b9 gn_b8 rp_b8 gn_b7 rp_b7 gn_b6 rp_b6 gn_b5 rp_b5 gn_b4 rp_b4
 + gn_b3 rp_b3 gn_b2 rp_b2 gn_b1 rp_b1 gn_b0 rp_b0 gn_dum vin vref sn sp vss x vcm
 + tn tp vdd
-XMnleft_b3 m1_0_6480# vss gn_b3 vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnshared_b9 m1_0_8160# m1_0_8160# sn m1_0_8160# vin sn vin sn sn m1_0_8160# sn m1_0_8160#
-+ sn sn vin vin sn sn sn m1_0_8160# sn sn sn sn vin vin vin sn m1_0_8160# m1_0_8160#
-+ vin vin sn vss sky130_fd_pr__nfet_01v8_PNPMGE
-XMnleft_dum m1_0_5360# vss gn_dum vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnleft_b4 m1_0_6760# vss gn_b4 vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnleft_b5 m1_0_7040# vss gn_b5 vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnleft_b6 gn_b6 vss m1_0_7320# gn_b6 vss vss sky130_fd_pr__nfet_01v8_YXDSKL
-XMnleft_b7 vss m1_0_7600# m1_0_7600# gn_b7 vss gn_b7 gn_b7 gn_b7 vss vss sky130_fd_pr__nfet_01v8_UUS8K8
-XMnleft_b8 m1_0_7880# m1_0_7880# vss gn_b8 m1_0_7880# gn_b8 vss gn_b8 gn_b8 gn_b8
-+ gn_b8 gn_b8 vss gn_b8 vss m1_0_7880# vss vss sky130_fd_pr__nfet_01v8_XRLSKY
-XMnleft_b9 m1_0_8160# m1_0_8160# gn_b9 m1_0_8160# vss gn_b9 vss gn_b9 gn_b9 m1_0_8160#
-+ gn_b9 m1_0_8160# gn_b9 gn_b9 vss vss gn_b9 gn_b9 gn_b9 m1_0_8160# gn_b9 gn_b9 gn_b9
-+ gn_b9 vss vss vss gn_b9 m1_0_8160# m1_0_8160# vss vss gn_b9 vss sky130_fd_pr__nfet_01v8_PNPMGE
-XMpshared_b0 vin m1_0_5640# vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpshared_b1 vin m1_0_5920# vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpshared_b2 vin m1_0_6200# vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpshared_b3 vin m1_0_6480# vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMnshared_dum m1_0_5360# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
-XMpshared_b4 vin m1_0_6760# vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpshared_b5 vin m1_0_7040# vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMnleft_b3 bot_b3 vss gn_b3 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b9 bot_b9 bot_b9 sn bot_b9 vin sn vin sn sn bot_b9 sn bot_b9 sn sn vin vin
++ sn sn sn bot_b9 sn sn sn sn vin vin vin sn bot_b9 bot_b9 vin vin sn vss sky130_fd_pr__nfet_01v8_PNPMGE
+XMnleft_dum bot_dum vss gn_dum vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnleft_b4 bot_b4 vss gn_b4 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnleft_b5 bot_b5 vss gn_b5 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnleft_b6 gn_b6 vss bot_b6 gn_b6 vss vss sky130_fd_pr__nfet_01v8_YXDSKL
+XMnleft_b7 vss bot_b7 bot_b7 gn_b7 vss gn_b7 gn_b7 gn_b7 vss vss sky130_fd_pr__nfet_01v8_UUS8K8
+XMnleft_b8 bot_b8 bot_b8 vss gn_b8 bot_b8 gn_b8 vss gn_b8 gn_b8 gn_b8 gn_b8 gn_b8
++ vss gn_b8 vss bot_b8 vss vss sky130_fd_pr__nfet_01v8_XRLSKY
+XMnleft_b9 bot_b9 bot_b9 gn_b9 bot_b9 vss gn_b9 vss gn_b9 gn_b9 bot_b9 gn_b9 bot_b9
++ gn_b9 gn_b9 vss vss gn_b9 gn_b9 gn_b9 bot_b9 gn_b9 gn_b9 gn_b9 gn_b9 vss vss vss
++ gn_b9 bot_b9 bot_b9 vss vss gn_b9 vss sky130_fd_pr__nfet_01v8_PNPMGE
+XMpshared_b0 vin bot_b0 vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_b1 vin bot_b1 vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_b2 vin bot_b2 vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_b3 vin bot_b3 vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMnshared_dum bot_dum vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMpshared_b4 vin bot_b4 vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpshared_b5 vin bot_b5 vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
 XMpshared_top vcm tp x tp vcm tp tp x x vdd vcm tp tp tp tp x vcm vcm vss sky130_fd_pr__pfet_01v8_UQK6GH
-XMpshared_b6 vdd vin vin sp m1_0_7320# sp vss sky130_fd_pr__pfet_01v8_UQTYGH
-XMpshared_b7 sp vin m1_0_7600# m1_0_7600# sp sp sp vdd vin vin vss sky130_fd_pr__pfet_01v8_XQ3SAL
-XMpshared_b8 vin sp m1_0_7880# sp vin sp sp m1_0_7880# m1_0_7880# vdd vin sp sp sp
-+ sp m1_0_7880# vin vin vss sky130_fd_pr__pfet_01v8_UQK6GH
-XMpshared_b9 sp sp m1_0_8160# m1_0_8160# sp sp vin vin sp sp sp sp m1_0_8160# m1_0_8160#
-+ m1_0_8160# vdd vin sp sp sp sp sp m1_0_8160# vin m1_0_8160# vin vin sp m1_0_8160#
-+ sp vin vin vin sp vss sky130_fd_pr__pfet_01v8_VC9T4W
-XMpright_b0 vref m1_0_5640# vdd rp_b0 vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpright_b1 vref m1_0_5920# vdd rp_b1 vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpright_b2 vref m1_0_6200# vdd rp_b2 vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpright_b3 vref m1_0_6480# vdd rp_b3 vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpright_b4 vref m1_0_6760# vdd rp_b4 vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpright_b6 vdd vref vref rp_b6 m1_0_7320# rp_b6 vss sky130_fd_pr__pfet_01v8_UQTYGH
-XMpright_b5 vref m1_0_7040# vdd rp_b5 vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMpright_b7 rp_b7 vref m1_0_7600# m1_0_7600# rp_b7 rp_b7 rp_b7 vdd vref vref vss sky130_fd_pr__pfet_01v8_XQ3SAL
-XMpright_b8 vref rp_b8 m1_0_7880# rp_b8 vref rp_b8 rp_b8 m1_0_7880# m1_0_7880# vdd
-+ vref rp_b8 rp_b8 rp_b8 rp_b8 m1_0_7880# vref vref vss sky130_fd_pr__pfet_01v8_UQK6GH
-XMpright_b9 rp_b9 rp_b9 m1_0_8160# m1_0_8160# rp_b9 rp_b9 vref vref rp_b9 rp_b9 rp_b9
-+ rp_b9 m1_0_8160# m1_0_8160# m1_0_8160# vdd vref rp_b9 rp_b9 rp_b9 rp_b9 rp_b9 m1_0_8160#
-+ vref m1_0_8160# vref vref rp_b9 m1_0_8160# rp_b9 vref vref vref rp_b9 vss sky130_fd_pr__pfet_01v8_VC9T4W
-XMnshared_b0 m1_0_5640# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMpshared_b6 vdd vin vin sp bot_b6 sp vss sky130_fd_pr__pfet_01v8_UQTYGH
+XMpshared_b7 sp vin bot_b7 bot_b7 sp sp sp vdd vin vin vss sky130_fd_pr__pfet_01v8_XQ3SAL
+XMpshared_b8 vin sp bot_b8 sp vin sp sp bot_b8 bot_b8 vdd vin sp sp sp sp bot_b8 vin
++ vin vss sky130_fd_pr__pfet_01v8_UQK6GH
+XMpshared_b9 sp sp bot_b9 bot_b9 sp sp vin vin sp sp sp sp bot_b9 bot_b9 bot_b9 vdd
++ vin sp sp sp sp sp bot_b9 vin bot_b9 vin vin sp bot_b9 sp vin vin vin sp vss sky130_fd_pr__pfet_01v8_VC9T4W
+XMpright_b0 vref bot_b0 vdd rp_b0 vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b1 vref bot_b1 vdd rp_b1 vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b2 vref bot_b2 vdd rp_b2 vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b3 vref bot_b3 vdd rp_b3 vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b4 vref bot_b4 vdd rp_b4 vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b6 vdd vref vref rp_b6 bot_b6 rp_b6 vss sky130_fd_pr__pfet_01v8_UQTYGH
+XMpright_b5 vref bot_b5 vdd rp_b5 vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMpright_b7 rp_b7 vref bot_b7 bot_b7 rp_b7 rp_b7 rp_b7 vdd vref vref vss sky130_fd_pr__pfet_01v8_XQ3SAL
+XMpright_b8 vref rp_b8 bot_b8 rp_b8 vref rp_b8 rp_b8 bot_b8 bot_b8 vdd vref rp_b8
++ rp_b8 rp_b8 rp_b8 bot_b8 vref vref vss sky130_fd_pr__pfet_01v8_UQK6GH
+XMpright_b9 rp_b9 rp_b9 bot_b9 bot_b9 rp_b9 rp_b9 vref vref rp_b9 rp_b9 rp_b9 rp_b9
++ bot_b9 bot_b9 bot_b9 vdd vref rp_b9 rp_b9 rp_b9 rp_b9 rp_b9 bot_b9 vref bot_b9 vref
++ vref rp_b9 bot_b9 rp_b9 vref vref vref rp_b9 vss sky130_fd_pr__pfet_01v8_VC9T4W
+XMnshared_b0 bot_b0 vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
 XMnshared_top x x vcm tn x tn vcm tn tn tn tn tn vcm tn vcm x vcm vss sky130_fd_pr__nfet_01v8_XRLSKY
-XMpshared_dum vin m1_0_5360# vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
-XMnshared_b1 m1_0_5920# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnshared_b2 m1_0_6200# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnshared_b3 m1_0_6480# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnshared_b4 m1_0_6760# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnshared_b5 m1_0_7040# vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnleft_b0 m1_0_5640# vss gn_b0 vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnshared_b6 sn vin m1_0_7320# sn vin vss sky130_fd_pr__nfet_01v8_YXDSKL
-XMnleft_b1 m1_0_5920# vss gn_b1 vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnshared_b7 vin m1_0_7600# m1_0_7600# sn vin sn sn sn vin vss sky130_fd_pr__nfet_01v8_UUS8K8
-XMnleft_b2 m1_0_6200# vss gn_b2 vss sky130_fd_pr__nfet_01v8_4HESKE
-XMnshared_b8 m1_0_7880# m1_0_7880# vin sn m1_0_7880# sn vin sn sn sn sn sn vin sn
-+ vin m1_0_7880# vin vss sky130_fd_pr__nfet_01v8_XRLSKY
-X0 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X2 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X3 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X4 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X5 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X6 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X7 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X8 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X9 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X10 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X11 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X12 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X13 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X14 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X15 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X16 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X17 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X18 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X19 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X20 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X21 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X22 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X23 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X24 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X25 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X26 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X27 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X28 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X29 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X30 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X31 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X32 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X33 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X34 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X35 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X36 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X37 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X38 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X39 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+XMpshared_dum vin bot_dum vdd sp vss sky130_fd_pr__pfet_01v8_XQP9AL
+XMnshared_b1 bot_b1 vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b2 bot_b2 vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b3 bot_b3 vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b4 bot_b4 vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b5 bot_b5 vin sn vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnleft_b0 bot_b0 vss gn_b0 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b6 sn vin bot_b6 sn vin vss sky130_fd_pr__nfet_01v8_YXDSKL
+XMnleft_b1 bot_b1 vss gn_b1 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b7 vin bot_b7 bot_b7 sn vin sn sn sn vin vss sky130_fd_pr__nfet_01v8_UUS8K8
+XMnleft_b2 bot_b2 vss gn_b2 vss sky130_fd_pr__nfet_01v8_4HESKE
+XMnshared_b8 bot_b8 bot_b8 vin sn bot_b8 sn vin sn sn sn sn sn vin sn vin bot_b8 vin
++ vss sky130_fd_pr__nfet_01v8_XRLSKY
+X0 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X2 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X3 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X4 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X5 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X6 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X7 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X8 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X9 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X10 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X11 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X12 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X13 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X14 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X15 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X16 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X17 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X18 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X19 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X20 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X21 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X22 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X23 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X24 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X25 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X26 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X27 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X28 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X29 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X30 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X31 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X32 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X33 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X34 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X35 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X36 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X37 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X38 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X39 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X40 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X41 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X42 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X43 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X44 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X45 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X46 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X47 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X48 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X49 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X50 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X51 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X52 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X53 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X54 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X55 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X56 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X57 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X58 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X59 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X60 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X61 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X62 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X41 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X42 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X43 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X44 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X45 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X46 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X47 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X48 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X49 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X50 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X51 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X52 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X53 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X54 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X55 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X56 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X57 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X58 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X59 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X60 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X61 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X62 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X63 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X64 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X65 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X66 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X64 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X65 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X66 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X67 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X68 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X69 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X70 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X71 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X72 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X73 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X74 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X75 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X76 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X68 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X69 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X70 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X71 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X72 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X73 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X74 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X75 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X76 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X77 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X78 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X79 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X80 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X81 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X82 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X83 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X84 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X85 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X86 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X87 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X78 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X79 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X80 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X81 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X82 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X83 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X84 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X85 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X86 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X87 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X88 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X89 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X90 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X91 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X92 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X93 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X94 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X95 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X96 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X97 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X98 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X99 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X100 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X101 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X102 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X103 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X104 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X105 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X89 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X90 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X91 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X92 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X93 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X94 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X95 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X96 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X97 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X98 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X99 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X100 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X101 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X102 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X103 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X104 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X105 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X106 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X107 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X108 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X109 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X110 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X111 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X112 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X113 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X114 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X115 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X116 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X117 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X118 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X119 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X120 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X121 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X122 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X123 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X124 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X125 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X126 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X127 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X128 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X129 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X130 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X131 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X107 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X108 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X109 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X110 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X111 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X112 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X113 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X114 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X115 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X116 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X117 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X118 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X119 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X120 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X121 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X122 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X123 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X124 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X125 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X126 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X127 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X128 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X129 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X130 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X131 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X132 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X133 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X134 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X135 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X136 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X137 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X138 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X139 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X140 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X141 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X142 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X143 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X144 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X145 x m1_0_6200# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X133 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X134 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X135 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X136 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X137 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X138 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X139 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X140 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X141 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X142 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X143 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X144 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X145 x bot_b2 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X146 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X147 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X148 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X149 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X150 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X151 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X152 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X153 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X154 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X155 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X156 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X147 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X148 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X149 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X150 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X151 x bot_b3 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X152 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X153 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X154 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X155 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X156 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X157 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X158 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X159 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X160 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X161 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X162 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X163 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X164 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X165 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X166 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X167 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X168 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X169 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X170 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X171 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X172 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X173 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X174 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X159 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X160 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X161 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X162 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X163 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X164 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X165 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X166 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X167 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X168 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X169 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X170 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X171 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X172 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X173 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X174 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X175 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X176 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X177 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X178 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X179 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X180 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X181 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X182 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X183 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X184 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X185 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X186 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X187 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X188 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X189 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X190 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X176 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X177 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X178 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X179 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X180 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X181 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X182 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X183 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X184 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X185 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X186 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X187 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X188 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X189 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X190 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X191 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X192 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X193 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X194 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X195 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X196 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X197 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X198 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X199 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X200 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X192 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X193 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X194 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X195 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X196 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X197 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X198 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X199 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X200 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X201 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X202 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X203 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X204 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X205 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X206 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X207 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X208 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X209 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X210 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X211 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X212 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X213 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X214 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X215 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X216 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X217 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X218 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X219 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X220 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X221 x m1_0_6200# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X222 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X223 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X224 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X225 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X226 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X227 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X228 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X229 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X230 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X231 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X232 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X233 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X234 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X235 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X236 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X237 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X238 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X239 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X240 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X241 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X242 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X243 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X244 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X245 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X246 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X247 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X248 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X249 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X202 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X203 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X204 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X205 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X206 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X207 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X208 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X209 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X210 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X211 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X212 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X213 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X214 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X215 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X216 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X217 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X218 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X219 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X220 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X221 x bot_b2 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X222 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X223 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X224 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X225 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X226 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X227 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X228 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X229 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X230 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X231 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X232 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X233 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X234 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X235 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X236 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X237 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X238 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X239 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X240 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X241 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X242 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X243 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X244 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X245 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X246 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X247 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X248 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X249 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X250 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X251 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X252 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X253 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X254 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X255 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X256 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X257 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X258 x m1_0_5640# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X251 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X252 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X253 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X254 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X255 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X256 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X257 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X258 x bot_b0 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X259 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X260 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X261 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X262 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X260 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X261 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X262 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X263 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X264 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X265 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X266 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X267 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X268 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X269 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X270 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X271 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X272 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X273 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X264 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X265 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X266 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X267 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X268 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X269 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X270 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X271 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X272 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X273 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X274 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X275 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X276 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X277 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X278 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X279 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X280 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X281 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X282 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X283 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X284 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X285 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X286 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X287 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X275 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X276 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X277 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X278 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X279 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X280 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X281 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X282 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X283 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X284 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X285 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X286 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X287 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X288 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X289 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X290 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X291 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X292 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X293 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X294 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X295 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X296 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X297 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X298 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X299 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X300 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X289 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X290 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X291 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X292 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X293 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X294 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X295 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X296 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X297 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X298 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X299 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X300 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X301 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X302 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X303 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X304 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X305 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X306 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X307 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X308 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X309 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X310 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X311 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X302 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X303 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X304 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X305 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X306 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X307 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X308 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X309 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X310 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X311 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X312 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X313 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X314 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X315 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X316 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X317 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X318 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X319 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X320 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X321 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X322 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X323 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X324 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X313 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X314 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X315 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X316 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X317 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X318 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X319 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X320 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X321 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X322 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X323 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X324 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X325 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X326 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X327 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X328 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X329 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X330 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X331 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X332 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X333 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X334 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X335 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X336 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X337 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X338 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X339 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X340 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X341 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X342 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X343 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X344 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X345 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X346 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X347 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X348 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X326 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X327 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X328 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X329 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X330 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X331 x bot_b3 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X332 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X333 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X334 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X335 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X336 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X337 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X338 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X339 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X340 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X341 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X342 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X343 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X344 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X345 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X346 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X347 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X348 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X349 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X350 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X351 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X352 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X353 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X354 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X355 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X356 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X357 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X358 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X359 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X360 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X361 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X362 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X363 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X364 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X365 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X350 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X351 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X352 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X353 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X354 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X355 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X356 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X357 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X358 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X359 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X360 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X361 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X362 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X363 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X364 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X365 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X366 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X367 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X368 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X369 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X370 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X371 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X372 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X373 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X374 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X375 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X376 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X367 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X368 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X369 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X370 x bot_b3 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X371 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X372 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X373 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X374 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X375 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X376 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X377 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X378 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X379 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X380 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X381 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X382 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X383 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X378 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X379 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X380 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X381 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X382 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X383 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X384 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X385 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X386 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X387 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X388 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X389 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X390 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X391 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X392 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X393 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X394 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X395 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X396 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X397 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X398 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X399 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X400 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X401 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X402 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X403 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X404 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X405 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X406 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X407 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X408 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X409 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X410 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X411 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X412 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X413 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X414 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X385 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X386 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X387 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X388 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X389 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X390 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X391 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X392 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X393 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X394 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X395 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X396 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X397 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X398 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X399 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X400 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X401 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X402 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X403 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X404 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X405 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X406 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X407 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X408 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X409 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X410 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X411 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X412 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X413 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X414 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X415 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X416 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X417 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X418 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X419 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X420 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X421 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X422 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X423 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X416 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X417 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X418 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X419 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X420 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X421 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X422 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X423 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X424 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X425 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X426 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X427 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X428 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X429 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X430 x m1_0_6200# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X431 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X432 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X433 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X434 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X435 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X436 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X437 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X438 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X439 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X440 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X441 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X442 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X443 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X444 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X445 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X446 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X447 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X448 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X449 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X450 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X425 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X426 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X427 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X428 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X429 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X430 x bot_b2 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X431 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X432 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X433 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X434 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X435 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X436 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X437 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X438 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X439 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X440 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X441 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X442 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X443 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X444 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X445 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X446 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X447 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X448 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X449 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X450 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X451 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X452 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X453 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X454 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X455 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X452 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X453 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X454 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X455 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X456 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X457 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X458 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X459 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X460 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X461 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X462 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X457 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X458 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X459 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X460 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X461 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X462 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X463 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X464 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X465 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X466 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X467 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X468 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X469 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X470 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X471 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X472 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X464 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X465 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X466 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X467 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X468 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X469 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X470 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X471 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X472 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X473 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X474 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X475 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X476 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X477 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X478 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X479 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X480 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X481 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X482 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X483 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X484 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X485 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X474 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X475 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X476 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X477 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X478 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X479 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X480 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X481 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X482 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X483 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X484 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X485 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X486 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X487 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X488 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X489 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X490 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X491 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X492 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X493 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X494 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X495 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X496 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X497 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X498 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X499 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X500 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X501 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X502 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X503 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X504 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X505 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X506 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X507 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X508 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X509 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X510 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X511 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X512 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X513 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X514 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X515 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X516 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X517 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X518 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X519 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X520 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X521 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X522 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X523 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X524 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X525 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X526 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X527 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X528 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X529 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X530 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X531 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X532 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X533 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X534 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X535 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X536 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X537 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X538 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X539 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X540 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X541 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X542 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X543 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X544 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X545 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X546 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X547 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X548 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X549 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X550 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X551 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X552 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X553 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X554 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X555 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X556 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X557 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X558 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X559 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X560 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X561 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X562 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X563 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X564 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X565 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X566 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X567 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X568 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X569 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X570 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X571 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X572 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X573 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X574 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X575 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X576 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X577 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X578 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X579 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X580 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X581 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X582 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X583 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X584 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X585 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X586 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X587 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X588 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X487 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X488 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X489 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X490 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X491 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X492 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X493 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X494 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X495 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X496 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X497 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X498 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X499 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X500 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X501 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X502 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X503 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X504 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X505 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X506 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X507 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X508 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X509 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X510 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X511 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X512 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X513 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X514 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X515 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X516 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X517 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X518 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X519 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X520 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X521 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X522 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X523 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X524 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X525 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X526 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X527 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X528 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X529 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X530 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X531 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X532 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X533 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X534 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X535 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X536 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X537 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X538 x bot_b3 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X539 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X540 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X541 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X542 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X543 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X544 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X545 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X546 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X547 x bot_b3 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X548 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X549 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X550 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X551 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X552 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X553 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X554 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X555 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X556 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X557 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X558 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X559 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X560 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X561 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X562 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X563 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X564 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X565 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X566 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X567 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X568 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X569 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X570 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X571 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X572 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X573 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X574 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X575 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X576 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X577 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X578 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X579 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X580 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X581 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X582 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X583 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X584 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X585 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X586 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X587 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X588 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X589 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X590 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X591 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X592 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X593 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X594 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X595 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X590 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X591 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X592 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X593 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X594 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X595 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X596 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X597 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X598 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X599 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X597 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X598 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X599 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X600 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X601 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X602 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X603 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X604 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X605 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X606 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X607 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X608 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X609 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X610 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X611 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X601 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X602 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X603 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X604 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X605 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X606 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X607 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X608 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X609 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X610 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X611 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X612 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X613 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X614 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X615 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X616 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X617 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X618 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X619 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X620 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X621 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X622 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X623 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X624 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X625 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X626 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X613 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X614 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X615 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X616 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X617 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X618 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X619 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X620 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X621 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X622 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X623 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X624 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X625 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X626 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X627 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X628 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X629 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X628 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X629 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X630 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X631 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X632 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X633 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X634 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X635 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X636 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X637 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X631 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X632 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X633 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X634 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X635 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X636 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X637 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X638 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X639 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X640 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X641 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X642 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X643 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X644 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X645 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X646 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X647 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X648 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X649 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X650 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X651 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X652 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X653 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X654 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X655 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X656 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X657 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X658 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X659 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X660 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X661 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X662 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X663 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X664 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X665 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X666 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X667 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X668 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X669 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X670 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X671 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X672 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X673 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X674 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X675 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X676 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X677 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X678 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X679 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X680 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X681 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X682 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X639 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X640 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X641 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X642 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X643 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X644 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X645 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X646 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X647 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X648 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X649 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X650 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X651 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X652 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X653 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X654 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X655 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X656 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X657 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X658 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X659 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X660 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X661 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X662 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X663 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X664 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X665 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X666 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X667 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X668 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X669 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X670 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X671 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X672 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X673 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X674 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X675 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X676 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X677 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X678 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X679 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X680 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X681 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X682 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X683 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X684 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X685 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X686 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X687 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X688 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X689 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X690 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X691 x m1_0_5920# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X692 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X693 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X694 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X695 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X684 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X685 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X686 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X687 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X688 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X689 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X690 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X691 x bot_b1 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X692 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X693 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X694 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X695 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X696 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X697 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X698 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X699 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X700 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X701 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X702 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X703 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X704 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X705 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X706 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X707 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X708 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X709 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X710 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X711 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X712 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X697 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X698 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X699 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X700 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X701 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X702 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X703 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X704 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X705 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X706 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X707 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X708 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X709 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X710 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X711 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X712 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X713 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X714 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X715 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X716 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X717 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X718 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X719 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X720 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X721 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X722 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X723 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X724 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X725 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X714 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X715 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X716 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X717 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X718 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X719 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X720 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X721 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X722 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X723 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X724 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X725 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X726 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X727 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X728 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X729 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X730 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X731 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X732 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X733 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X734 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X735 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X736 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X737 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X738 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X739 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X727 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X728 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X729 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X730 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X731 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X732 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X733 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X734 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X735 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X736 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X737 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X738 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X739 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X740 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X741 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X742 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X743 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X744 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X745 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X746 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X747 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X748 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X749 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X750 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X741 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X742 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X743 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X744 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X745 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X746 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X747 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X748 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X749 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X750 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X751 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X752 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X753 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X754 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X755 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X756 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X757 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X758 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X759 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X760 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X761 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X762 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X763 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X764 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X765 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X766 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X767 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X768 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X769 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X770 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X771 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X772 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X773 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X774 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X775 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X776 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X777 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X778 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X779 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X780 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X781 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X782 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X752 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X753 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X754 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X755 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X756 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X757 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X758 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X759 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X760 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X761 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X762 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X763 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X764 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X765 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X766 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X767 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X768 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X769 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X770 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X771 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X772 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X773 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X774 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X775 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X776 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X777 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X778 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X779 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X780 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X781 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X782 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X783 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X784 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X785 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X786 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X787 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X788 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X789 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X790 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X791 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X792 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X793 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X794 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X795 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X796 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X797 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X784 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X785 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X786 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X787 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X788 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X789 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X790 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X791 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X792 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X793 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X794 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X795 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X796 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X797 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X798 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X799 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X800 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X801 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X802 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X803 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X804 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X805 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X806 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X807 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X808 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X809 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X799 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X800 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X801 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X802 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X803 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X804 x bot_b3 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X805 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X806 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X807 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X808 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X809 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X810 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X811 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X812 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X813 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X814 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X815 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X816 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X817 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X818 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X819 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X820 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X821 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X811 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X812 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X813 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X814 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X815 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X816 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X817 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X818 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X819 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X820 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X821 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X822 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X823 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X824 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X825 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X826 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X827 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X828 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X829 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X830 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X831 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X832 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X833 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X834 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X835 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X836 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X837 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X823 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X824 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X825 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X826 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X827 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X828 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X829 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X830 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X831 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X832 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X833 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X834 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X835 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X836 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X837 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X838 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X839 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X840 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X841 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X842 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X843 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X844 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X845 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X846 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X847 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X839 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X840 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X841 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X842 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X843 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X844 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X845 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X846 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X847 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X848 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X849 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X850 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X851 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X852 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X853 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X854 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X855 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X856 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X857 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X858 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X859 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X860 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X861 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X862 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X863 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X864 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X865 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X866 x m1_0_6200# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X867 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X868 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X869 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X870 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X871 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X872 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X873 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X874 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X875 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X876 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X877 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X878 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X879 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X880 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X881 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X849 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X850 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X851 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X852 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X853 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X854 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X855 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X856 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X857 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X858 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X859 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X860 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X861 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X862 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X863 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X864 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X865 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X866 x bot_b2 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X867 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X868 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X869 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X870 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X871 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X872 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X873 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X874 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X875 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X876 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X877 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X878 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X879 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X880 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X881 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X882 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X883 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X884 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X885 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X886 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X887 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X888 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X889 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X890 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X891 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X892 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X893 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X894 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X895 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X883 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X884 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X885 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X886 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X887 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X888 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X889 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X890 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X891 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X892 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X893 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X894 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X895 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X896 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X897 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X898 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X899 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X900 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X901 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X902 x m1_0_5360# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X897 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X898 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X899 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X900 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X901 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X902 x bot_dum sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X903 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X904 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X905 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X906 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X904 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X905 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X906 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X907 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X908 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X908 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X909 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X910 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X911 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X912 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X913 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X914 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X915 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X916 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X917 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X918 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X919 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X920 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X921 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X922 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X923 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X910 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X911 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X912 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X913 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X914 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X915 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X916 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X917 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X918 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X919 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X920 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X921 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X922 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X923 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X924 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X925 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X926 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X927 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X928 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X929 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X930 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X931 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X932 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X933 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X934 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X935 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X925 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X926 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X927 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X928 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X929 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X930 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X931 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X932 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X933 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X934 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X935 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X936 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X937 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X938 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X939 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X940 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X941 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X942 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X943 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X944 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X945 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X946 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X947 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X948 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X949 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X950 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X951 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X952 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X953 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X954 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X955 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X956 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X957 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X958 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X959 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X960 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X961 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X962 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X963 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X964 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X965 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X966 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X967 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X968 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X969 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X970 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X971 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X937 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X938 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X939 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X940 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X941 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X942 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X943 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X944 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X945 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X946 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X947 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X948 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X949 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X950 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X951 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X952 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X953 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X954 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X955 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X956 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X957 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X958 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X959 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X960 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X961 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X962 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X963 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X964 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X965 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X966 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X967 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X968 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X969 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X970 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X971 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X972 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X973 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X974 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X975 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X976 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X977 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X978 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X979 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X980 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X981 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X982 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X983 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X973 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X974 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X975 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X976 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X977 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X978 x bot_b3 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X979 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X980 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X981 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X982 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X983 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X984 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X985 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X986 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X987 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X988 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X989 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X990 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X991 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X992 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X993 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X994 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X995 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X996 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X997 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X998 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X999 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1000 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1001 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X985 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X986 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X987 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X988 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X989 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X990 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X991 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X992 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X993 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X994 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X995 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X996 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X997 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X998 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X999 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1000 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1001 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X1002 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1003 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1004 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1005 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1006 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1007 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1008 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1009 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1010 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1011 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1012 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1013 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1014 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1015 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1016 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1017 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1003 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1004 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1005 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1006 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1007 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1008 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1009 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1010 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1011 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1012 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1013 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1014 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1015 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1016 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1017 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X1018 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1019 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1020 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1021 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1019 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1020 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1021 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X1022 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1023 x m1_0_6480# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1024 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1025 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1026 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1027 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1023 x bot_b3 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1024 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1025 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1026 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1027 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
 X1028 vss vss sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1029 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1030 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1031 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1032 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1033 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1034 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1035 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1036 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1037 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1038 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1039 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1040 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1041 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1042 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1043 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1044 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1045 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1046 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1047 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1048 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1049 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1050 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1051 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1052 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1053 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1054 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1055 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1056 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1057 x m1_0_6760# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1058 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1059 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1060 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1061 x m1_0_7040# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1062 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1063 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1064 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1065 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1066 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1067 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1068 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1069 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1070 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1071 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1072 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1073 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1074 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1075 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1076 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1077 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1078 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1079 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1080 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1081 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1082 x m1_0_8160# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1083 x m1_0_7600# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1084 x m1_0_7320# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1085 x m1_0_5920# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1086 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-X1087 x m1_0_7880# sky130_fd_pr__cap_mim_m3_1 l=3 w=3
-C0 gn_b6 vin 0.255134f
-C1 vdd rp_b9 1.636061f
-C2 m1_0_7320# m1_0_5640# 0.299139f
-C3 m1_0_7600# vin 0.836246f
-C4 rp_b7 gn_b6 0.174176f
-C5 gn_b0 vref 0.144818f
-C6 m1_0_7320# gn_b6 1.412116f
-C7 rp_b7 m1_0_7600# 0.809085f
-C8 rp_b8 sn 0.057562f
-C9 m1_0_7320# m1_0_7600# 9.63655f
-C10 gn_b4 rp_b4 0.107863f
-C11 m1_0_5920# m1_0_6480# 0.371908f
-C12 vdd tp 2.312798f
-C13 gn_b4 sn 0.070686f
-C14 m1_0_6200# sn 0.077286f
-C15 m1_0_5360# vin 0.524712f
-C16 m1_0_7320# m1_0_5360# 0.327024f
-C17 rp_b3 gn_b2 0.147916f
-C18 rp_b4 sp 0.043259f
-C19 gn_dum m1_0_5640# 0.077013f
-C20 vref gn_b2 0.144818f
-C21 m1_0_8160# sn 0.649984f
-C22 sp sn 0.066153f
-C23 m1_0_5920# x 2.93832f
-C24 tn vcm 0.964752f
-C25 gn_b7 m1_0_7600# 1.150758f
-C26 m1_0_7040# vref 0.278541f
-C27 vdd rp_b4 0.924287f
-C28 m1_0_7040# m1_0_7880# 0.487885f
-C29 rp_b2 sn 0.040759f
-C30 m1_0_6760# vin 0.502214f
-C31 vref m1_0_5640# 0.278541f
-C32 rp_b5 vin 0.230332f
-C33 gn_b0 sp 0.104133f
-C34 gn_dum m1_0_5360# 1.736446f
-C35 gn_b5 sn 0.07063f
-C36 vdd sn 0.020637f
-C37 tp x 0.294998f
-C38 m1_0_5640# m1_0_7880# 0.296572f
-C39 gn_b3 m1_0_6760# 0.076424f
-C40 gn_b6 vref 0.166833f
-C41 m1_0_7320# m1_0_6760# 0.420084f
-C42 vref m1_0_7600# 0.448648f
-C43 gn_b2 m1_0_6200# 1.739461f
-C44 m1_0_7880# m1_0_7600# 10.682531f
-C45 rp_b1 vin 0.230332f
-C46 rp_b1 gn_b1 0.107863f
-C47 m1_0_6480# sn 0.077286f
-C48 gn_b0 vdd 0.437738f
-C49 m1_0_7040# m1_0_6200# 1.12874f
-C50 gn_b4 m1_0_7040# 0.076424f
-C51 m1_0_5360# vref 0.116655f
-C52 rp_b6 sn 0.041475f
-C53 m1_0_5360# m1_0_7880# 0.407031f
-C54 m1_0_5640# m1_0_6200# 0.330702f
-C55 gn_b8 vin 0.285421f
-C56 sp gn_b2 0.104133f
-C57 m1_0_6200# m1_0_7600# 0.312281f
-C58 gn_b1 vin 0.223749f
-C59 m1_0_7040# m1_0_8160# 7.44793f
-C60 gn_b3 vin 0.223345f
-C61 rp_b7 vin 0.30817f
-C62 sp m1_0_7040# 0.104151f
-C63 m1_0_7320# vin 0.501988f
-C64 gn_b2 rp_b2 0.107863f
-C65 m1_0_5640# m1_0_8160# 0.56733f
-C66 vdd gn_b2 0.437738f
-C67 sp m1_0_5640# 0.104151f
-C68 m1_0_5360# m1_0_6200# 0.350528f
-C69 sp gn_b6 0.107398f
-C70 m1_0_8160# m1_0_7600# 56.9823f
-C71 sp m1_0_7600# 0.201389f
-C72 vref m1_0_6760# 0.278541f
-C73 rp_b5 vref 0.156041f
-C74 gn_b5 m1_0_7040# 1.739411f
-C75 vdd m1_0_7040# 0.433545f
-C76 m1_0_7880# m1_0_6760# 0.415566f
-C77 m1_0_6480# gn_b2 0.076424f
-C78 vdd m1_0_5640# 0.433555f
-C79 m1_0_5360# m1_0_8160# 1.82779f
-C80 rp_b0 sn 0.041073f
-C81 vref rp_b1 0.156041f
-C82 m1_0_5360# sp 0.113389f
-C83 vdd gn_b6 0.426561f
-C84 vdd m1_0_7600# 0.279415f
-C85 gn_dum vin 0.223345f
-C86 m1_0_6480# m1_0_7040# 2.08955f
-C87 gn_b9 vin 0.3074f
-C88 m1_0_6480# m1_0_5640# 0.337821f
-C89 gn_b7 vin 0.263234f
-C90 m1_0_5920# sn 0.077286f
-C91 m1_0_6760# m1_0_6200# 0.700008f
-C92 gn_b4 m1_0_6760# 1.739411f
-C93 rp_b9 sn 0.067759f
-C94 rp_b5 gn_b4 0.147916f
-C95 gn_b0 rp_b0 0.107863f
-C96 vref gn_b8 0.187922f
-C97 rp_b7 gn_b7 0.080582f
-C98 m1_0_6480# m1_0_7600# 0.345782f
-C99 rp_b3 vin 0.230332f
-C100 vdd m1_0_5360# 0.592616f
-C101 m1_0_7880# gn_b8 1.017878f
-C102 gn_b6 rp_b6 0.08819f
-C103 gn_b3 rp_b3 0.107863f
-C104 vref vin 1.096588f
-C105 m1_0_7880# vin 1.508244f
-C106 vref gn_b1 0.144825f
-C107 gn_b3 vref 0.144818f
-C108 gn_b0 m1_0_5920# 0.076505f
-C109 rp_b7 vref 0.430175f
-C110 x m1_0_7040# 42.279896f
-C111 m1_0_7320# vref 0.278991f
-C112 vdd vcm 1.284185f
-C113 m1_0_5360# m1_0_6480# 0.353179f
-C114 m1_0_6760# m1_0_8160# 1.42558f
-C115 m1_0_7320# m1_0_7880# 0.898306f
-C116 sp m1_0_6760# 0.104151f
-C117 rp_b8 gn_b8 0.084493f
-C118 rp_b5 sp 0.043259f
-C119 x m1_0_5640# 1.65057f
-C120 rp_b8 vin 0.331258f
-C121 x m1_0_7600# 0.16907p
-C122 sp rp_b1 0.043259f
-C123 rp_b7 rp_b8 0.010597f
-C124 gn_b4 vin 0.223345f
-C125 m1_0_6200# vin 0.502214f
-C126 vdd m1_0_6760# 0.433555f
-C127 rp_b5 gn_b5 0.107863f
-C128 vdd rp_b5 0.924189f
-C129 m1_0_7320# m1_0_6200# 0.308863f
-C130 m1_0_5360# x 1.77992f
-C131 gn_dum vref 0.120594f
-C132 m1_0_5640# rp_b0 1.350512f
-C133 rp_b4 sn 0.041073f
-C134 gn_b9 vref 0.202103f
-C135 sp gn_b8 0.137696f
-C136 vdd rp_b1 0.924389f
-C137 m1_0_6480# m1_0_6760# 12.380099f
-C138 gn_b7 vref 0.174141f
-C139 m1_0_5920# m1_0_7040# 0.67993f
-C140 m1_0_8160# vin 2.814292f
-C141 sp vin 7.381123f
-C142 gn_b7 m1_0_7880# 0.074655f
-C143 x vcm 1.37977f
-C144 vref rp_b3 0.156041f
-C145 sp gn_b1 0.104353f
-C146 m1_0_5920# m1_0_5640# 19.5176f
-C147 sp gn_b3 0.104133f
-C148 rp_b7 sp 0.058928f
-C149 m1_0_7320# m1_0_8160# 28.551699f
-C150 m1_0_7320# sp 0.114633f
-C151 vdd gn_b8 0.464406f
-C152 m1_0_5920# m1_0_7600# 0.301549f
-C153 vref m1_0_7880# 0.777344f
-C154 gn_b0 sn 0.070686f
-C155 rp_b2 vin 0.230731f
-C156 gn_b7 rp_b8 0.231594f
-C157 gn_b5 vin 0.223949f
-C158 vdd vin 10.139444f
-C159 x m1_0_6760# 20.7893f
-C160 vdd gn_b1 0.4522f
-C161 vdd gn_b3 0.437738f
-C162 vdd rp_b7 1.046172f
-C163 m1_0_7320# gn_b5 0.064561f
-C164 vdd m1_0_7320# 0.25765f
-C165 m1_0_5360# m1_0_5920# 0.365308f
-C166 vref rp_b8 0.566998f
-C167 m1_0_7880# rp_b8 0.786472f
-C168 m1_0_6480# vin 0.502214f
-C169 gn_dum sp 0.104133f
-C170 gn_b4 vref 0.144818f
-C171 vref m1_0_6200# 0.278548f
-C172 m1_0_6480# gn_b3 1.739411f
-C173 gn_b9 m1_0_8160# 1.134115f
-C174 sp gn_b9 0.160551f
-C175 rp_b6 vin 0.297769f
-C176 m1_0_7320# m1_0_6480# 0.34315f
-C177 m1_0_7880# m1_0_6200# 0.307f
-C178 gn_b2 sn 0.070686f
-C179 gn_b7 sp 0.118889f
-C180 m1_0_7320# rp_b6 0.945879f
-C181 sp rp_b3 0.043259f
-C182 vdd gn_dum 0.44099f
-C183 m1_0_7040# sn 0.077286f
-C184 vref m1_0_8160# 1.411917f
-C185 vdd gn_b9 0.485713f
-C186 tp vcm 0.851505f
-C187 sp vref 0.02432f
-C188 m1_0_7880# m1_0_8160# 0.123186p
-C189 m1_0_5920# m1_0_6760# 0.474402f
-C190 sp m1_0_7880# 0.369545f
-C191 m1_0_5640# sn 0.077286f
-C192 vdd gn_b7 0.401194f
-C193 m1_0_7320# x 84.5514f
-C194 gn_b6 sn 0.072741f
-C195 m1_0_7600# sn 0.163797f
-C196 vdd rp_b3 0.924287f
-C197 tn x 0.393046f
-C198 vref rp_b2 0.133329f
-C199 m1_0_5920# rp_b1 1.350512f
-C200 gn_b5 vref 0.145883f
-C201 vdd vref 8.184252f
-C202 sp rp_b8 0.084049f
-C203 gn_b0 m1_0_5640# 1.739858f
-C204 vdd m1_0_7880# 0.32694f
-C205 m1_0_6200# m1_0_8160# 0.58489f
-C206 m1_0_5360# sn 0.086062f
-C207 m1_0_6480# rp_b3 1.350512f
-C208 gn_b4 sp 0.104133f
-C209 rp_b0 vin 0.230332f
-C210 sp m1_0_6200# 0.104151f
-C211 m1_0_6480# vref 0.278541f
-C212 rp_b9 gn_b8 0.161214f
-C213 vdd rp_b8 1.210258f
-C214 m1_0_6480# m1_0_7880# 0.352681f
-C215 vref rp_b6 0.361007f
-C216 m1_0_5920# vin 0.502214f
-C217 rp_b2 m1_0_6200# 1.350512f
-C218 rp_b9 vin 0.356274f
-C219 m1_0_5920# gn_b1 1.739431f
-C220 vdd gn_b4 0.437738f
-C221 vdd m1_0_6200# 0.433799f
-C222 sp m1_0_8160# 0.682917f
-C223 m1_0_7320# m1_0_5920# 0.304234f
-C224 rp_b4 m1_0_6760# 1.350512f
-C225 m1_0_6760# sn 0.077286f
-C226 m1_0_6480# m1_0_6200# 15.8169f
-C227 m1_0_7040# m1_0_5640# 0.459575f
-C228 rp_b5 sn 0.041073f
-C229 x m1_0_7880# 0.338029p
-C230 sp rp_b2 0.042425f
-C231 gn_dum rp_b0 0.147916f
-C232 vdd m1_0_8160# 0.421479f
-C233 gn_b5 sp 0.104078f
-C234 vdd sp 19.073202f
-C235 m1_0_7040# m1_0_7600# 0.486046f
-C236 tp tn 0.014991f
-C237 rp_b1 sn 0.041073f
-C238 m1_0_5640# m1_0_7600# 0.29631f
-C239 gn_b6 m1_0_7600# 0.068115f
-C240 m1_0_6480# m1_0_8160# 0.821412f
-C241 vdd rp_b2 0.936577f
-C242 sp m1_0_6480# 0.104151f
-C243 rp_b9 gn_b9 0.084286f
-C244 vdd gn_b5 0.433308f
-C245 m1_0_5360# m1_0_7040# 0.485699f
-C246 vref rp_b0 0.133329f
-C247 x m1_0_6200# 5.549201f
-C248 sp rp_b6 0.045235f
-C249 m1_0_5360# m1_0_5640# 20.3442f
-C250 gn_b0 rp_b1 0.147916f
-C251 gn_b8 sn 0.092297f
-C252 rp_b4 vin 0.230332f
-C253 rp_b4 gn_b3 0.147916f
-C254 m1_0_5360# m1_0_7600# 0.327024f
-C255 sn vin 7.192747f
-C256 m1_0_5920# vref 0.278541f
-C257 vdd m1_0_6480# 0.433555f
-C258 rp_b9 vref 0.818221f
-C259 m1_0_5920# m1_0_7880# 0.295911f
-C260 sn gn_b1 0.070907f
-C261 gn_b3 sn 0.070686f
-C262 rp_b7 sn 0.048481f
-C263 gn_b5 rp_b6 0.153742f
-C264 m1_0_7320# sn 0.082226f
-C265 vdd rp_b6 0.960729f
-C266 x m1_0_8160# 0.674453p
-C267 gn_b0 vin 0.223345f
-C268 m1_0_7040# m1_0_6760# 12.8725f
-C269 rp_b5 m1_0_7040# 1.350512f
-C270 m1_0_5640# m1_0_6760# 0.39506f
-C271 vdd x 0.121462f
-C272 m1_0_5920# m1_0_6200# 18.195599f
-C273 m1_0_6760# m1_0_7600# 0.411389f
-C274 sp rp_b0 0.043259f
-C275 gn_dum sn 0.070686f
-C276 gn_b9 sn 0.10296f
-C277 m1_0_6480# x 10.699f
-C278 gn_b7 sn 0.081088f
-C279 gn_b2 vin 0.223345f
-C280 m1_0_5920# m1_0_8160# 0.525312f
-C281 m1_0_5920# sp 0.104151f
-C282 m1_0_5360# m1_0_6760# 0.389351f
-C283 rp_b9 m1_0_8160# 0.967382f
-C284 rp_b4 vref 0.156041f
-C285 rp_b3 sn 0.041073f
-C286 rp_b9 sp 0.120125f
-C287 vdd rp_b0 0.926189f
-C288 m1_0_7040# vin 0.502214f
-C289 m1_0_7880# sn 0.328627f
-C290 m1_0_5640# vin 0.502214f
-C291 m1_0_7320# m1_0_7040# 9.18995f
-C292 vdd m1_0_5920# 0.433716f
-C293 m1_0_7880# vss 1.44521f
+X1029 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1030 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1031 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1032 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1033 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1034 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1035 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1036 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1037 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1038 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1039 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1040 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1041 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1042 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1043 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1044 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1045 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1046 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1047 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1048 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1049 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1050 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1051 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1052 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1053 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1054 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1055 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1056 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1057 x bot_b4 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1058 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1059 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1060 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1061 x bot_b5 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1062 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1063 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1064 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1065 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1066 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1067 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1068 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1069 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1070 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1071 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1072 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1073 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1074 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1075 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1076 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1077 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1078 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1079 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1080 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1081 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1082 x bot_b9 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1083 x bot_b7 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1084 x bot_b6 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1085 x bot_b1 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1086 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+X1087 x bot_b8 sky130_fd_pr__cap_mim_m3_1 l=3 w=3
+C0 gn_b6 vdd 0.426561f
+C1 bot_b7 bot_b4 0.411389f
+C2 bot_b3 bot_b9 0.821412f
+C3 bot_b8 sp 0.369545f
+C4 bot_dum sp 0.113389f
+C5 bot_b0 bot_b8 0.296572f
+C6 bot_dum bot_b0 20.3442f
+C7 x bot_b4 20.7893f
+C8 bot_b7 vin 0.836246f
+C9 bot_b5 bot_b3 2.08955f
+C10 bot_b2 sp 0.104151f
+C11 bot_b0 bot_b2 0.330702f
+C12 rp_b4 gn_b3 0.147916f
+C13 sn gn_dum 0.070686f
+C14 bot_b9 gn_b9 1.134115f
+C15 gn_b6 bot_b7 0.068115f
+C16 bot_b6 sp 0.114633f
+C17 bot_b6 bot_b0 0.299139f
+C18 vref rp_b0 0.133329f
+C19 vdd rp_b2 0.936577f
+C20 bot_dum gn_dum 1.736446f
+C21 rp_b4 sn 0.041073f
+C22 bot_b4 sp 0.104151f
+C23 bot_b0 bot_b4 0.39506f
+C24 bot_b9 vref 1.411917f
+C25 sp vin 7.381123f
+C26 bot_b0 vin 0.502214f
+C27 bot_b5 rp_b5 1.350512f
+C28 rp_b9 gn_b9 0.084286f
+C29 sn gn_b5 0.07063f
+C30 sp rp_b8 0.084049f
+C31 bot_b5 vref 0.278541f
+C32 gn_b6 sp 0.107398f
+C33 gn_b4 vdd 0.437738f
+C34 gn_dum vin 0.223345f
+C35 vref rp_b9 0.818221f
+C36 vdd tp 2.312798f
+C37 gn_b2 bot_b3 0.076424f
+C38 gn_b5 bot_b6 0.064561f
+C39 rp_b4 bot_b4 1.350512f
+C40 rp_b2 sp 0.042425f
+C41 rp_b4 vin 0.230332f
+C42 bot_b3 bot_b1 0.371908f
+C43 gn_b1 rp_b1 0.107863f
+C44 x tp 0.294998f
+C45 gn_b5 vin 0.223949f
+C46 vcm tn 0.964752f
+C47 bot_b1 rp_b1 1.350512f
+C48 bot_b7 vdd 0.279415f
+C49 gn_b1 vref 0.144825f
+C50 x vdd 0.121462f
+C51 bot_b5 bot_b9 7.44793f
+C52 gn_b2 vref 0.144818f
+C53 gn_b4 sp 0.104133f
+C54 bot_b3 gn_b3 1.739411f
+C55 gn_b0 rp_b1 0.147916f
+C56 vref bot_b1 0.278541f
+C57 gn_b2 rp_b3 0.147916f
+C58 gn_b7 sn 0.081088f
+C59 bot_b9 rp_b9 0.967382f
+C60 x bot_b7 0.16907p
+C61 gn_b7 bot_b8 0.074655f
+C62 sn bot_b3 0.077286f
+C63 gn_b8 vref 0.187922f
+C64 gn_b0 vref 0.144818f
+C65 sn rp_b6 0.041475f
+C66 vdd sp 19.073202f
+C67 sn rp_b7 0.048481f
+C68 bot_b0 vdd 0.433555f
+C69 bot_b3 bot_b8 0.352681f
+C70 bot_dum bot_b3 0.353179f
+C71 sn gn_b9 0.10296f
+C72 vref gn_b3 0.144818f
+C73 sn rp_b1 0.041073f
+C74 gn_b4 rp_b4 0.107863f
+C75 bot_b3 bot_b2 15.8169f
+C76 bot_b7 sp 0.201389f
+C77 bot_b7 bot_b0 0.29631f
+C78 rp_b3 gn_b3 0.107863f
+C79 bot_b3 bot_b6 0.34315f
+C80 sn rp_b5 0.041073f
+C81 gn_dum vdd 0.44099f
+C82 x bot_b0 1.65057f
+C83 bot_b6 rp_b6 0.945879f
+C84 gn_b7 vin 0.263234f
+C85 bot_b3 bot_b4 12.380099f
+C86 sn rp_b3 0.041073f
+C87 gn_b7 rp_b8 0.231594f
+C88 bot_b9 bot_b1 0.525312f
+C89 vref bot_b8 0.777344f
+C90 bot_b3 vin 0.502214f
+C91 bot_dum vref 0.116655f
+C92 gn_b0 rp_b0 0.107863f
+C93 rp_b4 vdd 0.924287f
+C94 rp_b6 vin 0.297769f
+C95 rp_b7 vin 0.30817f
+C96 bot_b5 bot_b1 0.67993f
+C97 vref bot_b2 0.278548f
+C98 bot_b0 sp 0.104151f
+C99 gn_b5 vdd 0.433308f
+C100 rp_b7 rp_b8 0.010597f
+C101 gn_b9 vin 0.3074f
+C102 bot_b6 vref 0.278991f
+C103 rp_b1 vin 0.230332f
+C104 gn_b6 rp_b6 0.08819f
+C105 gn_b6 rp_b7 0.174176f
+C106 rp_b5 vin 0.230332f
+C107 vref bot_b4 0.278541f
+C108 sn rp_b0 0.041073f
+C109 vref vin 1.096588f
+C110 gn_dum sp 0.104133f
+C111 gn_dum bot_b0 0.077013f
+C112 gn_b8 rp_b9 0.161214f
+C113 vref rp_b8 0.566998f
+C114 rp_b3 vin 0.230332f
+C115 tp tn 0.014991f
+C116 sn bot_b9 0.649984f
+C117 gn_b6 vref 0.166833f
+C118 rp_b4 sp 0.043259f
+C119 bot_b9 bot_b8 0.123186p
+C120 bot_dum bot_b9 1.82779f
+C121 sn bot_b5 0.077286f
+C122 gn_b1 bot_b1 1.739431f
+C123 gn_b5 sp 0.104078f
+C124 bot_b5 bot_b8 0.487885f
+C125 bot_b9 bot_b2 0.58489f
+C126 bot_dum bot_b5 0.485699f
+C127 sn rp_b9 0.067759f
+C128 vref rp_b2 0.133329f
+C129 bot_b9 bot_b6 28.551699f
+C130 rp_b0 vin 0.230332f
+C131 bot_b5 bot_b2 1.12874f
+C132 gn_b7 vdd 0.401194f
+C133 bot_b5 bot_b6 9.18995f
+C134 x tn 0.393046f
+C135 bot_b9 bot_b4 1.42558f
+C136 gn_b0 bot_b1 0.076505f
+C137 bot_b9 vin 2.814292f
+C138 bot_b3 vdd 0.433555f
+C139 gn_b4 rp_b5 0.147916f
+C140 bot_b5 bot_b4 12.8725f
+C141 vdd rp_b6 0.960729f
+C142 vdd rp_b7 1.046172f
+C143 gn_b4 vref 0.144818f
+C144 bot_b5 vin 0.502214f
+C145 gn_b7 bot_b7 1.150758f
+C146 vdd gn_b9 0.485713f
+C147 sn gn_b1 0.070907f
+C148 bot_b3 bot_b7 0.345782f
+C149 vdd rp_b1 0.924389f
+C150 gn_b2 sn 0.070686f
+C151 rp_b9 vin 0.356274f
+C152 bot_b3 x 10.699f
+C153 bot_b7 rp_b7 0.809085f
+C154 vdd rp_b5 0.924189f
+C155 sn bot_b1 0.077286f
+C156 vdd vref 8.184252f
+C157 bot_b1 bot_b8 0.295911f
+C158 bot_dum bot_b1 0.365308f
+C159 gn_b7 sp 0.118889f
+C160 vdd rp_b3 0.924287f
+C161 gn_b2 bot_b2 1.739461f
+C162 gn_b8 sn 0.092297f
+C163 sn gn_b0 0.070686f
+C164 bot_b1 bot_b2 18.195599f
+C165 bot_b3 sp 0.104151f
+C166 bot_b3 bot_b0 0.337821f
+C167 gn_b8 bot_b8 1.017878f
+C168 bot_b7 vref 0.448648f
+C169 rp_b6 sp 0.045235f
+C170 bot_b6 bot_b1 0.304234f
+C171 rp_b7 sp 0.058928f
+C172 sn gn_b3 0.070686f
+C173 gn_b1 vin 0.223749f
+C174 gn_b2 vin 0.223345f
+C175 sp gn_b9 0.160551f
+C176 bot_b1 bot_b4 0.474402f
+C177 rp_b1 sp 0.043259f
+C178 bot_b1 vin 0.502214f
+C179 gn_b4 bot_b5 0.076424f
+C180 vdd rp_b0 0.926189f
+C181 rp_b5 sp 0.043259f
+C182 vref sp 0.02432f
+C183 sn bot_b8 0.328627f
+C184 bot_b0 vref 0.278541f
+C185 bot_dum sn 0.086062f
+C186 gn_b8 vin 0.285421f
+C187 gn_b0 vin 0.223345f
+C188 bot_b9 vdd 0.421479f
+C189 rp_b3 sp 0.043259f
+C190 bot_dum bot_b8 0.407031f
+C191 gn_b8 rp_b8 0.084493f
+C192 sn bot_b2 0.077286f
+C193 gn_b3 bot_b4 0.076424f
+C194 bot_b5 vdd 0.433545f
+C195 sn bot_b6 0.082226f
+C196 gn_b3 vin 0.223345f
+C197 gn_b2 rp_b2 0.107863f
+C198 bot_b8 bot_b2 0.307f
+C199 bot_dum bot_b2 0.350528f
+C200 gn_dum vref 0.120594f
+C201 gn_b5 rp_b6 0.153742f
+C202 bot_b9 bot_b7 56.9823f
+C203 bot_b6 bot_b8 0.898306f
+C204 bot_dum bot_b6 0.327024f
+C205 bot_b9 x 0.674453p
+C206 vdd rp_b9 1.636061f
+C207 sn bot_b4 0.077286f
+C208 bot_b5 bot_b7 0.486046f
+C209 sn vin 7.192746f
+C210 rp_b4 vref 0.156041f
+C211 bot_b6 bot_b2 0.308863f
+C212 bot_b5 x 42.279896f
+C213 bot_b8 bot_b4 0.415566f
+C214 bot_dum bot_b4 0.389351f
+C215 rp_b0 sp 0.043259f
+C216 sn rp_b8 0.057562f
+C217 bot_b0 rp_b0 1.350512f
+C218 bot_b8 vin 1.508244f
+C219 gn_b5 rp_b5 0.107863f
+C220 bot_dum vin 0.524712f
+C221 sn gn_b6 0.072741f
+C222 bot_b4 bot_b2 0.700008f
+C223 gn_b5 vref 0.145883f
+C224 bot_b8 rp_b8 0.786472f
+C225 bot_b2 vin 0.502214f
+C226 bot_b9 sp 0.682917f
+C227 bot_b9 bot_b0 0.56733f
+C228 bot_b6 bot_b4 0.420084f
+C229 bot_b6 vin 0.501988f
+C230 gn_dum rp_b0 0.147916f
+C231 bot_b5 sp 0.104151f
+C232 bot_b5 bot_b0 0.459575f
+C233 gn_b1 vdd 0.4522f
+C234 sn rp_b2 0.040759f
+C235 gn_b2 vdd 0.437738f
+C236 bot_b4 vin 0.502214f
+C237 gn_b6 bot_b6 1.412116f
+C238 rp_b9 sp 0.120125f
+C239 vdd bot_b1 0.433716f
+C240 rp_b8 vin 0.331258f
+C241 gn_b6 vin 0.255134f
+C242 gn_b7 rp_b7 0.080582f
+C243 rp_b2 bot_b2 1.350512f
+C244 gn_b8 vdd 0.464406f
+C245 gn_b0 vdd 0.437738f
+C246 bot_b7 bot_b1 0.301549f
+C247 gn_b4 sn 0.070686f
+C248 x bot_b1 2.93832f
+C249 vcm tp 0.851505f
+C250 vdd gn_b3 0.437738f
+C251 rp_b2 vin 0.230731f
+C252 bot_b5 gn_b5 1.739411f
+C253 gn_b1 sp 0.104353f
+C254 gn_b7 vref 0.174141f
+C255 gn_b2 sp 0.104133f
+C256 vdd vcm 1.284185f
+C257 sn vdd 0.020637f
+C258 bot_b3 vref 0.278541f
+C259 bot_b1 sp 0.104151f
+C260 bot_b0 bot_b1 19.5176f
+C261 vref rp_b6 0.361007f
+C262 vref rp_b7 0.430175f
+C263 vdd bot_b8 0.32694f
+C264 bot_dum vdd 0.592616f
+C265 bot_b3 rp_b3 1.350512f
+C266 gn_b4 bot_b4 1.739411f
+C267 gn_b8 sp 0.137696f
+C268 gn_b0 sp 0.104133f
+C269 gn_b4 vin 0.223345f
+C270 vref gn_b9 0.202103f
+C271 sn bot_b7 0.163797f
+C272 gn_b0 bot_b0 1.739858f
+C273 x vcm 1.37977f
+C274 vdd bot_b2 0.433799f
+C275 vref rp_b1 0.156041f
+C276 bot_b6 vdd 0.25765f
+C277 bot_b7 bot_b8 10.682531f
+C278 bot_dum bot_b7 0.327024f
+C279 vref rp_b5 0.156041f
+C280 x bot_b8 0.338029p
+C281 bot_dum x 1.77992f
+C282 gn_b3 sp 0.104133f
+C283 bot_b7 bot_b2 0.312281f
+C284 vdd bot_b4 0.433555f
+C285 x bot_b2 5.549201f
+C286 vdd vin 10.139444f
+C287 vref rp_b3 0.156041f
+C288 bot_b7 bot_b6 9.63655f
+C289 x bot_b6 84.5514f
+C290 sn sp 0.066153f
+C291 sn bot_b0 0.077286f
+C292 vdd rp_b8 1.210258f
+C293 bot_b8 vss 1.44521f
 C294 gn_b2 vss 0.362671f
-C295 m1_0_7600# vss 0.791131f
+C295 bot_b7 vss 0.791131f
 C296 gn_b1 vss 0.372962f
-C297 m1_0_7320# vss 0.309403f
+C297 bot_b6 vss 0.309403f
 C298 gn_b0 vss 0.362671f
-C299 m1_0_7040# vss 0.910926f
-C300 m1_0_6760# vss 0.910926f
-C301 m1_0_6480# vss 0.910926f
-C302 m1_0_6200# vss 3.647867f
-C303 m1_0_5920# vss 6.36141f
-C304 m1_0_5360# vss 5.974477f
+C299 bot_b5 vss 0.910926f
+C300 bot_b4 vss 0.910926f
+C301 bot_b3 vss 0.910926f
+C302 bot_b2 vss 4.025317f
+C303 bot_b1 vss 7.1163f
+C304 bot_dum vss 6.601297f
 C305 x vss 0.49232f
 C306 vcm vss 1.217687f
 C307 tn vss 1.432091f
@@ -2044,7 +2042,7 @@ C318 rp_b0 vss 0.128642f
 C319 sp vss 3.345796f
 C320 vdd vss 30.45797f
 C321 tp vss 0.684766f
-C322 m1_0_5640# vss 7.08557f
+C322 bot_b0 vss 7.84046f
 C323 gn_b9 vss 2.813709f
 C324 gn_b8 vss 1.447717f
 C325 gn_b7 vss 0.76708f
@@ -2052,7 +2050,7 @@ C326 gn_b6 vss 0.429562f
 C327 gn_b5 vss 0.374032f
 C328 gn_b4 vss 0.362671f
 C329 gn_dum vss 0.363354f
-C330 m1_0_8160# vss 3.003573f
+C330 bot_b9 vss 3.003573f
 C331 vin vss 6.868182f
 C332 sn vss 8.085548f
 C333 gn_b3 vss 0.362671f

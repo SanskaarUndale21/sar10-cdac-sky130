@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1796051957
+timestamp 1796053878
 << checkpaint >>
 rect -301 39860 6819 42756
 rect -301 39340 33481 39860
@@ -12254,183 +12254,183 @@ rect 32659 8608 32888 8672
 rect 32952 8608 33181 8672
 rect 32659 8560 33181 8608
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnleft_b0 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 20920 0 1 4484
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnleft_b1
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 19000 0 1 4484
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnleft_b2
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 16200 0 1 4484
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnleft_b3
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 14280 0 1 4484
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnleft_b4
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 12360 0 1 4484
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnleft_b5
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 10440 0 1 4484
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_YXDSKL  Mnleft_b6 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 8520 0 1 4484
 box -125 -288 125 288
 use sky130_fd_pr__nfet_01v8_UUS8K8  Mnleft_b7 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 6600 0 1 4484
 box -221 -288 221 288
 use sky130_fd_pr__nfet_01v8_XRLSKY  Mnleft_b8 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 4680 0 1 4484
 box -413 -288 413 288
 use sky130_fd_pr__nfet_01v8_PNPMGE  Mnleft_b9 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 1800 0 1 4484
 box -797 -288 797 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnleft_dum
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 22840 0 1 4484
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnshared_b0
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 20920 0 1 668
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnshared_b1
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 19000 0 1 668
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnshared_b2
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 16200 0 1 668
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnshared_b3
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 14280 0 1 668
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnshared_b4
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 12360 0 1 668
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnshared_b5
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 10440 0 1 668
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_YXDSKL  Mnshared_b6
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 8520 0 1 668
 box -125 -288 125 288
 use sky130_fd_pr__nfet_01v8_UUS8K8  Mnshared_b7
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 6600 0 1 668
 box -221 -288 221 288
 use sky130_fd_pr__nfet_01v8_XRLSKY  Mnshared_b8
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 4680 0 1 668
 box -413 -288 413 288
 use sky130_fd_pr__nfet_01v8_PNPMGE  Mnshared_b9
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 1800 0 1 668
 box -797 -288 797 288
 use sky130_fd_pr__nfet_01v8_4HESKE  Mnshared_dum
-timestamp 1796051956
+timestamp 1796053876
 transform 1 0 22840 0 1 668
 box -73 -288 73 288
 use sky130_fd_pr__nfet_01v8_XRLSKY  Mnshared_top
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 3459 0 1 39428
 box -413 -288 413 288
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpright_b0 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 20920 0 1 3256
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpright_b1
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 19000 0 1 3256
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpright_b2
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 16200 0 1 3256
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpright_b3
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 14280 0 1 3256
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpright_b4
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 12360 0 1 3256
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpright_b5
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 10440 0 1 3256
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_UQTYGH  Mpright_b6 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 8520 0 1 3256
 box -161 -500 161 500
 use sky130_fd_pr__pfet_01v8_XQ3SAL  Mpright_b7 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 6600 0 1 3256
 box -257 -500 257 500
 use sky130_fd_pr__pfet_01v8_UQK6GH  Mpright_b8 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 4680 0 1 3256
 box -449 -500 449 500
 use sky130_fd_pr__pfet_01v8_VC9T4W  Mpright_b9 ~/Desktop/sar10_cdac/layout/devlib
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 1800 0 1 3256
 box -833 -500 833 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpshared_b0
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 20920 0 1 1896
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpshared_b1
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 19000 0 1 1896
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpshared_b2
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 16200 0 1 1896
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpshared_b3
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 14280 0 1 1896
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpshared_b4
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 12360 0 1 1896
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpshared_b5
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 10440 0 1 1896
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_UQTYGH  Mpshared_b6
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 8520 0 1 1896
 box -161 -500 161 500
 use sky130_fd_pr__pfet_01v8_XQ3SAL  Mpshared_b7
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 6600 0 1 1896
 box -257 -500 257 500
 use sky130_fd_pr__pfet_01v8_UQK6GH  Mpshared_b8
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 4680 0 1 1896
 box -449 -500 449 500
 use sky130_fd_pr__pfet_01v8_VC9T4W  Mpshared_b9
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 1800 0 1 1896
 box -833 -500 833 500
 use sky130_fd_pr__pfet_01v8_XQP9AL  Mpshared_dum
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 22840 0 1 1896
 box -109 -500 109 500
 use sky130_fd_pr__pfet_01v8_UQK6GH  Mpshared_top
-timestamp 1796051956
+timestamp 1796053877
 transform 1 0 3459 0 1 40656
 box -449 -500 449 500
 << labels >>
@@ -12488,6 +12488,17 @@ flabel metal3 33520 140 33640 260 0 FreeSans 2 0 0 0 vss
 port 26 nsew
 flabel metal1 -360 2536 -240 2616 0 FreeSans 2 0 0 0 vdd
 port 27 nsew
+flabel metal1 33080 5360 33280 5520 0 FreeSans 2 0 0 0 bot_dum
+flabel metal1 33080 5640 33280 5800 0 FreeSans 2 0 0 0 bot_b0
+flabel metal1 33080 5920 33280 6080 0 FreeSans 2 0 0 0 bot_b1
+flabel metal1 33080 6200 33280 6360 0 FreeSans 2 0 0 0 bot_b2
+flabel metal1 33080 6480 33280 6640 0 FreeSans 2 0 0 0 bot_b3
+flabel metal1 33080 6760 33280 6920 0 FreeSans 2 0 0 0 bot_b4
+flabel metal1 33080 7040 33280 7200 0 FreeSans 2 0 0 0 bot_b5
+flabel metal1 33080 7320 33280 7480 0 FreeSans 2 0 0 0 bot_b6
+flabel metal1 33080 7600 33280 7760 0 FreeSans 2 0 0 0 bot_b7
+flabel metal1 33080 7880 33280 8040 0 FreeSans 2 0 0 0 bot_b8
+flabel metal1 33080 8160 33280 8320 0 FreeSans 2 0 0 0 bot_b9
 flabel metal4 1059 38300 1259 38600 0 FreeSans 2 0 0 0 x
 port 28 nsew
 flabel metal2 5339 39488 5459 39568 0 FreeSans 2 0 0 0 vcm

@@ -5,27 +5,27 @@ DESIGN sar_logic ;
 UNITS DISTANCE MICRONS 1000 ;
 DIEAREA ( 0 0 ) ( 130000 70000 ) ;
 PINS 41 ;
-    - cmp_keep + NET cmp_keep + DIRECTION INPUT + USE SIGNAL
-      + PORT
-        + LAYER met2 ( -140 -2000 ) ( 140 2000 )
-        + PLACED ( 1150 68000 ) N ;
-    - comp_clk + NET comp_clk + DIRECTION OUTPUT + USE SIGNAL
-      + PORT
-        + LAYER met2 ( -140 -2000 ) ( 140 2000 )
-        + PLACED ( 2070 68000 ) N ;
     - tp + NET tp + DIRECTION OUTPUT + USE SIGNAL
       + PORT
         + LAYER met2 ( -140 -2000 ) ( 140 2000 )
-        + PLACED ( 2990 68000 ) N ;
+        + PLACED ( 1150 68000 ) N ;
     - tn + NET tn + DIRECTION OUTPUT + USE SIGNAL
       + PORT
         + LAYER met2 ( -140 -2000 ) ( 140 2000 )
-        + PLACED ( 3910 68000 ) N ;
+        + PLACED ( 2070 68000 ) N ;
     - sp + NET sp + DIRECTION OUTPUT + USE SIGNAL
       + PORT
         + LAYER met2 ( -140 -2000 ) ( 140 2000 )
-        + PLACED ( 4830 68000 ) N ;
+        + PLACED ( 2990 68000 ) N ;
     - sn + NET sn + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER met2 ( -140 -2000 ) ( 140 2000 )
+        + PLACED ( 3910 68000 ) N ;
+    - comp_clk + NET comp_clk + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER met2 ( -140 -2000 ) ( 140 2000 )
+        + PLACED ( 4830 68000 ) N ;
+    - cmp_keep + NET cmp_keep + DIRECTION INPUT + USE SIGNAL
       + PORT
         + LAYER met2 ( -140 -2000 ) ( 140 2000 )
         + PLACED ( 6210 68000 ) N ;

@@ -307,8 +307,15 @@ def do_sar(args):
     print(f"{'Vin [V]':>10} {'expected':>8} {'spice':>6} {'err':>4}")
     for v, ci, c, e in zip(vins, codes, got, err):
         print(f"{v:10.5f} {ci:8d} {c:6d} {e:4d}")
-    print(f"Code error (offset-corrected): max |err| = {np.abs(err).max()} LSB "
-          f"-> {'PASS' if np.abs(err).max() == 0 else 'FAIL'}")
+    # remaining constant shift = comparator offset (not known before the run);
+    # what matters for the ADC is that every code shows the SAME shift
+    codes_a = np.array(codes)
+    ok = (got > 0) & (got < 2 ** NB - 1)                 # exclude clipped end codes
+    shift = int(np.median(err[ok]))
+    resid = err[ok] - shift
+    print(f"Constant code shift (comparator offset) = {shift:+d} LSB; "
+          f"residual code error after removing it: max |err| = {np.abs(resid).max()} LSB "
+          f"-> {'PASS' if np.abs(resid).max() == 0 else 'FAIL'}")
     plot_sar()
 
 

@@ -260,6 +260,8 @@ class CDACLayout:
         # ---- bottom-plate buses (met1) -------------------------------------
         for b, yb in bus_y.items():
             L.rect("metal1", 0.0, yb - 0.4, width, yb + 0.4)
+            # name the bottom-plate nets (non-port) -> readable extraction / probes
+            L.label(f"bot_{b}", "metal1", Rect(width - 1.0, yb - 0.4, width, yb + 0.4), port=False)
 
         # ---- capacitor array -------------------------------------------------
         deferred = []

@@ -23,8 +23,9 @@ LANE_P = 0.9          # met4 lane pitch (0.6 via3 pad + 0.3 spacing)
 
 
 class Dev:
-    def __init__(self, name, kind, w, l, nf, a, g, b):
+    def __init__(self, name, kind, w, l, nf, a, g, b, mirror=False):
         self.name, self.kind, self.w, self.l, self.nf = name, kind, w, l, nf
+        self.mirror = mirror  # right half of a symmetric cell: slot = [B][dev][G][A]
         self.nets = {"A": a, "G": g, "B": b}
         self.dev = None       # maglib.Device
         self.pins = {}        # terminal -> x
@@ -41,31 +42,51 @@ def _gen(devs, libdir):
         d.dev = lut[(d.kind, d.w, d.l, d.nf)]
 
 
-def build_rowcell(name, nrow, prow, libdir, ports, x_pad=3.0):
+def build_rowcell(name, nrow, prow, libdir, ports, x_pad=3.0, pairs=()):
     """nrow/prow: lists of Dev (left -> right).  ports: list of net names to
     expose (label on the left end of their lane).  Returns (Layout, info)."""
     L = Layout(name)
     _gen(nrow + prow, libdir)
 
     # ---------------- place devices in slots ---------------------------
-    def place_row(row, offset):
-        x = x_pad + offset
-        for d in row:
-            dw = d.dev.bbox.x1 - d.dev.bbox.x0
-            # slot: [A pin][G pin][device][B pin], every pin on the grid
-            ga = x
-            gg = ga + GRID
-            dev_x0 = gg + 0.9
-            nb = int((dw + 1.8) // GRID) + 1
-            gb = gg + GRID * (nb + 1)
-            d.xc = (dev_x0 + (gb - 0.9)) / 2
-            d.pins = {"A": ga, "G": gg, "B": gb}
-            x = gb + GRID
-        return x
+    # A slot is [A pin][G pin][device][B pin] (mirrored: [B][device][G][A]),
+    # every pin on the 1.4 um grid.  The N row and the P row are placed
+    # symmetrically about the same centre line xc: N pins at xc +/- (k+1/2)*GRID,
+    # P pins at xc +/- (k+1)*GRID (0.7 um apart -> N/P pins never collide).
+    def slot_len(d):
+        dw = d.dev.bbox.x1 - d.dev.bbox.x0
+        nb = int((dw + 1.8) // GRID) + 1
+        return nb + 3          # pins: A, G, (nb grid steps over the device), B
 
-    xn_end = place_row(nrow, 0.0)
-    xp_end = place_row(prow, GRID / 2)
-    width = max(xn_end, xp_end) + x_pad
+    def place_row(row, first_pin):
+        x = first_pin
+        for d in row:
+            n = slot_len(d)
+            p0, p1 = x, x + (n - 1) * GRID
+            if not d.mirror:
+                ga, gg, gb = p0, p0 + GRID, p1
+                d.xc = ((gg + 0.9) + (gb - 0.9)) / 2
+            else:
+                gb, gg, ga = p0, p1 - GRID, p1
+                d.xc = ((gb + 0.9) + (gg - 0.9)) / 2
+            d.pins = {"A": ga, "G": gg, "B": gb}
+            x = p1 + GRID
+        return x - GRID       # last pin
+
+    def row_span(row):
+        return sum(slot_len(d) for d in row) - 1      # in grid steps
+
+    sn_, sp_ = row_span(nrow), row_span(prow)
+    xc = x_pad + max(sn_, sp_ + 1) * GRID / 2 + GRID
+    # N: first pin at xc - span/2 * GRID  (span odd -> pins at half-grid offsets)
+    place_row(nrow, xc - sn_ * GRID / 2)
+    # P row has one extra grid step in its centre gap (pins land on xc +/- k*GRID)
+    half = len(prow) // 2
+    place_row(prow[:half], xc - (row_span(prow[:half]) + 1) * GRID)
+    place_row(prow[half:], xc + GRID)
+    width = xc + max(sn_, sp_ + 1) * GRID / 2 + GRID + x_pad
+    allx = [d.pins[t] for d in nrow + prow for t in "ABG"]
+    assert len(set(round(v, 3) for v in allx)) == len(allx), "pin collision"
 
     hn = max(d.dev.bbox.y1 for d in nrow)      # half-heights (devices centred)
     hp = max(d.dev.bbox.y1 for d in prow)
@@ -74,10 +95,30 @@ def build_rowcell(name, nrow, prow, libdir, ports, x_pad=3.0):
         for t in ("A", "B", "G"):
             if d.nets[t] not in nets:
                 nets.append(d.nets[t])
+    def xspan(net):
+        xs = [d.pins[t] for d in nrow + prow for t in "ABG" if d.nets[t] == net]
+        return min(xs) - 0.3, max(xs) + 0.3
+
+    # matched pairs: if their pins are on opposite halves they share one lane
+    # height (exact mirror image); otherwise adjacent lanes framed by vss
+    # shield lanes so both see the same neighbours.
+    shared, shields = {}, []
+    for a, b in pairs:
+        (a0, a1), (b0, b1) = xspan(a), xspan(b)
+        nets.remove(b)
+        if a1 + 0.6 < b0 or b1 + 0.6 < a0:
+            shared[b] = a
+        else:
+            i = nets.index(a)
+            sa, sb = f"_shield_{a}_lo", f"_shield_{a}_hi"
+            nets[i:i + 1] = [sa, a, b, sb]
+            shields += [sa, sb]
     y_ptap = 0.6
     y_n = y_ptap + 0.3 + 0.7 + hn
     ch0 = y_n + hn + 1.6                       # channel bottom
     lane_y = {net: ch0 + 0.6 + k * LANE_P for k, net in enumerate(nets)}
+    for b, a in shared.items():
+        lane_y[b] = lane_y[a]
     ch1 = ch0 + 0.6 + len(nets) * LANE_P + 0.6
     y_p = ch1 + 1.6 + hp
     y_ntap = y_p + hp + 0.7 + 0.3
@@ -102,20 +143,24 @@ def build_rowcell(name, nrow, prow, libdir, ports, x_pad=3.0):
         half = (sd[0].y1 - sd[0].y0) / 2
         assert half > 0.9, f"{d.name}: use w >= 2 um (room for separate A/B via rows)"
         ya, yb = yc + 0.45 * half, yc - 0.45 * half
+        # stripes of terminal A: the even ones (outer stripes for even nf).
+        # A mirrored single-finger device swaps them so it is a true mirror image.
+        a_par = 1 if (d.mirror and d.nf % 2 == 1) else 0
         for i, q in enumerate(sd):
-            L.via1(q.cx, ya if i % 2 == 0 else yb)
-        evens = [q.cx for i, q in enumerate(sd) if i % 2 == 0]
-        odds = [q.cx for i, q in enumerate(sd) if i % 2 == 1]
-        # A bar -> left to the A pin ; B bar -> right to the B pin
-        L.rect("metal2", d.pins["A"] - 0.2, ya - 0.2, max(evens) + 0.16, ya + 0.2)
-        L.rect("metal2", min(odds) - 0.16, yb - 0.2, d.pins["B"] + 0.2, yb + 0.2)
+            L.via1(q.cx, ya if i % 2 == a_par else yb)
+        sa = [q.cx for i, q in enumerate(sd) if i % 2 == a_par]
+        sb = [q.cx for i, q in enumerate(sd) if i % 2 != a_par]
+        # A / B bars run from the stripes to their pins (left or right)
+        for xs, pin, y in ((sa, d.pins["A"], ya), (sb, d.pins["B"], yb)):
+            L.rect("metal2", min(xs + [pin]) - 0.2, y - 0.2, max(xs + [pin]) + 0.2, y + 0.2)
         # pins A/B: via2 on the bar, met3 vertical towards the channel
         for t, y in (("A", ya), ("B", yb)):
             L.via2(d.pins[t], y)
         # gate: join top & bottom pads with met1 at the G pin, extend bars
         gx = d.pins["G"]
         for bar in (gt, gb):
-            L.rect("metal1", gx - 0.2, bar[0].y0, max(q.x1 for q in bar), bar[0].y1)
+            L.rect("metal1", min([gx - 0.2] + [q.x0 for q in bar]), bar[0].y0,
+                   max([gx + 0.2] + [q.x1 for q in bar]), bar[0].y1)
         L.rect("metal1", gx - 0.2, gb[0].y0, gx + 0.2, gt[0].y1)
         # via1 at the pad nearest the channel, then via2 one step further
         if up:
@@ -144,8 +189,10 @@ def build_rowcell(name, nrow, prow, libdir, ports, x_pad=3.0):
 
     # ---------------- lanes ---------------------------------------------
     for net, y in lane_y.items():
-        xs = [d.pins[t] for d in nrow + prow for t in "ABG" if d.nets[t] == net]
-        x0, x1 = min(xs) - 0.3, max(xs) + 0.3
+        if net in shields:
+            x0, x1 = 0.0, width         # vss shield lane, full width
+        else:
+            x0, x1 = xspan(net)
         if net in ports or net in ("vss", "vdd"):
             x0 = 0.0
         if net in ("vss", "vdd"):
@@ -156,13 +203,21 @@ def build_rowcell(name, nrow, prow, libdir, ports, x_pad=3.0):
         if net not in lane_y:
             continue
         xr = 0.5 if net == "vss" else 1.6
-        L.via3(xr, lane_y[net])
-        L.rect("metal3", xr - 0.3, min(yt, lane_y[net]) - 0.3, xr + 0.3, max(yt, lane_y[net]) + 0.3)
+        ys = [lane_y[net]] + ([lane_y[k] for k in shields] if net == "vss" else [])
+        for y in ys:
+            L.via3(xr, y)
+        L.rect("metal3", xr - 0.3, min([yt] + ys) - 0.3, xr + 0.3, max([yt] + ys) + 0.3)
         L.via2(xr, yt)
         L.rect("metal2", xr - 0.2, yt - 0.2, xr + 0.75, yt + 0.2)
         L.via1(xr + 0.55, yt)
     for net in ports:
         y = lane_y[net]
         L.label(net, "metal4", Rect(0.0, y - 0.2, 0.6, y + 0.2))
+    # name the internal nets too (non-port labels) -> readable extraction
+    for net, y in lane_y.items():
+        if net in ports or net in shields:
+            continue
+        xs = [d.pins[t] for d in nrow + prow for t in "ABG" if d.nets[t] == net]
+        L.label(net, "metal4", Rect(min(xs) - 0.2, y - 0.2, min(xs) + 0.2, y + 0.2), port=False)
     info = dict(width=width, height=y_ntap + 0.7, lanes=lane_y)
     return L, info

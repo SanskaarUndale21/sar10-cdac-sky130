@@ -86,7 +86,7 @@ MACRO sar_logic
     ANTENNAGATEAREA 0.159000 ;
     PORT
       LAYER met2 ;
-        RECT 1.010 66.000 1.290 70.000 ;
+        RECT 6.070 66.000 6.350 70.000 ;
     END
   END cmp_keep
   PIN comp_clk
@@ -95,7 +95,7 @@ MACRO sar_logic
     ANTENNADIFFAREA 0.340600 ;
     PORT
       LAYER met2 ;
-        RECT 1.930 66.000 2.210 70.000 ;
+        RECT 4.690 66.000 4.970 70.000 ;
     END
   END comp_clk
   PIN dout[0]
@@ -401,7 +401,7 @@ MACRO sar_logic
     ANTENNADIFFAREA 0.891000 ;
     PORT
       LAYER met2 ;
-        RECT 6.070 66.000 6.350 70.000 ;
+        RECT 3.770 66.000 4.050 70.000 ;
     END
   END sn
   PIN sp
@@ -410,7 +410,7 @@ MACRO sar_logic
     ANTENNADIFFAREA 0.891000 ;
     PORT
       LAYER met2 ;
-        RECT 4.690 66.000 4.970 70.000 ;
+        RECT 2.850 66.000 3.130 70.000 ;
     END
   END sp
   PIN start
@@ -428,7 +428,7 @@ MACRO sar_logic
     ANTENNADIFFAREA 0.891000 ;
     PORT
       LAYER met2 ;
-        RECT 3.770 66.000 4.050 70.000 ;
+        RECT 1.930 66.000 2.210 70.000 ;
     END
   END tn
   PIN tp
@@ -437,7 +437,7 @@ MACRO sar_logic
     ANTENNADIFFAREA 0.891000 ;
     PORT
       LAYER met2 ;
-        RECT 2.850 66.000 3.130 70.000 ;
+        RECT 1.010 66.000 1.290 70.000 ;
     END
   END tp
   OBS
@@ -489,12 +489,12 @@ MACRO sar_logic
         RECT 106.910 4.000 115.270 4.280 ;
         RECT 116.110 4.000 124.470 4.280 ;
       LAYER met3 ;
-        RECT 1.905 10.715 114.610 57.285 ;
+        RECT 4.665 10.715 114.610 57.285 ;
       LAYER met4 ;
-        RECT 55.495 17.175 59.320 39.945 ;
-        RECT 61.720 17.175 62.620 39.945 ;
-        RECT 65.020 17.175 84.320 39.945 ;
-        RECT 86.720 17.175 87.105 39.945 ;
+        RECT 40.775 17.175 59.320 47.425 ;
+        RECT 61.720 17.175 62.620 47.425 ;
+        RECT 65.020 17.175 84.320 47.425 ;
+        RECT 86.720 17.175 87.105 47.425 ;
   END
 END sar_logic
 END LIBRARY

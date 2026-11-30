@@ -31,7 +31,7 @@ from maglib import Layout, Rect, run_magic, read_ports, read_bbox, PDK   # noqa:
 import make_template as T                                               # noqa: E402
 
 RUN = os.path.join(ROOT, "openlane", "sar_logic", "final")    # = runs/run2/results/final (copied)
-CMP_X, CMP_Y = 30.0, 194.0          # comparator origin
+CMP_X, CMP_Y = 32.0, 194.0          # comparator origin
 SAR_X, SAR_Y = T.OX, T.OY           # controller die origin
 VDD_X = -16.0                       # vdd trunk (met4)
 VSS_X = 172.0                       # vss trunk (met4)
@@ -125,6 +125,8 @@ def build():
     to_met1_rail("tn", T.RISERS["tn"], cpin("tn"))
     to_met1_rail("tp", T.RISERS["tp"], cpin("tp"))
     # comparator clock / decision: riser -> met3 east -> via3 -> comparator lane
+    # (the inner riser must serve the lower lane, see make_template.RISERS)
+    assert (kpin("q").cy < kpin("clk").cy) == (T.RISERS["cmp_keep"] > T.RISERS["comp_clk"])
     for p, lane in (("comp_clk", "clk"), ("cmp_keep", "q")):
         r = kpin(lane)
         xr = T.RISERS[p]
@@ -136,18 +138,19 @@ def build():
     # ---- 3. x -> comparator inn ; vcm -> comparator inp --------------------
     xbar = cpin("x")                                   # met4, left end of the top-plate bus
     inn = kpin("inn")
-    xi = CMP_X - 2.0
+    xi = CMP_X - 3.0                                   # x: met4 riser from the top-plate bus
     L.rect("metal4", xi - 0.2, xbar.y0, xi + 0.2, inn.y1)
     L.rect("metal4", xi - 0.2, inn.y0, CMP_X + 0.3, inn.y1)
     vcm = cpin("vcm")                                  # met2, east end of the top switch
     inp = kpin("inp")
-    xv = CMP_X - 1.0
-    L.rect("metal2", vcm.x0, vcm.y0, xv + 0.2, vcm.y1)
-    L.via2(xv, vcm.cy)
-    L.rect("metal3", xv - 0.2, vcm.cy - 0.2, xv + 0.2, inp.cy + 0.3)
-    L.via3(xv, inp.cy, hx=0.2)
+    xv = CMP_X - 2.0                                   # vcm: its own met4 column
+    L.rect("metal2", vcm.x0, vcm.y0, xv - 0.3, vcm.y1)
+    L.via_stack(xv - 0.5, vcm.cy, 2, 4, step=0.5)      # via2 at xv-0.5, via3 at xv
+    L.rect("metal4", xv - 0.2, vcm.cy - 0.3, xv + 0.2, inp.y1)
     L.rect("metal4", xv - 0.2, inp.y0, CMP_X + 0.3, inp.y1)
-    L.label("vcm", "metal3", Rect(xv - 0.2, vcm.cy + 1.0, xv + 0.2, vcm.cy + 1.6))
+    L.label("vcm", "metal4", Rect(xv - 0.2, vcm.cy + 1.0, xv + 0.2, vcm.cy + 1.6))
+    for lane, other in (("clk", "q"), ("q", "clk")):
+        assert abs(kpin(lane).cy - inp.cy) > 0.85 and abs(kpin(lane).cy - inn.cy) > 0.85
 
     # ---- 4. power ------------------------------------------------------------
     y_bot = SAR_Y + 2.0
