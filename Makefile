@@ -47,6 +47,7 @@ postlayout:     ## comparator + closed loop + linearity on the extracted layout
 
 figures:        ## rebuild docs/images from results/
 	python3 docs/make_figures.py
+	python3 docs/schematics.py
 
 clean:
 	rm -rf rtl/tb.vvp rtl/*.vcd rtl/synth.log rtl/sar_logic_synth.v spice/*_tb*.spice

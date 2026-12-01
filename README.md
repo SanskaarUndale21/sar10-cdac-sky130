@@ -23,6 +23,8 @@ GDS** (197.8 × 308 µm). The layout is produced entirely by scripts.
 | **SAR controller** | Verilog → OpenLane (185 std cells, 50 MHz) | 130 × 70 µm | 0 | 0 errors |
 | **`sar_adc` top level** | scripted integration and routing | **197.8 × 308 µm = 0.061 mm²** | **0** | **"Circuits match uniquely"** |
 
+**Start here:** [docs/REPORT.md](docs/REPORT.md) has every schematic, layout view and result in one document.
+
 Final GDS: [`layout/top/sar_adc.gds`](layout/top/sar_adc.gds). The physical design is
 described in [docs/chip.md](docs/chip.md).
 
@@ -128,6 +130,7 @@ make figures                    # regenerate docs/images
 
 ## Documentation
 
+- **[docs/REPORT.md](docs/REPORT.md): the complete illustrated report, with every schematic, layout image and result in one document**
 - [docs/design.md](docs/design.md): theory, equations, sizing, timing, comparator design
 - [docs/chip.md](docs/chip.md): physical design of every block and the top level
 - [docs/verification.md](docs/verification.md): every simulation, results, and the bugs found
